@@ -20,6 +20,7 @@
 <td>Frontend</td>
 </tr>
 </table>
+
 ### **Público objetivo y contexto**
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
