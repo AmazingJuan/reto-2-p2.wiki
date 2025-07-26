@@ -34,6 +34,7 @@
 
 # **Diseño de la arquitectura**
 ### **Alcance**
+### **Dimensiones del sistema y requisitos No funcionales**
 ### **Modelado de dominio**
 ### **Descripción de los componentes**
 ### **Diagrama de componentes del sistema**
