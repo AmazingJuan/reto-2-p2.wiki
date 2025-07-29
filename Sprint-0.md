@@ -32,19 +32,19 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Requisitos funcionales**
 ### **Exploración de antecedentes**
 - Workana: https://www.workana.com/es
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
 Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
 -Fivver: https://es.fiverr.com/
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/7e4b32de-0cfb-40f3-bc9d-68bed96dba88" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/7e4b32de-0cfb-40f3-bc9d-68bed96dba88" />
 Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
 -PeoplePerHour: https://www.peopleperhour.com/
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/5b66db8a-d23c-4538-8aa9-9a63f0e859c2" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/d3569063-2346-48fb-a89d-72b09aae2966" />
-<img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/11d275b5-2de8-450d-9669-3318cdc38f54" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5b66db8a-d23c-4538-8aa9-9a63f0e859c2" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d3569063-2346-48fb-a89d-72b09aae2966" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/11d275b5-2de8-450d-9669-3318cdc38f54" />
 Parla de de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
 ## **Sección 3: User Story Mapping y Backlog del producto**
 ### **Story Mapping**
