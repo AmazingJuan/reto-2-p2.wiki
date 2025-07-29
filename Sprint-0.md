@@ -4,8 +4,7 @@
 ### **Descripción del problema y su solución software**
 
 La empresa Training Corporation necesita modernizar la forma en que presenta sus servicios. Actualmente, este proceso no está integrado digitalmente, lo que limita la capacidad de la empresa para relacionarse con potenciales clientes.
-Para solucionar esto, se presenta una plataforma digital que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio servicios.Esta solución maneja todo el ciclo desde la presentación de servicios hasta la prestación efectiva del servicio y la entrega de resultados.
-
+Para solucionar esto, se propone el desarrollo de una plataforma digital que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio de servicios. Esta solución permitirá a los clientes explorar de manera interactiva los servicios ofrecidos, facilitando una experiencia más dinámica y personalizada.
 
 ### **Personas y roles del proyecto**
 <table>
