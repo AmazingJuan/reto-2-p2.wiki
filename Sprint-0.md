@@ -32,7 +32,7 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Requisitos funcionales**
 ### **Exploración de antecedentes**
 - Workana: https://www.workana.com/es
-<img width="1342" height="655" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
+<img width="1200" height="600" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
 <img width="1350" height="693" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
 <img width="1363" height="653" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
 Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
