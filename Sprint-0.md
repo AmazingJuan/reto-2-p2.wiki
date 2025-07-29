@@ -33,13 +33,13 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Exploración de antecedentes**
 - Workana: https://www.workana.com/es
 <img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
-<img width="1350" height="693" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
-<img width="1363" height="653" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
 Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
 -Fivver: https://es.fiverr.com/
-<img width="1350" height="656" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
-<img width="1346" height="650" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
-<img width="1343" height="644" alt="image" src="https://github.com/user-attachments/assets/7e4b32de-0cfb-40f3-bc9d-68bed96dba88" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7e4b32de-0cfb-40f3-bc9d-68bed96dba88" />
 Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
 -PeoplePerHour: https://www.peopleperhour.com/
 <img width="1338" height="646" alt="image" src="https://github.com/user-attachments/assets/5b66db8a-d23c-4538-8aa9-9a63f0e859c2" />
