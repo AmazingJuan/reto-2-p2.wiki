@@ -32,7 +32,7 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Requisitos funcionales**
 ### **Exploración de antecedentes**
 - Clarity: https://clarity.fm/
-Funcionalidad: Consultoría sobre diversos temas
+<\t- Funcionalidad: Consultoría sobre diversos temas>
 Ux: Moderna, usable e intuitiva
 Modelo de negocio: Servicio por unidad de tiempo
 Diferencial: esta aplicación se centra en llamadas de consultoría únicamente, y el método de cobro es por duración de llamadas virtuales. No ofrece ningún otro tipo ni forma de servicio. Por el contrario, en training corporation hay más tipos de servicio y se cobra dependiendo del servicio y la forma de este. 
