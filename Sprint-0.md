@@ -42,9 +42,7 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/4b9ade69-c7a6-40b8-acd3-d6dd71f7e94f" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f571ce09-8e34-4b6f-b6c1-2409bd152f3e" />
 
-
-
--PWC: https://www.pwc.com/gx/en.html
+- PWC: https://www.pwc.com/gx/en.html
 - Funcionalidad: Consultoría, auditoría, impuestos y legal, Ciberseguridad... etc
 - Ux: Moderna, organizada e intuitiva
 - Modelo de negocio: Servicio por unidad de tiempo
@@ -56,10 +54,16 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ![Imagen de WhatsApp 2025-07-30 a las 09 27 45_ddc74728](https://github.com/user-attachments/assets/b677c944-bacc-464c-ad42-b364f2aab9a8)
 
 -PeoplePerHour: https://www.peopleperhour.com/
+- Funcionalidad: Presta servicios de diferentes personas y distintos temas en especialmente reino unido.
+- Ux: Moderna, organizada e intuitiva
+- Modelo de negocio: Cotización dependiente del prestador de servicio
+- Tecnologías: React, PHP, Laravel, Lumen, SASS
+- Seguridad: uso de https, AWS Certificate Manager, Firewalls, HSTS.
+- Diferencial: esta aplicación es bastante general en su prestación de servicios, abarca casi todos los temas, desde tecnología hasta fotografía. En cambio, la aplicación de Training Corporation se centra en el trabajo de la empresa especificamente 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5b66db8a-d23c-4538-8aa9-9a63f0e859c2" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d3569063-2346-48fb-a89d-72b09aae2966" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/11d275b5-2de8-450d-9669-3318cdc38f54" />
-Parla de de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
+
 ## **Sección 3: User Story Mapping y Backlog del producto**
 ### **Story Mapping**
 ### **Backlog**
