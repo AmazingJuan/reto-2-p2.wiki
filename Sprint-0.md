@@ -31,11 +31,17 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ## **Sección 2: Determinación de necesidades**
 ### **Requisitos funcionales**
 ### **Exploración de antecedentes**
-- Workana: https://www.workana.com/es
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/509fc728-bc48-4fc1-a171-c2675fc23642" />
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/307ebb8e-7062-474b-9203-e880d4f42196" />
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f228e84f-1e69-4aed-a2a6-593e1f0d2cbb" />
-Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
+- Clarity: https://clarity.fm/
+Funcionalidad: Consultoría sobre diversos temas
+Ux: Moderna, usable e intuitiva
+Modelo de negocio: Servicio por unidad de tiempo
+Diferencial: esta aplicación se centra en llamadas de consultoría únicamente, y el método de cobro es por duración de llamadas virtuales. No ofrece ningún otro tipo ni forma de servicio. Por el contrario, en training corporation hay más tipos de servicio y se cobra dependiendo del servicio y la forma de este. 
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/ae589950-e686-41fe-91b2-ac03c8f006b0" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/4b9ade69-c7a6-40b8-acd3-d6dd71f7e94f" />
+<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f571ce09-8e34-4b6f-b6c1-2409bd152f3e" />
+
+
+
 -Fivver: https://es.fiverr.com/
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
