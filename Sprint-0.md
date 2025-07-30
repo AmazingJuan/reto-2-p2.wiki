@@ -32,21 +32,29 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Requisitos funcionales**
 ### **Exploración de antecedentes**
 - Clarity: https://clarity.fm/
-<\t- Funcionalidad: Consultoría sobre diversos temas>
-Ux: Moderna, usable e intuitiva
-Modelo de negocio: Servicio por unidad de tiempo
-Diferencial: esta aplicación se centra en llamadas de consultoría únicamente, y el método de cobro es por duración de llamadas virtuales. No ofrece ningún otro tipo ni forma de servicio. Por el contrario, en training corporation hay más tipos de servicio y se cobra dependiendo del servicio y la forma de este. 
+- Funcionalidad: Consultoría sobre diversos temas
+- Ux: Moderna, usable e intuitiva
+- Modelo de negocio: Servicio por unidad de tiempo
+- Tecnologías: Ruby on rails, PostgreSQL
+- Seguridad: Protección de datos bancarios manejada por terceros (Stripe), Oauth2 para login
+- Diferencial: esta aplicación se centra en llamadas de consultoría únicamente, y el método de cobro es por duración de llamadas virtuales. No ofrece ningún otro tipo ni forma de servicio. Por el contrario, en training corporation hay más tipos de servicio y se cobra dependiendo del servicio y la forma de este. 
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/ae589950-e686-41fe-91b2-ac03c8f006b0" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/4b9ade69-c7a6-40b8-acd3-d6dd71f7e94f" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f571ce09-8e34-4b6f-b6c1-2409bd152f3e" />
 
 
 
--Fivver: https://es.fiverr.com/
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/3439478a-23ad-45ad-a585-adb147761271" />
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/f45b2578-0cac-4da6-8c8e-f73b49a6c50c" />
-<img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/7e4b32de-0cfb-40f3-bc9d-68bed96dba88" />
-Parla de por qué nos diferenciamos: porque nosotros ofrecemos formaciones especificas, consultorias, auditorias etc 
+-PWC: https://www.pwc.com/gx/en.html
+- Funcionalidad: Consultoría, auditoría, impuestos y legal, Ciberseguridad... etc
+- Ux: Moderna, organizada e intuitiva
+- Modelo de negocio: Servicio por unidad de tiempo
+- Tecnologías: SQL, Python, R, PowerBI, Tableau
+- Seguridad: uso de https, microsoft defender y NSIT
+- Diferencial: esta aplicación, cobra el servicio por unidad de tiempo y además tienen paquetes de servicio para soluciones repetibles o comunes, y tienen una variedad muy extensa de prestación de servicios. En cambio, la aplicación de Training Corporation es más centralizado en la especialidad de la empresa. 
+![Imagen de WhatsApp 2025-07-30 a las 09 27 47_4b6fc9ce](https://github.com/user-attachments/assets/5e2ca5b9-c291-4ee7-bdd2-dc39a5c43866)
+![Imagen de WhatsApp 2025-07-30 a las 09 27 46_ccbfaef2](https://github.com/user-attachments/assets/98f6c0f4-ac85-4e1d-bf45-ebdfd529c41b)
+![Imagen de WhatsApp 2025-07-30 a las 09 27 45_ddc74728](https://github.com/user-attachments/assets/b677c944-bacc-464c-ad42-b364f2aab9a8)
+
 -PeoplePerHour: https://www.peopleperhour.com/
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/5b66db8a-d23c-4538-8aa9-9a63f0e859c2" />
 <img width="700" height="400" alt="image" src="https://github.com/user-attachments/assets/d3569063-2346-48fb-a89d-72b09aae2966" />
