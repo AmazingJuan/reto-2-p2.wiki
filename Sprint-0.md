@@ -54,7 +54,7 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ![Imagen de WhatsApp 2025-07-30 a las 09 27 45_ddc74728](https://github.com/user-attachments/assets/b677c944-bacc-464c-ad42-b364f2aab9a8)
 
 -PeoplePerHour: https://www.peopleperhour.com/
-- Funcionalidad: Presta servicios de diferentes personas y distintos temas en especialmente reino unido.
+- Funcionalidad: Presta servicios de diferentes personas y distintos temas en especialmente en reino unido.
 - Ux: Moderna, organizada e intuitiva
 - Modelo de negocio: Cotización dependiente del prestador de servicio
 - Tecnologías: React, PHP, Laravel, Lumen, SASS
