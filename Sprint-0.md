@@ -121,7 +121,30 @@ El producto se construirá siguiendo una arquitectura MVC, teniendo esto en cuen
 
 ## Diagrama de componentes del sistema
 
-Se tomó una decisión clave respecto al mecanismo de comunicación entre el **Frontend** y el **Backend**. Mientras que en muchas aplicaciones modernas esta interacción se gestiona a través de APIs REST o GraphQL, en este caso se optó por una tecnología diferente: _**Inertia.js**_. Esta elección permite que el Backend mantenga el control del _routing_ de la aplicación, lo cual tiene implicaciones importantes. Al manejar las rutas del lado del servidor, se facilita el correcto indexado por parte de los motores de búsqueda, beneficiando el SEO. Dado que el producto es de carácter comercial, esta decisión abre la posibilidad de aplicar estrategias de optimización para buscadores desde la base misma de la arquitectura, sin requerir soluciones adicionales.
+Se muestra el diagrama de componentes basado en lo dicho en la sección anterior.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2bdb1f64-903f-42a4-b02a-e9cca8f0ceb2" alt="Diagrama de Componentes" width="700"/>
+</p>
+
+### Descripción de interfaces
+
+Como usted puede ver en el diagrama se incluyen diversas interfaces que encontrara descritas en breve.
+
+- **Page Request Interface:** Permite al **Frontend** solicitar páginas completas y enviar formularios sin recarga, a través de _**Inertia.js**_.
+- **Page Resolution Interface:** Transfiere la solicitud del usuario al **Backend**, quien responde con el componente y datos necesarios para el **Frontend**.
+- **Data Access Interface:** Facilita al **Backend** la consulta y manipulación de datos persistentes usando _**Eloquent**_, _**Query Builder**_ o _**PDO**_.
+
+### Justificacion de la Arquitectura
+
+Se ha optado por seguir la arquitectura clásica Modelo-Vista-Controlador (MVC) debido a sus múltiples ventajas: separación de responsabilidades, facilidad de prueba, y escalabilidad. Esta estructura permite distribuir de forma clara la lógica de negocio, la gestión de datos y la presentación, favoreciendo el mantenimiento y la evolución del sistema.
+
+Además, la elección de las tecnologías que implementan esta arquitectura se alinea con los requisitos no funcionales del sistema:
+
+- **Backend (Laravel):** Laravel incorpora herramientas que permiten mejorar el rendimiento, como el cacheo de vistas, rutas y respuestas; además del sistema de colas para ejecutar tareas pesadas de forma asincrónica (como generar PDFs o enviar correos).
+- Frontend (React): Aunque Laravel incluye soporte para Server Side Rendering, cada interacción del usuario implicaría una recarga completa de página. Para evitar esto y mejorar la experiencia del usuario, se seleccionó React, que permite renderizado dinámico y navegación asincrónica, reduciendo significativamente la latencia perceptible y la carga por solicitud al servidor (cuánto contenido se le pide al servidor por solicitud).
+
+En cuanto a la comunicación entre **Frontend** y **Backend**, se tomó una decisión clave: en lugar de usar _**APIs REST**_ o _**GraphQL**_, se adoptó _**Inertia.js**_. Esta tecnología permite conservar el control del routing en el Backend, lo cual favorece el correcto indexado por parte de los motores de búsqueda. Al tratarse de una aplicación con fines comerciales, esta elección favorece las estrategias de SEO, sin comprometer la experiencia de usuario ni introducir complejidad adicional.
 
 # *Diseño de interfaces*
 ## **Prototipo**
