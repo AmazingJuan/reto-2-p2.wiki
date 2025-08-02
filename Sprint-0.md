@@ -90,9 +90,9 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 ### **Sprint 1 Planning**
 
 # **Diseño de la arquitectura**
-### **Alcance**
-### **Dimensiones del sistema y requisitos No funcionales**
-### Modelado de dominio
+## Alcance
+## Dimensiones del sistema y requisitos No funcionales
+## Modelado de dominio
 A partir del análisis de dominio realizado, se identifican a continuación las principales entidades que conforman el dominio del negocio asociado al producto.
 
 - **Cliente**  
@@ -101,7 +101,7 @@ A partir del análisis de dominio realizado, se identifican a continuación las 
 - **Profesional**:
 
 
-### Descripción de los componentes
+## Descripción de los componentes
 
 El producto se construirá siguiendo una arquitectura MVC, teniendo esto en cuenta se proponen los siguientes componentes.
 
@@ -113,8 +113,8 @@ El producto se construirá siguiendo una arquitectura MVC, teniendo esto en cuen
 
 Se tomó una decisión clave respecto al mecanismo de comunicación entre el **Frontend** y el **Backend**. Mientras que en muchas aplicaciones modernas esta interacción se gestiona a través de APIs REST o GraphQL, en este caso se optó por una tecnología diferente: _**Inertia.js**_. Esta elección permite que el Backend mantenga el control del _routing_ de la aplicación, lo cual tiene implicaciones importantes. Al manejar las rutas del lado del servidor, se facilita el correcto indexado por parte de los motores de búsqueda, beneficiando el SEO. Dado que el producto es de carácter comercial, esta decisión abre la posibilidad de aplicar estrategias de optimización para buscadores desde la base misma de la arquitectura, sin requerir soluciones adicionales.
 
-### **Diagrama de componentes del sistema**
+## Diagrama de componentes del sistema
 
 # *Diseño de interfaces*
-### **Prototipo**
-### **Prueba de prototipo**
+## **Prototipo**
+## **Prueba de prototipo**
