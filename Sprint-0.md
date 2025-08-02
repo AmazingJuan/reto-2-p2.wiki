@@ -30,6 +30,20 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Glosario de términos**
 ## **Sección 2: Determinación de necesidades**
 ### **Requisitos funcionales**
+La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
+
+- **RF-01 Viusualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
+- **RF-02 Búsqueda de Servicios:** El sistema debe permitir al usuario buscar servicios específicos que ofrece Training Corporation.
+- **RF-03 Validación de acceso a cotización:** El sistema debe validar si el usuario tiene acceso a la funcionalidad de cotización mediante un código o credencial.
+- **RF-03 Establecer condiciones de cotización:** El sistema debe mostrar al cliente autorizado las condiciones necesarias para solicitar cotización (ej. horario, modalidad virtual/presencial).
+- **RF-04 Seleccionar profesional:** El sistema debe permitir al cliente seleccionar un profesional específico, si lo desea.
+- **RF-05 Enviar solicitud de cotización:** El sistema debe permitir al usuario enviar una solicitud de cotización sobre el servicio seleccionado (bajo las condiciones seleccionadas).
+- **RF-06 Visualizar solicitudes de cotización:** El sistema debe permitir al administrador ver todas las solicitudes de cotización enviadas por los clientes.
+- **RF-07 Visualización de solicitudes del cliente:** El sistema debe permitir al cliente ver sus solicitudes de cotización enviadas (con estado pendiente o generada).
+- **RF-08 Completar cotización con datos requeridos:** El sistema debe permitir al administrador llenar los campos necesarios para generar una cotización (precio, tiempos, observaciones, etc.).
+- **RF-09 Enviar cotización al cliente:** El sistema debe permitir al administrador enviar la cotización al cliente una vez completada (se envía por correo y a la aplicación).
+- **RF-10 
+
 ### **Exploración de antecedentes**
 #### Clarity: https://clarity.fm/
 
