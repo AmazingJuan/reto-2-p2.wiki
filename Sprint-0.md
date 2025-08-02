@@ -105,15 +105,23 @@ A partir del análisis de dominio realizado, se identifican a continuación las 
 
 El producto se construirá siguiendo una arquitectura MVC, teniendo esto en cuenta se proponen los siguientes componentes.
 
+
+### Subsistema Web App
+***
+
 - **Frontend:** Este componente es el encargado de renderizar las vistas. Ayuda a gestionar la navegación y capturar interacciones con el usuario (botones, forms, etc). La tecnología con la cuál se implementará este componente es _**React**_.
 - **Backend:** Este componente tiene la tarea de proveer los controladores necesarios para procesar la lógica de negocio, se comunica con el **Frontend** mediante el **Motor de Comunicación**. La tecnología usada para implementar este componente es __**Laravel**__.
-- **Motor de Comunicación:** La responsabilidad de este componente es la de comunicar el Frontend con el Backend para evitar usar APIs tradicionales. La tecnología escogida para representar este componente es __**Inertia.js**__.
-- **Base de Datos:** Este componente es el encargado de almacenar datos persistentes y garantizar integridad y rendimiento en las consultas. La tecnología a utilizar es __**MySQL**__.
-- **Servicio de Acceso a Datos:** La responsabilidad de este componente es representar las relaciones entre entidades, además de eso es un puente entre el **Backend** y la **Base de datos**. Para llevar a cabo la tarea de este componente se utiliza __**Eloquent ORM**__, _**Query Builder**_, _**PDO**_.
+- **Communication Engine:** La responsabilidad de este componente es la de comunicar el **Frontend** con el **Backend** para evitar usar APIs tradicionales. La tecnología escogida para representar este componente es __**Inertia.js**__.
 
-Se tomó una decisión clave respecto al mecanismo de comunicación entre el **Frontend** y el **Backend**. Mientras que en muchas aplicaciones modernas esta interacción se gestiona a través de APIs REST o GraphQL, en este caso se optó por una tecnología diferente: _**Inertia.js**_. Esta elección permite que el Backend mantenga el control del _routing_ de la aplicación, lo cual tiene implicaciones importantes. Al manejar las rutas del lado del servidor, se facilita el correcto indexado por parte de los motores de búsqueda, beneficiando el SEO. Dado que el producto es de carácter comercial, esta decisión abre la posibilidad de aplicar estrategias de optimización para buscadores desde la base misma de la arquitectura, sin requerir soluciones adicionales.
+### Subsistema Data Persistence
+
+***
+- **Database:** Este componente es el encargado de almacenar datos persistentes y garantizar integridad y rendimiento en las consultas. La tecnología a utilizar es __**MySQL**__.
+- **Data Access Service:** Actuar como puente entre la lógica del _**Backend**_ y _**Database**_. Modela las entidades del dominio, gestiona las relaciones entre ellas y realiza consultas eficientes. Para llevar a cabo la tarea de este componente se utiliza __**Eloquent ORM**__, _**Query Builder**_, _**PDO**_.
 
 ## Diagrama de componentes del sistema
+
+Se tomó una decisión clave respecto al mecanismo de comunicación entre el **Frontend** y el **Backend**. Mientras que en muchas aplicaciones modernas esta interacción se gestiona a través de APIs REST o GraphQL, en este caso se optó por una tecnología diferente: _**Inertia.js**_. Esta elección permite que el Backend mantenga el control del _routing_ de la aplicación, lo cual tiene implicaciones importantes. Al manejar las rutas del lado del servidor, se facilita el correcto indexado por parte de los motores de búsqueda, beneficiando el SEO. Dado que el producto es de carácter comercial, esta decisión abre la posibilidad de aplicar estrategias de optimización para buscadores desde la base misma de la arquitectura, sin requerir soluciones adicionales.
 
 # *Diseño de interfaces*
 ## **Prototipo**
