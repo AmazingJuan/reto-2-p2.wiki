@@ -4,7 +4,7 @@
 ### **Descripción del problema y su solución software**
 
 La empresa Training Corporation necesita modernizar la forma en que presenta sus servicios. Actualmente, este proceso no está integrado digitalmente, lo que limita la capacidad de la empresa para relacionarse con potenciales clientes.
-Para solucionar esto, se propone el desarrollo de una plataforma digital que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio de servicios. Esta solución permitirá a los clientes explorar de manera interactiva los servicios ofrecidos, facilitando una experiencia más dinámica y personalizada.
+Para solucionar esto, se propone el desarrollo de una plataforma digital que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio de servicios, así cómo generar de manera inmediata cotizaciones. Esta solución permitirá a los clientes explorar de manera interactiva los servicios ofrecidos, facilitando una experiencia más dinámica y personalizada.
 
 ### **Personas y roles del proyecto**
 <table>
@@ -26,13 +26,21 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 </table>
 
 ### **Público objetivo y contexto**
+
+#### 1. Clientes potenciales de la empresa Training Corporation
+- **Descripción**: Personas interesadas en conocer los servicios de la empresa. Pueden ser empresarios, emprendedores o simplemente usuarios que requieran el uso de los servicios ofrecidos por la empresa.
+- **Interacciones**:
+  - Exploran el portafolio de servicios.
+  - Solicitan cotizaciones de un servicio directo a su correo.
+  - Se registran en el sistema.
+
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
 ## **Sección 2: Determinación de necesidades**
 ### **Requisitos funcionales**
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
 
-- **RF-01 Viusualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
+- **RF-01 Visualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
 - **RF-02 Búsqueda de Servicios:** El sistema debe permitir al usuario buscar servicios específicos que ofrece Training Corporation.
 - **RF-03 Validación de acceso a cotización:** El sistema debe validar si el usuario tiene acceso a la funcionalidad de cotización mediante un código o credencial.
 - **RF-03 Establecer condiciones de cotización:** El sistema debe mostrar al cliente autorizado las condiciones necesarias para solicitar cotización (ej. horario, modalidad virtual/presencial).
@@ -91,7 +99,23 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 
 # **Diseño de la arquitectura**
 ## Alcance
+El desarrollo de este sistema a lo largo del semetre se enfocará en cubrir las funcionalidades esenciales que permitan validar la propuesta de valor de la trasnformacion digital del portafolio de servicios, facilitando la interacción inicial entre los clientes y la empresa de una forma automatizada.
+Lo que se espera es validar la viabilidad tanto técnica como funcional del sistema, reducir tiempos de respuesta en las cotizaciones y la atención a clientes potenciales y sentar las bases de un ecosistema digital escalable junto con su sitio web existente para la empresa.
+
 ## Dimensiones del sistema y requisitos No funcionales
+El sistema está diseñado para operar en escernario de un uso constante.
+
+### Requisitos no funcionales del sistema
+
+- **RNF 01 Tiempo de respuesta:** El sistema no debe superar los 2 segundos se carga en condiciones normales de conexión.
+- **RNF 02 Generación de cotizaciones:** La generación automática de cotizaciones deberá generarse y enviarse al correo registrado por el usuario en menos de 10 sgundos, facilitando la visualización para el cliente
+- **RNF 03 Disponibilidad:** El sistema debe estar disponible al menos el 99% del tiempo para todos los usuarios.
+- **RNF 04 Compatibilidad:** El sistema debe ser accesible desde distintos sistemas operativos, al menos Windows, Linux y MacOS así como Android e IOs para móviles.
+- **RNF 05 Seguridad:** Se deben garantizar la seguridad de los datos de los clientes registrados.
+- **RNF 06 Privacidad:** Se debe garantizar que el acceso tanto a las cotizaciones como al portafolio de servicios en general no sea asequible para la competencia de Training corporation, solamente para aquel público objetivo.
+- **RNF 07 Escalabilidad:** El sistema debe poder ser escalable para poder integrarse al ecosistema ya existente de la empresa.
+- **RNF 08 Usabilidad:** Este será un aspecto clave, el sistema debe poseer una interfaz clara, intuitiva y adaptada a usuarios no técnicos, con diseño responsive para uso desde teléfonos y tabletas, y procesos guiados para cotización y seguimiento al usuario.
+ 
 ## Modelado de dominio
 A partir del análisis de dominio realizado, se identifican a continuación las principales entidades que conforman el dominio del negocio asociado al producto.
 
