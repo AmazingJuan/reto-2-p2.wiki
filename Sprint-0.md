@@ -37,7 +37,7 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
 ## **Sección 2: Determinación de necesidades**
-### **Requisitos funcionales**
+### **Requisitos Funcionales**
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
 
 - **RF-01 Visualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
@@ -102,8 +102,8 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 El desarrollo de este sistema a lo largo del semetre se enfocará en cubrir las funcionalidades esenciales que permitan validar la propuesta de valor de la trasnformacion digital del portafolio de servicios, facilitando la interacción inicial entre los clientes y la empresa de una forma automatizada.
 Lo que se espera es validar la viabilidad tanto técnica como funcional del sistema, reducir tiempos de respuesta en las cotizaciones y la atención a clientes potenciales y sentar las bases de un ecosistema digital escalable junto con su sitio web existente para la empresa.
 
-## Dimensiones del sistema y requisitos No funcionales
-El sistema está diseñado para operar en escernario de un uso constante.
+## Dimensiones del sistema y requisitos No Funcionales
+El sistema está diseñado para operar en escenario de un uso constante.
 
 ### Requisitos no funcionales del sistema
 
