@@ -56,17 +56,21 @@ Durante todo el documento usted encontrará las siguientes palabras y nos gustar
 ### **Requisitos Funcionales**
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
 
-- **RF-01 Visualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation. PENEEE
-- **RF-02 Búsqueda de Servicios:** El sistema debe permitir al usuario buscar servicios específicos que ofrece Training Corporation.
-- **RF-03 Validación de acceso a cotización:** El sistema debe validar si el usuario tiene acceso a la funcionalidad de cotización mediante un código o credencial.
-- **RF-03 Establecer condiciones de cotización:** El sistema debe mostrar al cliente autorizado las condiciones necesarias para solicitar cotización (ej. horario, modalidad virtual/presencial).
-- **RF-04 Seleccionar profesional:** El sistema debe permitir al cliente seleccionar un profesional específico, si lo desea.
-- **RF-05 Enviar solicitud de cotización:** El sistema debe permitir al usuario enviar una solicitud de cotización sobre el servicio seleccionado (bajo las condiciones seleccionadas).
-- **RF-06 Visualizar solicitudes de cotización:** El sistema debe permitir al administrador ver todas las solicitudes de cotización enviadas por los clientes.
-- **RF-07 Visualización de solicitudes del cliente:** El sistema debe permitir al cliente ver sus solicitudes de cotización enviadas (con estado pendiente o generada).
-- **RF-08 Completar cotización con datos requeridos:** El sistema debe permitir al administrador llenar los campos necesarios para generar una cotización (precio, tiempos, observaciones, etc.).
-- **RF-09 Enviar cotización al cliente:** El sistema debe permitir al administrador enviar la cotización al cliente una vez completada (se envía por correo y a la aplicación).
-- **RF-10 
+- **RF-01 Visualización de Portafolio**: El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
+- **RF-02 Validación de acceso a cotización**: El sistema debe permitir al cliente autorizado iniciar sesión.
+- **RF-03 Establecer condiciones de cotización**: El sistema debe mostrar al cliente autorizado las condiciones necesarias para solicitar cotización (ej. horario, modalidad virtual/presencial).
+- **RF-04 Mostrar profesionales**: El sistema debe mostrar el abstract de los profesionales disponibles para los servicios seleccionados.
+- **RF-05 Búsqueda de profesionales**: El sistema debe permitir al cliente filtrar los profesionales segun diversos parametros (a definirsi lo ).
+- **RF-06 Seleccionar profesional**: El sistema debe permitir al cliente seleccionar un profesional específico, si lo desea.
+- **RF-07 Enviar solicitud de cotización**: El sistema debe permitir al usuario enviar una solicitud de cotización sobre el o los servicios seleccionados (bajo las condiciones seleccionadas).
+- **RF-08 Visualizar cotizaciones**: El sistema debe permitir al administrador ver todas las solicitudes de cotización enviadas por los clientes.
+- **RF-09 Visualización de solicitudes**: El sistema debe permitir al cliente ver sus solicitudes de cotización enviadas (con estado pendiente o generada).
+- **RF-10 Solicitud de Registro de cliente**: El sistema debe permitir al cliente no autorizado registrar una cuenta en la aplicación (la cuenta queda pendiente a ser autorizada por un administrador).
+- **RF-11 Búsqueda de transportes**: El sistema debe ser capaz de buscar viajes disponibles en entidades de transporte para los servicios presenciales que donde se requiera la presencia del profesional fuera de la ciudad.
+- **RF-12 Autorización de Cliente**: El sistema debe permitir el administrador autorizar o rechazar la solicitud de registro de los nuevos clientes.
+- **RF-13 Editar perfil**: El sistema debe permitir a los usuarios (clientes/administradores) editar aspectos básicos de su perfil (foto, contraseña, correo, etc).
+- **RF-14 Notificacion es automaticas**: El sistema debe enviar notificaciones por medio de correo de acciones relevantes que haya hecho el cliente en la aplicación (solicitud de cotización, cambios relevantes de seguridad, generaciones de cotización).
+- **RF-15 Generación de Cotización**: Según los servicios y condiciones seleccionadas, el sistema debe generar una cotización en formato PDF.
 
 ### **Exploración de antecedentes**
 #### Clarity: https://clarity.fm/
