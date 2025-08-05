@@ -75,7 +75,7 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 - **Seguridad:** uso de https, microsoft defender y NSIT
 - **Diferencial:** Esta aplicación, cobra el servicio por unidad de tiempo y además tienen paquetes de servicio para soluciones repetibles o comunes, y tienen una variedad muy extensa de prestación de servicios. En cambio, el producto a desarrollar es más centralizado en la especialidad de la empresa. 
 
-![Imagen de WhatsApp 2025-07-30 a las 09 27 47_4b6fc9ce](https://github.com/user-attachments/assets/5e2ca5b9-c291-4ee7-bdd2-dc39a5c43866)
+<img width="700" height="400" src="https://github.com/user-attachments/assets/5e2ca5b9-c291-4ee7-bdd2-dc39a5c43866" />
 ![Imagen de WhatsApp 2025-07-30 a las 09 27 46_ccbfaef2](https://github.com/user-attachments/assets/98f6c0f4-ac85-4e1d-bf45-ebdfd529c41b)
 ![Imagen de WhatsApp 2025-07-30 a las 09 27 45_ddc74728](https://github.com/user-attachments/assets/b677c944-bacc-464c-ad42-b364f2aab9a8)
 
