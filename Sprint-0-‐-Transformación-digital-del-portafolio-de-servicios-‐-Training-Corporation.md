@@ -4,7 +4,7 @@
 ### **Descripción del problema y su solución software**
 
 La empresa Training Corporation necesita modernizar la forma en que presenta sus servicios. Actualmente, este proceso no está integrado digitalmente, lo que limita la capacidad de la empresa para relacionarse con potenciales clientes.
-Para solucionar esto, se propone el desarrollo de una plataforma digital que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio de servicios, así cómo generar de manera inmediata cotizaciones. Esta solución permitirá a los clientes explorar de manera interactiva los servicios ofrecidos, facilitando una experiencia más dinámica y personalizada.
+Para solucionar esto, se propone el desarrollo de una aplicación web que se integra con el sitio web actual de la empresa, que permita a los clientes explorar de forma interactiva dicho portafolio de servicios, así cómo generar de manera inmediata cotizaciones. Esta solución permitirá a los clientes explorar de manera interactiva los servicios ofrecidos, facilitando una experiencia más dinámica y personalizada.
 
 ### **Personas y roles del proyecto**
 <table>
@@ -34,13 +34,29 @@ Para solucionar esto, se propone el desarrollo de una plataforma digital que se 
   - Solicitan cotizaciones de un servicio directo a su correo.
   - Se registran en el sistema.
 
+#### 2. Trabajadores de la empresa Training Corporation
+- **Descripción**: Son personas contratadas por la empresa Training Corporation, que tienen el conocimiento suficiente para poder aceptar o rechazar posibles clientes.
+- **Interacciones**:
+  - Exploran el portafolio de servicios.
+  - Autorizan nuevos clientes a acceder al módulo de cotizaciones.
+
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
+Durante todo el documento usted encontrará las siguientes palabras y nos gustaría que entendiera las definiciones que engloban a cada una:
+- **Training Corporation**: Es una empresa con mas de 20 años de experiencia brindando servicios de asesoría, consultoría, y formación en diferentes líneas de negocio, como lo son _Sistemas de Gestión de Calidad_, _Sistemas de Gestión de Seguridad y Salud en el Trabajo_, _Seguridad de la Información y Ciberseguridad_, entre otros.
+- **Línea de negocio**: Las líneas de negocio son los diferentes sectores en los cuales la empresa puede prestar servicios (Consultoría, Auditoría, Formación).
+- **Aplicación Web**: Entiendase una aplicación web como una aplicación que se accede mediante cualquier navegador y se diferencia de los sitios web por su componente dinámico. En este tipo de aplicaciones hay interactividad con el usuario.
+- **Consultoría**: Cuando hablamos de consultoria nos referemos a los servicios donde el cliente recibe asesoría por parte de un profesional experimentado en una línea de negocio especifica.
+- **Auditoria**: Una auditoría consiste en una revisión de los procedimientos de una empresa en una línea de negocio especifica, generalmente es solicitada cuando se busca revisar si se cumplen una serie de lineamientos que rigen el área de negocio.
+- **Formación**: Como su nombre lo dice, los servicios de formación tienen como objetivo hacer que un profesional con experiencia comparta conocimiento con una o más personas acerca de lineas de negocio específicas.
+- **Cotización**: Una cotización en nuestro contexto se refiere a un documento donde se detallan los valores que generan el o los servicios elegidos, exponiendo todo tipo de costos que el cliente debe conocer.
+- **Profesional**: Se refiere a una persona especializada en un área del conocimiento que es capaz de prestar servicios para la empresa _Training Corporation_.
+
 ## **Sección 2: Determinación de necesidades**
 ### **Requisitos Funcionales**
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
 
-- **RF-01 Visualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
+- **RF-01 Visualizar Servicios:** El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation. PENEEE
 - **RF-02 Búsqueda de Servicios:** El sistema debe permitir al usuario buscar servicios específicos que ofrece Training Corporation.
 - **RF-03 Validación de acceso a cotización:** El sistema debe validar si el usuario tiene acceso a la funcionalidad de cotización mediante un código o credencial.
 - **RF-03 Establecer condiciones de cotización:** El sistema debe mostrar al cliente autorizado las condiciones necesarias para solicitar cotización (ej. horario, modalidad virtual/presencial).
@@ -108,14 +124,14 @@ El sistema está diseñado para operar en escenario de un uso constante.
 
 ### Requisitos no funcionales del sistema
 
-- **RNF 01 Tiempo de respuesta:** El sistema no debe superar los 2 segundos se carga en condiciones normales de conexión.
-- **RNF 02 Generación de cotizaciones:** La generación automática de cotizaciones deberá generarse y enviarse al correo registrado por el usuario en menos de 10 sgundos, facilitando la visualización para el cliente
-- **RNF 03 Disponibilidad:** El sistema debe estar disponible al menos el 99% del tiempo para todos los usuarios.
-- **RNF 04 Compatibilidad:** El sistema debe ser accesible desde distintos sistemas operativos, al menos Windows, Linux y MacOS así como Android e IOs para móviles.
-- **RNF 05 Seguridad:** Se deben garantizar la seguridad de los datos de los clientes registrados.
-- **RNF 06 Privacidad:** Se debe garantizar que el acceso tanto a las cotizaciones como al portafolio de servicios en general no sea asequible para la competencia de Training corporation, solamente para aquel público objetivo.
-- **RNF 07 Escalabilidad:** El sistema debe poder ser escalable para poder integrarse al ecosistema ya existente de la empresa.
-- **RNF 08 Usabilidad:** Este será un aspecto clave, el sistema debe poseer una interfaz clara, intuitiva y adaptada a usuarios no técnicos, con diseño responsive para uso desde teléfonos y tabletas, y procesos guiados para cotización y seguimiento al usuario.
+- **RNF-01 Tiempo de respuesta**: El sistema no debe superar los 2 segundos se carga en condiciones normales de conexión.
+- **RNF-02 Generación de cotizaciones**: La generación automática de cotizaciones deberá generarse y enviarse al correo registrado por el usuario en menos de 10 sgundos, facilitando la visualización para el cliente
+- **RNF-03 Disponibilidad**: El sistema debe estar disponible al menos el 99% del tiempo para todos los usuarios.
+- **RNF-04 Compatibilidad**: El sistema debe ser accesible desde distintos sistemas operativos, al menos Windows, Linux y MacOS así como Android e IOs para móviles.
+- **RNF-05 Seguridad**: Se deben garantizar la seguridad de los datos de los clientes registrados.
+- **RNF-06 Privacidad**: Se debe garantizar que el acceso tanto a las cotizaciones como al portafolio de servicios en general no sea asequible para la competencia de Training corporation, solamente para aquel público objetivo.
+- **RNF-07 Escalabilidad**: El sistema debe poder ser escalable para poder integrarse al ecosistema ya existente de la empresa.
+- **RNF-08 Usabilidad**: Este será un aspecto clave, el sistema debe poseer una interfaz clara, intuitiva y adaptada a usuarios no técnicos, con diseño responsive para uso desde teléfonos y tabletas, y procesos guiados para cotización y seguimiento al usuario.
  
 ## Modelado de dominio
 A partir del análisis de dominio realizado, se identifican a continuación las principales entidades que conforman el dominio del negocio asociado al producto.
@@ -124,7 +140,6 @@ A partir del análisis de dominio realizado, se identifican a continuación las 
 - **Servicio**:
 - **Administrador**:
 - **Profesional**:
-
 
 ## Descripción de los componentes
 
