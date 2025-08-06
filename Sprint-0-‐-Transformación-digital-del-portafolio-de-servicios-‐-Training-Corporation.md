@@ -138,7 +138,8 @@ Los resultados frente a la información de las entrevistas se listan a continuac
 ## **Sección 3: User Story Mapping y Backlog del producto**
 ### **Story Mapping**
 
-[User Story Map (Basic).pdf](https://github.com/user-attachments/files/21610794/User.Story.Map.Basic.pdf)
+![User Story Map (Basic)](https://github.com/user-attachments/assets/217cad80-82e2-4f00-8ead-bf2d79a05cd9)
+
 
 
 ### **Backlog**
