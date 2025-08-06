@@ -68,13 +68,7 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 - [Primera interacción](https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO)
 - [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ)
 
-Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. Se toman como ceremonias para la evaluación del proyecto. :)
-
-<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/3f2cf36f-2a93-4650-b8d3-a342a9a60c23" />
-<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/72883031-22a2-43c6-a228-01861df44cb5" />
-<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c018beb7-1850-432e-8e33-e765dbd1d6d8" />
-
-
+Con estas interacciones usted puede evidenciar que todos los miembros colaboraron en la elicitación de requisitos.
 
 Los resultados frente a la información de las entrevistas se listan a continuación:
 
@@ -144,6 +138,8 @@ Dada las dimensiones del documento se adjunta un archivo PDF para que lo visuali
 
 Usted encontrará el proyecto de GitHub que contiene el backlog en el siguiente [link](https://github.com/users/AmazingJuan/projects/10/views/5).
 ### **Sprint 1 Planning**
+
+Dado la integración con GitHub Projects, usted puede encontrar la planeación de todos los Sprints en el link anterior, incluida la estimación y los responsables. Sin embargo vuelvemos a reiterar el [enlace de acceso](https://github.com/users/AmazingJuan/projects/10/views/5).
 
 # **Diseño de la arquitectura**
 ## Alcance
@@ -225,7 +221,9 @@ En cuanto a la comunicación entre **Frontend** y **Backend**, se tomó una deci
 
 # *Diseño de interfaces*
 ## **Prototipo**
-_**https://www.figma.com/proto/cMOBpx0dI6sTIrKlO0jFEK/Training-Corporation-Prototipo?node-id=2-2&p=f&t=H4GtJ0TgjRXyjxv7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2**_
+
+Usted puede acceder al prototipo interactivo mediante el siguiente [link](https://www.figma.com/proto/cMOBpx0dI6sTIrKlO0jFEK/Training-Corporation-Prototipo?node-id=2-2&p=f&t=H4GtJ0TgjRXyjxv7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2).
+
 ## **Prueba de prototipo**
 
 <table border="1" cellpadding="5" cellspacing="0">
@@ -360,3 +358,24 @@ _**https://www.figma.com/proto/cMOBpx0dI6sTIrKlO0jFEK/Training-Corporation-Proto
     </tr>
   </tbody>
 </table>
+
+# Ceremonias
+Durante este Sprint se tuvieron diversos espacios donde pudimos reunirnos y charlar sobre el proyecto, dada la naturaleza introuctoria de este Sprint no se incluyeron Dialy Meetings, sino interacción por chat y entrevistas. Véase los siguientes recursos:
+
+- [Primera interacción](https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO)
+- [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ)
+
+A continuación se muestra la interacción via WhatsApp con el cliente.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3f2cf36f-2a93-4650-b8d3-a342a9a60c23" alt="Vista del Backlog" width="700" height="500"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/72883031-22a2-43c6-a228-01861df44cb5" alt="Vista del Board" width="700" height="500"/>
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c018beb7-1850-432e-8e33-e765dbd1d6d8" alt="Detalle de ítem del proyecto" width="400" height="300"/>
+</p>
+
