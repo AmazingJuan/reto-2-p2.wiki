@@ -65,7 +65,7 @@ Durante todo el documento usted encontrará las siguientes palabras y nos gustar
 ### **Requisitos Funcionales**
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, como siguiente se adjuntan las evidencias de trabajo y entrevista con el acompañante de Training Corporation,
 
-Primera interacción: **https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO**
+Primera interacción: **https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO** <br>
 Segunda interacción: **https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ**
 
 Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. Se toman como ceremonias para la evaluación del proyecto. :)
