@@ -137,13 +137,12 @@ Los resultados frente a la información de las entrevistas se listan a continuac
 
 ## **Sección 3: User Story Mapping y Backlog del producto**
 ### **Story Mapping**
-
-![User Story Map (Basic)](https://github.com/user-attachments/assets/217cad80-82e2-4f00-8ead-bf2d79a05cd9)
-
-
+Dada las dimensiones del documento se adjunta un archivo PDF para que lo visualice sin perder la calidad:
+- [User Story Map  - Reto 2](https://github.com/user-attachments/files/21610811/User.Story.Map.-.Reto.2.pdf)
 
 ### **Backlog**
-**https://github.com/users/AmazingJuan/projects/10/views/5**
+
+Usted encontrará el proyecto de GitHub que contiene el backlog en el siguiente [link](https://github.com/users/AmazingJuan/projects/10/views/5).
 ### **Sprint 1 Planning**
 
 # **Diseño de la arquitectura**
