@@ -66,7 +66,7 @@ Durante todo el documento usted encontrará las siguientes palabras y nos gustar
 La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, como siguiente se adjuntan las evidencias de trabajo y entrevista con el acompañante de Training Corporation,
 
 - [Primera interacción](https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO)
-- [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ)
+- [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBpshuNqbi5zIjocR5poMtYA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Wjrfxy)
 
 Con estas interacciones usted puede evidenciar que todos los miembros colaboraron en la elicitación de requisitos.
 
@@ -163,10 +163,14 @@ El sistema está diseñado para operar en escenario de un uso constante.
 ## Modelado de dominio
 A partir del análisis de dominio realizado, se identifican a continuación las principales entidades que conforman el dominio del negocio asociado al producto.
 
-- **Cliente**  
-- **Servicio**:
-- **Administrador**:
-- **Profesional**:
+- **Client**: Representa a un usuario registrado que puede solicitar cotizaciones de servicios.
+- **Service**: Representa un servicio ofrecido por la empresa, como formación o asesoría, con ciertas condiciones.
+- **Administrator**: Usuario del sistema con permisos para autorizar accesos y revisar cotizaciones.
+- **Professional**: Persona calificada para prestar uno o varios servicios ofrecidos por la empresa.
+- **Quotation**: Documento generado por el sistema que contiene los servicios seleccionados, sus condiciones y el valor total.
+- **AccessAuthorization**: Representa el control de acceso de un cliente al sistema, determinado por la aprobación o rechazo de un administrador.
+- **ServiceItem**: Representa un servicio específico solicitado dentro de una cotización, con condiciones particulares y un profesional asignado.
+- **User**: Clase base que representa cualquier entidad autenticada en el sistema, como cliente, profesional o administrador.
 
 He aquí el diagrama de clases que muestra las relaciones entre las entidades:
 
@@ -363,7 +367,7 @@ Usted puede acceder al prototipo interactivo mediante el siguiente [link](https:
 Durante este Sprint se tuvieron diversos espacios donde pudimos reunirnos y charlar sobre el proyecto, dada la naturaleza introuctoria de este Sprint no se incluyeron Dialy Meetings, sino interacción por chat y entrevistas. Véase los siguientes recursos:
 
 - [Primera interacción](https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO)
-- [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ)
+- [Segunda interacción](https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBpshuNqbi5zIjocR5poMtYA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Wjrfxy)
 
 A continuación se muestra la interacción via WhatsApp con el cliente.
 
