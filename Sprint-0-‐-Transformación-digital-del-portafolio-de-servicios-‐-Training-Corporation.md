@@ -175,7 +175,7 @@ A partir del análisis de dominio realizado, se identifican a continuación las 
 He aquí el diagrama de clases que muestra las relaciones entre las entidades:
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/11132e07-a997-4837-9aa2-212ed04f59e0" alt="Diagrama de Clases" width="700"/>
+  <img src="https://github.com/user-attachments/assets/1c50bf1a-ac0b-4a2e-9896-20341e1d588c" alt="Diagrama de Clases" width="700"/>
 </p>
 
 ## Descripción de los componentes
