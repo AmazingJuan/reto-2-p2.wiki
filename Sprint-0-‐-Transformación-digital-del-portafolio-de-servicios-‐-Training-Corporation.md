@@ -27,6 +27,22 @@ Para solucionar esto, se propone el desarrollo de una aplicación web que se int
 
 ### **Público objetivo y contexto**
 
+El público objetivo de este proyecto se divide en dos grupos principales:
+
+Por un lado, los **clientes potenciales**, como empresarios, emprendedores o usuarios interesados en los servicios de la empresa. Ellos exploran el portafolio, solicitan cotizaciones y se registran en el sistema.
+
+Por otro, los **administradores y directivos**, encargados de la gestión interna. Estos exploran el portafolio, autorizan el acceso de nuevos clientes al módulo de cotizaciones y supervisan el buen funcionamiento del sistema.
+
+#### Diagrama de contexto
+
+Para ilustrar de una forma un poco más visual las interacciones del sistema presentamos un diagrama de contexto que evidencia de manera más clara todo el proceso
+
+<hr>
+<img src="https://github.com/user-attachments/assets/19ddcf15-4d0a-4b7a-9b8d-20c14c1d4919" style="margin: 50px;">
+<hr>
+
+### **Descripción del proceso de interacción**
+
 #### 1. Clientes potenciales de la empresa Training Corporation
 - **Descripción**: Personas interesadas en conocer y/o adquirir los servicios de la empresa. Pueden ser empresarios, emprendedores o simplemente usuarios que requieran el uso de los servicios ofrecidos por la empresa.
 - **Interacciones**:
@@ -41,15 +57,6 @@ Para solucionar esto, se propone el desarrollo de una aplicación web que se int
   - Autorizan nuevos clientes a acceder al módulo de cotizaciones.
   - Monitorean que el portafolio esté funcionando correctamente.
 
-#### Diagrama de contexto
-
-Para ilustrar de una forma un poco más visual las interacciones del sistema presentamos un diagrama de contexto que evidencia de manera más clara todo el proceso
-
-<hr>
-<img src="https://github.com/user-attachments/assets/19ddcf15-4d0a-4b7a-9b8d-20c14c1d4919" style="margin: 50px;">
-<hr>
-
-### **Descripción del proceso de interacción**
 ### **Glosario de términos**
 Durante todo el documento usted encontrará las siguientes palabras y nos gustaría que entendiera las definiciones que engloban a cada una:
 - **Training Corporation**: Es una empresa con mas de 20 años de experiencia brindando servicios de asesoría, consultoría, y formación en diferentes líneas de negocio, como lo son _Sistemas de Gestión de Calidad_, _Sistemas de Gestión de Seguridad y Salud en el Trabajo_, _Seguridad de la Información y Ciberseguridad_, entre otros.
