@@ -150,8 +150,9 @@ Dado la integración con GitHub Projects, usted puede encontrar la planeación d
 
 # **Diseño de la arquitectura**
 ## Alcance
-El desarrollo de este sistema a lo largo del semetre se enfocará en cubrir las funcionalidades esenciales que permitan validar la propuesta de valor de la trasnformacion digital del portafolio de servicios, facilitando la interacción inicial entre los clientes y la empresa de una forma automatizada.
-Lo que se espera es validar la viabilidad tanto técnica como funcional del sistema, reducir tiempos de respuesta en las cotizaciones y la atención a clientes potenciales y sentar las bases de un ecosistema digital escalable junto con su sitio web existente para la empresa.
+Durante el semestre, el desarrollo del sistema se enfocará en implementar las funcionalidades esenciales que materialicen la transformación digital del portafolio de servicios de la empresa. Esta transformación tiene como propósito modernizar y automatizar los procesos de interacción inicial con los clientes, permitiéndoles explorar los servicios disponibles, registrarse fácilmente y solicitar cotizaciones de manera ágil.
+
+Con este enfoque, se busca optimizar la atención a los clientes potenciales, reduciendo los tiempos de respuesta y mejorando la eficiencia operativa. Además, el sistema estará diseñado con una arquitectura que permita su crecimiento y evolución en el tiempo, sentando así las bases para un ecosistema digital sólido, escalable e integrado con el sitio web actual de la empresa.
 
 ## Dimensiones del sistema y requisitos No Funcionales
 El sistema está diseñado para operar en escenario de un uso constante.
