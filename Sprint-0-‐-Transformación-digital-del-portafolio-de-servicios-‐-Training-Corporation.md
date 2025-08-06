@@ -34,11 +34,12 @@ Para solucionar esto, se propone el desarrollo de una aplicación web que se int
   - Solicitan cotizaciones de un servicio directo a su correo.
   - Se registran en el sistema.
 
-#### 2. Trabajadores de la empresa Training Corporation
-- **Descripción**: Son personas contratadas por la empresa Training Corporation, que tienen el conocimiento suficiente para poder aceptar o rechazar posibles clientes.
+#### 2. Administradores y directivos de la empresa Training Corporation
+- **Descripción**: Son aquellas personas que trabajan en la empresa y se encargan de toda la parte administrativa, ya sea contratando profesionales, consiguiendo clientes o simplemente gestionando que la empresa fluya correctamente.
 - **Interacciones**:
   - Exploran el portafolio de servicios.
   - Autorizan nuevos clientes a acceder al módulo de cotizaciones.
+  - Monitorean que el portafolio esté funcionando correctamente. 
 
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
