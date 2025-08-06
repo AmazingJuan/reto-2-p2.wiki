@@ -192,4 +192,5 @@ En cuanto a la comunicación entre **Frontend** y **Backend**, se tomó una deci
 
 # *Diseño de interfaces*
 ## **Prototipo**
+_**https://www.figma.com/design/cMOBpx0dI6sTIrKlO0jFEK/Training-Corporation-Prototipo?node-id=0-1&t=Z57R2PKyMVz8eqWM-1**_
 ## **Prueba de prototipo**
