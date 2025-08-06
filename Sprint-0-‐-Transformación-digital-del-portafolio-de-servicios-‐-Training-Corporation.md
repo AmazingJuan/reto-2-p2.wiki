@@ -28,7 +28,7 @@ Para solucionar esto, se propone el desarrollo de una aplicación web que se int
 ### **Público objetivo y contexto**
 
 #### 1. Clientes potenciales de la empresa Training Corporation
-- **Descripción**: Personas interesadas en conocer los servicios de la empresa. Pueden ser empresarios, emprendedores o simplemente usuarios que requieran el uso de los servicios ofrecidos por la empresa.
+- **Descripción**: Personas interesadas en conocer y/o adquirir los servicios de la empresa. Pueden ser empresarios, emprendedores o simplemente usuarios que requieran el uso de los servicios ofrecidos por la empresa.
 - **Interacciones**:
   - Exploran el portafolio de servicios.
   - Solicitan cotizaciones de un servicio directo a su correo.
