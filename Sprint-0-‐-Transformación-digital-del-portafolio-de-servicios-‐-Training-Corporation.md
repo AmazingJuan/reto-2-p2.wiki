@@ -70,9 +70,9 @@ Segunda interacción: **https://eafit-my.sharepoint.com/:v:/g/personal/jpavendan
 
 Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. Se toman como ceremonias para la evaluación del proyecto. :)
 
-<img width="925" height="617" alt="image" src="https://github.com/user-attachments/assets/3f2cf36f-2a93-4650-b8d3-a342a9a60c23" />
-<img width="932" height="500" alt="image" src="https://github.com/user-attachments/assets/72883031-22a2-43c6-a228-01861df44cb5" />
-<img width="475" height="479" alt="image" src="https://github.com/user-attachments/assets/c018beb7-1850-432e-8e33-e765dbd1d6d8" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/3f2cf36f-2a93-4650-b8d3-a342a9a60c23" />
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/72883031-22a2-43c6-a228-01861df44cb5" />
+<img width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/c018beb7-1850-432e-8e33-e765dbd1d6d8" />
 
 
 
