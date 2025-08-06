@@ -194,3 +194,136 @@ En cuanto a la comunicación entre **Frontend** y **Backend**, se tomó una deci
 ## **Prototipo**
 _**https://www.figma.com/proto/cMOBpx0dI6sTIrKlO0jFEK/Training-Corporation-Prototipo?node-id=2-2&p=f&t=H4GtJ0TgjRXyjxv7-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2%3A2**_
 ## **Prueba de prototipo**
+
+<table border="1" cellpadding="5" cellspacing="0">
+  <thead>
+    <tr>
+      <th>ID de Caso</th>
+      <th>Escenario</th>
+      <th>Pasos de Prueba</th>
+      <th>Resultado Esperado</th>
+      <th>Resultado Obtenido ()</th>
+      <th>Estatus</th>
+      <th>Comentarios</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>HU-01-CP1</td>
+      <td>El cliente visualiza todos los servicios que ofrecen las líneas de negocio.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en la línea de negocio querida.<br>Visualizar servicios.</td>
+      <td>El sistema debe mostrar el portafolio de servicios que ofrece esa línea de negocio.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-02-CP1</td>
+      <td>El cliente autorizado accede al sistema.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en ‘registrar’.<br>Llenar los datos pedidos.<br>Hacer clic en ‘registrar’.<br>Esperar autorización por parte del administrador.<br>Iniciar sesión.</td>
+      <td>El sistema permite el acceso al sistema.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-03-CP1</td>
+      <td>Cliente autorizado visualiza condiciones de cotización.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Visualizar condiciones.</td>
+      <td>El sistema muestra todas las condiciones propuestas de la línea de negocio seleccionada.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-04-CP1</td>
+      <td>Se visualizan los profesionales adecuados y disponibles.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Observar profesionales.</td>
+      <td>El sistema muestra el Abstract de cada profesional adecuado.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-05-CP1</td>
+      <td>El cliente filtra profesionales por distintos criterios.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Seleccionar filtro deseado.</td>
+      <td>El sistema muestra solo los profesionales que cumplen los criterios.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-06-CP1</td>
+      <td>El cliente selecciona un profesional específico.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Visualizar profesionales.<br>Darle clic en ‘Seleccionar’.</td>
+      <td>El sistema marca al profesional como seleccionado para cotización.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-07-CP1</td>
+      <td>Envío exitoso de solicitud de cotización.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Visualizar profesionales.<br>Darle clic en ‘Seleccionar’.<br>Darle clic en ‘Si, finalizar’.<br>Ver pantalla de confirmación de solicitud.</td>
+      <td>El sistema confirma el envío y guarda la solicitud.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-10-CP1</td>
+      <td>Registro de nuevo cliente.</td>
+      <td>Ingresar a la aplicación.<br>Darle clic en ‘Registrarse’.<br>Llenar los datos pedidos.<br>Darle clic en ‘Registrar’.<br>Estar a la espera de autorización por parte del administrador.</td>
+      <td>El sistema crea una cuenta con estado "Pendiente de autorización".</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-12-CP1</td>
+      <td>El administrador autoriza a un nuevo cliente.</td>
+      <td>El administrador inicia sesión.<br>Visualiza la cuenta en estado pendiente.<br>Autoriza cuenta.</td>
+      <td>El cliente queda habilitado para iniciar sesión.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-12-CP2</td>
+      <td>El administrador deniega a un nuevo cliente.</td>
+      <td>El administrador inicia sesión.<br>Visualiza la cuenta en estado pendiente.<br>Deniega cuenta.</td>
+      <td>El cliente queda inhabilitado para iniciar sesión.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-13-CP1</td>
+      <td>El usuario edita su perfil.</td>
+      <td>Ingresar a la aplicación.<br>Iniciar sesión.<br>Visualizar información de usuario arriba a la derecha.<br>Darle clic en su nombre.<br>Visualizar perfil.<br>Darle clic en ‘Editar perfil’.<br>Hacer cambios deseados.<br>Darle clic en ‘Guardar cambios’.</td>
+      <td>El sistema guarda y refleja los nuevos datos del perfil.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+    <tr>
+      <td>HU-14-CP1</td>
+      <td>Envío automático de notificación.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Visualizar profesionales.<br>Darle clic en ‘Seleccionar’.<br>Darle clic en ‘Si, finalizar’.<br>Ver pantalla de confirmación de solicitud.<br>Ingresar a correo ingresado a la hora de iniciar sesión.<br>Visualizar notificación de envío de solicitud.</td>
+      <td>El cliente recibe un correo notificando la acción.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la notificación</td>
+    </tr>
+    <tr>
+      <td>HU-15-CP1</td>
+      <td>Generación de cotización en PDF.</td>
+      <td>Ingresar a la aplicación.<br>Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>Seleccionar la línea de negocio deseada.<br>Iniciar sesión si no se ha hecho.<br>Llenar condiciones según lo querido.<br>Darle clic en ‘Siguiente’.<br>Darle clic en ‘Finalizar’.<br>Visualizar profesionales.<br>Darle clic en ‘Seleccionar’.<br>Darle clic en ‘Si, finalizar’.<br>Ver pantalla de confirmación de solicitud.<br>Ingresar a correo ingresado a la hora de iniciar sesión.<br>Visualizar notificación de envío de solicitud.<br>Visualizar PDF de cotización generado y enviado.</td>
+      <td>El sistema envía archivo PDF con la cotización en el correo seleccionado.</td>
+      <td>…</td>
+      <td>…</td>
+      <td>Aún no se realiza la funcionalidad</td>
+    </tr>
+  </tbody>
+</table>
