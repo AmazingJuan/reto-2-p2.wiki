@@ -63,7 +63,15 @@ Durante todo el documento usted encontrará las siguientes palabras y nos gustar
 
 ## **Sección 2: Determinación de necesidades**
 ### **Requisitos Funcionales**
-La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, los resultados se listan a continuación:
+La única técnica de elicitación utilizada para la extracción de requisitos del producto fue la entrevista. En la misma se discutieron aspectos esenciales del negocio y establecimos una posible solución al problema que se presentaba, los responsables del producto fueron anotando las funcionalidades que se requerian, como siguiente se adjuntan las evidencias de trabajo y entrevista con el acompañante de Training Corporation,
+
+Primera interacción: **https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO**
+Segunda interacción: **https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ**
+
+Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. :)
+
+
+Los resultados frente a la información de las entrevistas se listan a continuación:
 
 - **RF-01 Visualización de Portafolio**: El sistema debe permitir al cliente visualizar todos los servicios que ofrece Training Corporation.
 - **RF-02 Validación de acceso a cotización**: El sistema debe permitir al cliente autorizado iniciar sesión.
