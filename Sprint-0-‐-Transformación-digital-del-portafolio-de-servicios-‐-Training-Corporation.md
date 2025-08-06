@@ -39,7 +39,15 @@ Para solucionar esto, se propone el desarrollo de una aplicación web que se int
 - **Interacciones**:
   - Exploran el portafolio de servicios.
   - Autorizan nuevos clientes a acceder al módulo de cotizaciones.
-  - Monitorean que el portafolio esté funcionando correctamente. 
+  - Monitorean que el portafolio esté funcionando correctamente.
+
+#### Diagrama de contexto
+
+Para ilustrar de una forma un poco más visual las interacciones del sistema presentamos un diagrama de contexto que evidencia de manera más clara todo el proceso
+
+<hr>
+<img src="https://github.com/user-attachments/assets/19ddcf15-4d0a-4b7a-9b8d-20c14c1d4919" style="margin: 50px;">
+<hr>
 
 ### **Descripción del proceso de interacción**
 ### **Glosario de términos**
