@@ -138,6 +138,7 @@ Los resultados frente a la información de las entrevistas se listan a continuac
 ## **Sección 3: User Story Mapping y Backlog del producto**
 ### **Story Mapping**
 ### **Backlog**
+**https://github.com/users/AmazingJuan/projects/10/views/5**
 ### **Sprint 1 Planning**
 
 # **Diseño de la arquitectura**
