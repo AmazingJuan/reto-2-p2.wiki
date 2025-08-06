@@ -68,7 +68,7 @@ La única técnica de elicitación utilizada para la extracción de requisitos d
 Primera interacción: **https://trainingcorpltda.sharepoint.com/:v:/s/InnTraining2/EWVmk30BmRNFqWl9Y_nVNvYBVa7wgoGk84luOyBP8yHkUA?e=VqrqzO**
 Segunda interacción: **https://eafit-my.sharepoint.com/:v:/g/personal/jpavendanb_eafit_edu_co/EfuaMJd8iSpOv6e-pqOzogMBVAspeF-dovPzYi-Xr9JLsQ**
 
-Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. :)
+Queda evidenciado la participación de todos los integrantes del grupo tanto en las entrevistas como en la entrega del trabajo. Se toman como ceremonias para la evaluación del proyecto. :)
 
 
 Los resultados frente a la información de las entrevistas se listan a continuación:
