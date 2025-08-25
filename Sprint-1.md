@@ -5,7 +5,7 @@ Registro de los principales avances y cambios realizados durante este sprint.
 
 ---
 
-## 💼 [Plan de Negocios](Enlace-a-la-pagina-del-plan-de-negocios)
+## 💼 [Plan de Negocios](https://github.com/AmazingJuan/reto-2-p2/wiki/Plan-de-negocios)
 Accede al plan de negocios completo para ver objetivos, estrategias y lineamientos del proyecto.  
 
 ---
