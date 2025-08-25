@@ -42,7 +42,7 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 ## 🟢 Sprint 1
 
 ### Semana 1
-📅 **Del 26 de agosto al 1 de septiembre**  
+📅 **Del 18 de agosto al 24 de agosto**  
 🤝 **Reunión con el cliente:** No
 
 <details>
