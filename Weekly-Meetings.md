@@ -1,0 +1,66 @@
+# 📊 Progreso del Proyecto – Reportes Semanales
+
+Este documento recopila los avances, problemas y planes semanales de cada integrante del equipo, organizados por *sprint*. Acá se contienen las llamadas ceremonias ágiles.
+
+---
+
+## 📑 Preguntas a responder cada semana
+Cada contribuidor deberá contestar estas tres preguntas en su respectivo reporte:
+
+1. ✅ **¿Qué trabajo completaste esta semana?**  
+2. ⚠️ **¿Tienes algún problema o dificultad actualmente?**  
+3. 📌 **¿Qué tienes planeado para la semana siguiente?**  
+
+---
+
+## 📑 Tabla de Contenidos
+### 🟢 Sprint 1
+- [Semana 1](#semana-1)
+- [Semana 2](#semana-2)
+- [Semana 3](#semana-3)
+- [Semana 4](#semana-4)
+
+### 🟡 Sprint 2
+- [Semana 5](#semana-5)
+- [Semana 6](#semana-6)
+- [Semana 7](#semana-7)
+- [Semana 8](#semana-8)
+
+### 🔵 Sprint 3
+- [Semana 9](#semana-9)
+- [Semana 10](#semana-10)
+- [Semana 11](#semana-11)
+
+### 🔴 Sprint 4
+- [Semana 12](#semana-12)
+- [Semana 13](#semana-13)
+- [Semana 14](#semana-14)
+- [Semana 15](#semana-15)
+
+---
+
+## 🟢 Sprint 1
+
+### Semana 1
+📅 **Del 26 de agosto al 1 de septiembre**
+
+<details>
+<summary><b>Nombre del Integrante</b></summary>
+
+- ✅ **Trabajo completado:**  
+- ⚠️ **Problemas o dificultades:**  
+- 📌 **Planes para la semana siguiente:**  
+
+</details>
+---
+
+*(Repetir el mismo formato para cada semana y sprint)*  
+
+---
+
+# ✅ Nota Final
+Al concluir el proyecto, cada miembro del equipo deberá registrar:  
+
+- 🎯 **Resultados finales**  
+- ⚠️ **Problemas no resueltos (si los hubiera)**  
+- 📌 **Conclusiones y aprendizajes principales**  
