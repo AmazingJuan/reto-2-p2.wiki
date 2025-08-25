@@ -42,14 +42,15 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 ## 🟢 Sprint 1
 
 ### Semana 1
-📅 **Del 26 de agosto al 1 de septiembre**
+📅 **Del 26 de agosto al 1 de septiembre**  
+🤝 **Reunión con el cliente:** No
 
 <details>
 <summary><b>Juan Pablo Avendaño</b></summary>
 
-- ✅ **Trabajo completado:** Ayudé a desarrollar el backend que permitía listar los servicios.
-- ⚠️ **Problemas o dificultades:** No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos.
-- 📌 **Planes para la semana siguiente:** Reunirse con el cliente, avanzar la documentación del Sprint 1.
+- ✅ **Trabajo completado:** Ayudé a desarrollar el backend que permitía listar los servicios.  
+- ⚠️ **Problemas o dificultades:** No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos.  
+- 📌 **Planes para la semana siguiente:** Reunirse con el cliente, avanzar la documentación del Sprint 1.  
 
 </details>
 ---
