@@ -45,11 +45,11 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 📅 **Del 26 de agosto al 1 de septiembre**
 
 <details>
-<summary><b>Nombre del Integrante</b></summary>
+<summary><b>Juan Pablo Avendaño</b></summary>
 
-- ✅ **Trabajo completado:**  
-- ⚠️ **Problemas o dificultades:**  
-- 📌 **Planes para la semana siguiente:**  
+- ✅ **Trabajo completado: Ayudé a desarrollar el backend que permitía listar los servicios**  
+- ⚠️ **Problemas o dificultades: No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos**  
+- 📌 **Planes para la semana siguiente: Reunirse con el cliente, avanzar la documentación del Sprint 1**  
 
 </details>
 ---
