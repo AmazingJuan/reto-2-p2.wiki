@@ -15,5 +15,5 @@ Casos de prueba realizados, resultados obtenidos y observaciones relevantes para
 
 ---
 
-## 🔎 [Calidad del Software](Enlace-a-la-página-de-calidad-del-software)
+## 🔎 [Calidad del Software](https://github.com/AmazingJuan/reto-2-p2/wiki/Calidad-del-software)
 Consulta los criterios de calidad, buenas prácticas aplicadas y métricas de cumplimiento en el desarrollo del software.
