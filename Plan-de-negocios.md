@@ -16,7 +16,7 @@ Esta página documenta el **Plan de Negocios** del proyecto, estructurado en sec
   - Maria Acevedo: Experiencia en desarrollo web, estudiante de Ing. Sistemas
   - Juan Pablo Avendaño Bustamante: Experiencia en desarrollo web, estudiante de Ing. Sistemas
 
-Cada miembro ha tenido experiencia en la transformación digital de servicios tieniendo a clientes empresas reconocidas como Training Corporation.
+  Cada miembro ha tenido experiencia en la transformación digital de servicios tieniendo a clientes empresas reconocidas como Training Corporation.
 
 - **Productos / Servicios:**  
   _(Principales productos o servicios ofrecidos)_
