@@ -29,6 +29,7 @@ Nuestros productos y servicios van orientados a negocios, pequeños, medianos y 
   - Accenture: Una empresa que ofrece consultoria en estrategia, tecnología y operaciones.
   - Deloitte Digital: Esta compañía ofrece servicios de estrategia comercial, diseño creativo y herramientas para mejorar operaciones.
   - PwC: Es una empresa que ofrece transormación digital, analisis de datos, ciberseguridad y modernización de procesos.
+  
   Las ventajas competitivas de nuestro negocio frente a los competidores están basadas en la total personalización y libertad que ofrecemos.
 - **Objetivos a Corto y Largo Plazo:**  
   - Corto plazo: _(Objetivos inmediatos)_  
