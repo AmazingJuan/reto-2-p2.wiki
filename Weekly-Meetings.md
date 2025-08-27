@@ -53,6 +53,15 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - 📌 **Planes para la semana siguiente:** Reunirse con el cliente, avanzar la documentación del Sprint 1.  
 
 </details>
+
+<details>
+<summary><b>María Acevedo Suárez</b></summary>
+
+- ✅ **Trabajo completado: ** Ayudé a desarrollar el frontend que permitía listar los servicios.  
+- ⚠️ **Problemas o dificultades: ** No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos. Solo se desarrolló la vista.
+- 📌 **Planes para la semana siguiente: ** Reunirse con el cliente, avanzar la documentación del Sprint 1 y con lo que nos diga el cliente desarrollar el flujo de acceso al portafolio de servicios con la información propuesta.  
+
+</details>
 ---
 
 *(Repetir el mismo formato para cada semana y sprint)*  
@@ -63,5 +72,5 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 Al concluir el proyecto, cada miembro del equipo deberá registrar:  
 
 - 🎯 **Resultados finales**  
-- ⚠️ **Problemas no resueltos (si los hubiera)**  
-- 📌 **Conclusiones y aprendizajes principales**  
+- ⚠️ **Problemas no resueltos (si los hubiera) **  
+- 📌 **Conclusiones y aprendizajes principales **  
