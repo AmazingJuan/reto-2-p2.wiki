@@ -32,8 +32,8 @@ Nuestros productos y servicios van orientados a negocios, pequeños, medianos y 
   
   Las ventajas competitivas de nuestro negocio frente a los competidores están basadas en la total personalización y libertad que ofrecemos.
 - **Objetivos a Corto y Largo Plazo:**  
-  - Corto plazo: _(Objetivos inmediatos)_  
-  - Largo plazo: _(Objetivos estratégicos a futuro)_
+  - Corto plazo:   
+  - Largo plazo: 
 
 ---
 
