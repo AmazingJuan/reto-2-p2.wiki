@@ -25,7 +25,10 @@ Esta página documenta el **Plan de Negocios** del proyecto, estructurado en sec
 Nuestros productos y servicios van orientados a negocios, pequeños, medianos y grandes que tienen problemas para mostrar sus servicios de manera digital.
 
 - **Competencia:**  
-  _(Competidores principales y diferenciadores)_
+  Como principales competidores podemos encontrar lo siguiente:
+  - Accenture: Una empresa que ofrece consultoria en estrategia, tecnología y operaciones.
+  - Deloitte Digital: Esta compañía ofrece servicios de estrategia comercial, diseño creativo y herramientas para mejorar operaciones.
+  - PwC: Es una empresa que ofrece transormación digital, analisis de datos, ciberseguridad y modernización de procesos.
 
 - **Objetivos a Corto y Largo Plazo:**  
   - Corto plazo: _(Objetivos inmediatos)_  
