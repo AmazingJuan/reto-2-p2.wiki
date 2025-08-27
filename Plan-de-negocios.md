@@ -11,14 +11,18 @@ Esta página documenta el **Plan de Negocios** del proyecto, estructurado en sec
 - **Descripción del Negocio:**  
   _(Describir brevemente el negocio)_
 
-- **Fundadores / Equipo de Gestión:**  
-  _(Lista de integrantes y roles)_
+- **Fundadores / Equipo de Gestión:**
+  - Diego González: Experiencia en desarrollo web, estudiante de Ing. Sistemas.
+  - Maria Acevedo: Experiencia en desarrollo web, estudiante de Ing. Sistemas
+  - Juan Pablo Avendaño Bustamante: Experiencia en desarrollo web, estudiante de Ing. Sistemas
+
+Cada miembro ha tenido experiencia en la transformación digital de servicios tieniendo a clientes empresas reconocidas como Training Corporation.
 
 - **Productos / Servicios:**  
   _(Principales productos o servicios ofrecidos)_
 
 - **Mercado Objetivo:**  
-  _(Segmento de clientes al que se dirige el negocio)_
+Nuestros productos y servicios van orientados a negocios, pequeños, medianos y grandes que tienen problemas para mostrar sus servicios de manera digital.
 
 - **Competencia:**  
   _(Competidores principales y diferenciadores)_
