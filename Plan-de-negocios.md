@@ -83,11 +83,8 @@ La solución consiste en una plataforma digital integral diseñada para empresas
 El producto responde a la necesidad de transformación digital, brindando a las empresas herramientas prácticas y accesibles para fortalecer su presencia en línea. Entre sus funcionalidades esenciales se destacan: 
 
 • Diseño y desarrollo de presencia digital (sitio web, perfiles en redes sociales, catálogo virtual). 
-
 • Herramientas básicas de automatización para administrador y gestión de servicios. 
-
 • Asesoría personalizada para adaptar la solución a las características de cada empresa. 
-
 • Seguridad frente a competencia.
  
 Actualmente, el proyecto se encuentra en fase MVP (Producto Mínimo Viable), El alcance real de la solución consiste en transformar por completo la forma en que las empresas presentan sus servicios, implementando un nuevo flujo de visualización y acceso a través de una plataforma digital. Como parte de este proceso, se habilita una funcionalidad que permite al usuario solicitar una cotización, la cual es gestionada externamente por un proyecto aliado. Una vez recibida la respuesta, la cotización es enviada directamente al correo electrónico de la empresa solicitante. Es importante destacar que nuestra solución no realiza el cálculo de la cotización, sino que actúa como intermediario en el proceso de solicitud y entrega. 
@@ -112,9 +109,9 @@ Existen ciertos aspectos técnicos indispensables para garantizar la seguridad y
 
 • **Sistema de autenticación:** se requiere la implementación de un login que asegure que únicamente usuarios autorizados puedan acceder al sistema, protegiendo así la información y los procesos internos. 
 
-• ** Seguridad de acceso: ** uso de protocolos seguros (HTTPS) y medidas básicas de protección frente a accesos no autorizados o ataques externos. 
+• **Seguridad de acceso:** uso de protocolos seguros (HTTPS) y medidas básicas de protección frente a accesos no autorizados o ataques externos. 
 
-• ** Estabilidad tecnológica: ** el stack (React + PHP) debe garantizar un correcto rendimiento en esta etapa inicial, con miras a escalar en fases futuras.
+• **Estabilidad tecnológica:** el stack (React + PHP) debe garantizar un correcto rendimiento en esta etapa inicial, con miras a escalar en fases futuras.
 
 
 - **Propuesta de Valor:**  
