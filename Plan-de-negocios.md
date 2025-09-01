@@ -77,7 +77,45 @@ El mercado tiene un tamaño considerable, especialmente por la gran cantidad de 
 ## 4️⃣ Producto o Servicio
 
 - **Descripción del Producto / Servicio:**  
-  _(Detalles de los productos o servicios)_
+ 
+La solución consiste en una plataforma digital integral diseñada para empresas que desean modernizar la forma en que presentan y ofrecen sus servicios. Está dirigida a organizaciones de todos los tamaños, con un énfasis especial en pequeñas y medianas empresas que buscan mejorar su visibilidad, ampliar su alcance y adaptarse a las exigencias del entorno digital actual.
+
+El producto responde a la necesidad de transformación digital, brindando a las empresas herramientas prácticas y accesibles para fortalecer su presencia en línea. Entre sus funcionalidades esenciales se destacan: 
+
+• Diseño y desarrollo de presencia digital (sitio web, perfiles en redes sociales, catálogo virtual). 
+
+• Herramientas básicas de automatización para administrador y gestión de servicios. 
+
+• Asesoría personalizada para adaptar la solución a las características de cada empresa. 
+
+• Seguridad frente a competencia.
+ 
+Actualmente, el proyecto se encuentra en fase MVP (Producto Mínimo Viable), El alcance real de la solución consiste en transformar por completo la forma en que las empresas presentan sus servicios, implementando un nuevo flujo de visualización y acceso a través de una plataforma digital. Como parte de este proceso, se habilita una funcionalidad que permite al usuario solicitar una cotización, la cual es gestionada externamente por un proyecto aliado. Una vez recibida la respuesta, la cotización es enviada directamente al correo electrónico de la empresa solicitante. Es importante destacar que nuestra solución no realiza el cálculo de la cotización, sino que actúa como intermediario en el proceso de solicitud y entrega. 
+
+
+**¿Qué queda afuera del mvp?** 
+
+En el desarrollo de soluciones tecnológicas, es fundamental priorizar aquellas funcionalidades que realmente aportan valor al proyecto, considerando su propósito, contexto y usuarios finales. No todas las características son igualmente relevantes en todos los escenarios. Por ejemplo, en ciertos proyectos un sistema de autenticación (login) puede ser esencial para garantizar la seguridad y el control de acceso. Sin embargo, en otros casos, dicha funcionalidad podría resultar innecesaria y representar una complejidad adicional sin beneficios tangibles. En el contexto de nuestro proyecto, una funcionalidad como visualizar el perfil del usuario no se considera prioritaria, ya que no contribuye directamente a la eficiencia, seguridad ni experiencia del sistema. Por lo tanto, se ha decidido excluirla del alcance actual. Y así mismo cualquier funcionalidad que no aporte a la visualización, seguridad de entrada o solicitud de una cotización. 
+
+
+**Integraciones o requisitos técnicos críticos** 
+
+Para garantizar el correcto funcionamiento de la solución en su fase actual, se requieren las siguientes integraciones: 
+
+• **Conexión con el equipo 3:** la plataforma debe comunicarse con el sistema desarrollado por el equipo aliado, encargado de generar las cotizaciones. Una vez recibidas, nuestra solución actúa como intermediaria, entregando la información al cliente final. 
+
+• **Integración entre frontend y backend:** es fundamental asegurar la comunicación fluida entre las tecnologías utilizadas (React para el frontend y PHP para el backend), de manera que la experiencia del usuario sea continua y sin fricciones. 
+
+• ** Envío de cotizaciones por correo electrónico **: la solución debe estar integrada con un servicio de mensajería confiable que permita enviar de forma automática las cotizaciones al correo electrónico de las empresas solicitantes. 
+
+Existen ciertos aspectos técnicos indispensables para garantizar la seguridad y operatividad de la plataforma: 
+
+• **Sistema de autenticación:** se requiere la implementación de un login que asegure que únicamente usuarios autorizados puedan acceder al sistema, protegiendo así la información y los procesos internos. 
+
+• ** Seguridad de acceso: ** uso de protocolos seguros (HTTPS) y medidas básicas de protección frente a accesos no autorizados o ataques externos. 
+
+• ** Estabilidad tecnológica: ** el stack (React + PHP) debe garantizar un correcto rendimiento en esta etapa inicial, con miras a escalar en fases futuras.
+
 
 - **Propuesta de Valor:**  
   _(Qué diferencia al producto y por qué los clientes lo elegirían)_
