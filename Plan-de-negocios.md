@@ -13,16 +13,20 @@ Esta página documenta el **Plan de Negocios** del proyecto, estructurado en sec
 
 - **Fundadores / Equipo de Gestión:**
   - Diego González: Experiencia en desarrollo web, estudiante de Ing. Sistemas.
-  - Maria Acevedo: Experiencia en desarrollo web, estudiante de Ing. Sistemas
+  - María Acevedo: Experiencia en desarrollo web, estudiante de Ing. Sistemas
   - Juan Pablo Avendaño Bustamante: Experiencia en desarrollo web, estudiante de Ing. Sistemas
 
-  Cada miembro ha tenido experiencia en la transformación digital de servicios tieniendo a clientes empresas reconocidas como Training Corporation.
+  Cada miembro ha tenido experiencia en la transformación digital de servicios teniendo a clientes empresas reconocidas como Training Corporation.
 
 - **Productos / Servicios:**  
   _(Principales productos o servicios ofrecidos)_
 
 - **Mercado Objetivo:**  
-Nuestros productos y servicios van orientados a negocios, pequeños, medianos y grandes que tienen problemas para mostrar sus servicios de manera digital.
+
+El segmento de clientes al que se dirige el negocio está compuesto por empresas de todos los tamaños—desde pequeñas hasta grandes organizaciones—que buscan transformar la manera en que presentan y ofrecen sus servicios. Este cambio puede implicar procesos de digitalización, modernización o expansión de sus canales de comunicación y atención, con el objetivo de aumentar su alcance y competitividad en el mercado actual.
+			
+Este mercado es altamente relevante debido a que muchas empresas, especialmente las pequeñas y medianas, enfrentan dificultades para adaptarse a las nuevas formas de exposición digital y captación de clientes. La falta de presencia efectiva en entornos digitales limita su crecimiento y visibilidad. En este contexto, nuestro negocio tiene una oportunidad significativa de ofrecer soluciones que les permitan actualizar sus servicios, mejorar su posicionamiento y ampliar su base de clientes. 
+El mercado tiene un tamaño considerable, especialmente por la gran cantidad de pequeñas y medianas empresas que buscan modernizar sus servicios. La empresa se conecta con estos clientes ofreciendo soluciones personalizadas, asesoría continua y herramientas tecnológicas que responden directamente a sus necesidades de transformación digital.
 
 - **Competencia:**  
   Como principales competidores podemos encontrar lo siguiente:
@@ -40,7 +44,7 @@ Nuestros productos y servicios van orientados a negocios, pequeños, medianos y 
 ## 2️⃣ Descripción del Negocio
 
 - **Historia y Antecedentes:**  
-  _(Breve historia del negocio o proyecto)_
+  El origen de la empresa surge de una oportunidad de negocio presentada a los fundadores, desde la necesidad tecnológica en los años 2012 y 2013. La decisión que marcó la trayectoria fue la manera en la que conectábamos con los clientes y se convencían de la oportunidad de expansión para los años 2015 y 2016. Dándoles a entender, que, si una empresa no se adapta al cambio mundial, estará destinado a estancarse. Esto fue suficiente para que la empresa evolucionara en no más de 2 años a lo que es ahora.
 
 - **Misión:**  
   _(Declaración de misión)_
