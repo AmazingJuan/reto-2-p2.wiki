@@ -9,7 +9,8 @@ Esta página documenta el **Plan de Negocios** del proyecto, estructurado en sec
 **Objetivo:** Presentar de manera clara y concisa los aspectos más importantes del negocio.
 
 - **Descripción del Negocio:**  
-  _(Describir brevemente el negocio)_
+
+ Resuelve, actualiza y mejora la manera en la que se presentan los servicios que una empresa puede prestar. Para que estos estén transformados digitalmente. Estando así al alcance del público general y/o objetivo actual. Hacemos un análisis de los métodos de creación, eliminación, actualización y visualización de los servicios que se prestan para luego proponer una idea de solución, si aceptado, posteriormente pasar a la parte de desarrollo para hacerlo posible, estableciendo reuniones periódicas para mantener la buena comunicación con el cliente y que no se desvié el objetivo, para entregar el mejor producto posible.
 
 - **Fundadores / Equipo de Gestión:**
   - Diego González: Experiencia en desarrollo web, estudiante de Ing. Sistemas.
