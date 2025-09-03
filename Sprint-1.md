@@ -67,8 +67,8 @@ Para garantizar el correcto funcionamiento de la solución en su fase actual, se
  
 Existen ciertos aspectos técnicos indispensables para garantizar la seguridad y operatividad de la plataforma:
 - **Sistema de autenticación:** se requiere la implementación de un login que asegure que únicamente usuarios autorizados puedan acceder al sistema, protegiendo así la información y los procesos internos.
-- ** Seguridad de acceso: ** uso de protocolos seguros (HTTPS) y medidas básicas de protección frente a accesos no autorizados o ataques externos.
-- ** Estabilidad tecnológica: **el stack (React + PHP) debe garantizar un correcto rendimiento en esta etapa inicial, con miras a escalar en fases futuras.
+- **Seguridad de acceso:** uso de protocolos seguros (HTTPS) y medidas básicas de protección frente a accesos no autorizados o ataques externos.
+- **Estabilidad tecnológica:** el stack (React + PHP) debe garantizar un correcto rendimiento en esta etapa inicial, con miras a escalar en fases futuras.
 
 
 - **Propuesta de Valor**: 
