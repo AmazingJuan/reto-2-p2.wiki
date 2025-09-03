@@ -113,7 +113,7 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 
 ---
 ### Semana 3
-📅 **Del 1 de septiembre 7 de septiembre **  
+📅 **Del 1 de septiembre 7 de septiembre**  
 🤝 **Reunión con el cliente:** Si
 
 <details>
