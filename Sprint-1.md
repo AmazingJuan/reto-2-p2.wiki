@@ -17,9 +17,9 @@ Hacemos un análisis de los métodos de creación, eliminación, actualización 
 
 - **Fundadores / Equipo de Gestión**: 
 
-- _Diego Andrés Gonzalez_ 
-- _María Acevedo Suárez_
-- _Juan Pablo Avendaño_
+_Diego Andrés Gonzalez_ 
+_María Acevedo Suárez_
+_Juan Pablo Avendaño_
 
 - **Productos / Servicios**: 
 - **Mercado Objetivo**: 
