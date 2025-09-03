@@ -62,6 +62,15 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - 📌 **Planes para la semana siguiente: ** Reunirse con el cliente, avanzar la documentación del Sprint 1 y con lo que nos diga el cliente desarrollar el flujo de acceso al portafolio de servicios con la información propuesta.  
 
 </details>
+
+<details>
+<summary><b>Diego Andrés Gonzalez</b></summary>
+
+- ✅ **Trabajo completado: **  
+- ⚠️ **Problemas o dificultades: ** 
+- 📌 **Planes para la semana siguiente: **  
+
+</details>
 ---
 
 *(Repetir el mismo formato para cada semana y sprint)*  
@@ -83,6 +92,50 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 
 <details>
 <summary><b>María Acevedo Suárez</b></summary>
+
+- ✅ **Trabajo completado: **  
+- ⚠️ **Problemas o dificultades: ** 
+- 📌 **Planes para la semana siguiente: **  
+
+</details>
+
+<details>
+<summary><b>Diego Andrés Gonzalez</b></summary>
+
+- ✅ **Trabajo completado: **  
+- ⚠️ **Problemas o dificultades: ** 
+- 📌 **Planes para la semana siguiente: **  
+
+</details>
+---
+
+*(Repetir el mismo formato para cada semana y sprint)*  
+
+---
+### Semana 3
+📅 **Del 1 de septiembre 7 de septiembre **  
+🤝 **Reunión con el cliente:** Si
+
+<details>
+<summary><b>Juan Pablo Avendaño</b></summary>
+
+- ✅ **Trabajo completado:**  
+- ⚠️ **Problemas o dificultades:** 
+- 📌 **Planes para la semana siguiente:** 
+
+</details>
+
+<details>
+<summary><b>María Acevedo Suárez</b></summary>
+
+- ✅ **Trabajo completado: **  
+- ⚠️ **Problemas o dificultades: ** 
+- 📌 **Planes para la semana siguiente: **  
+
+</details>
+
+<details>
+<summary><b>Diego Andrés Gonzalez</b></summary>
 
 - ✅ **Trabajo completado: **  
 - ⚠️ **Problemas o dificultades: ** 
