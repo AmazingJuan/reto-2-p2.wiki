@@ -68,6 +68,32 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 
 ---
 
+### Semana 2
+📅 **Del 25 de agosto al 31 de agosto**  
+🤝 **Reunión con el cliente:** Si
+
+<details>
+<summary><b>Juan Pablo Avendaño</b></summary>
+
+- ✅ **Trabajo completado:**  
+- ⚠️ **Problemas o dificultades:** 
+- 📌 **Planes para la semana siguiente:** 
+
+</details>
+
+<details>
+<summary><b>María Acevedo Suárez</b></summary>
+
+- ✅ **Trabajo completado: **  
+- ⚠️ **Problemas o dificultades: ** 
+- 📌 **Planes para la semana siguiente: **  
+
+</details>
+---
+
+*(Repetir el mismo formato para cada semana y sprint)*  
+
+---
 # ✅ Nota Final
 Al concluir el proyecto, cada miembro del equipo deberá registrar:  
 
