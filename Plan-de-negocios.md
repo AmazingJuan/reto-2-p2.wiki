@@ -173,20 +173,23 @@ El mercado combina grandes firmas internacionales y proveedores locales.
 # 5️⃣ Descripción del Negocio  
 
 ## 📜 Historia y Antecedentes  
-La idea surge en 2012, con evidencia de que la falta de digitalización llevaba a la pérdida de competitividad.  
+El origen de la empresa se remonta a los años 2012 y 2013, cuando los fundadores identificaron una creciente necesidad tecnológica en el mercado empresarial. Desde entonces, comprendieron que la verdadera oportunidad no solo estaba en ofrecer herramientas digitales, sino en conectar con los clientes y demostrarles cómo la transformación digital era clave para expandirse y mantenerse competitivos.
+
+Entre 2015 y 2016, esta visión se consolidó: muchas empresas empezaban a comprender que aquellas que no se adaptaran al cambio digital global estarían condenadas al estancamiento. Este hito marcó un punto de inflexión en la trayectoria de la compañía, impulsando su evolución en menos de dos años hacia un modelo sólido de consultoría y soluciones digitales, que hoy constituye la base de nuestra propuesta de valor.
 
 ## 💡 Misión  
-Impulsar a las empresas hacia la transformación digital mediante soluciones accesibles y escalables.  
+Impulsar a las empresas hacia la **transformación digital**, ofreciendo soluciones **accesibles, personalizadas y escalables** que generen valor real y fortalezcan su competitividad en el mercado.  
 
 ## 🌍 Visión  
-Convertirnos en líderes en transformación digital de servicios empresariales en LATAM para 2030.  
+Convertirnos en **líderes en transformación digital de servicios empresariales en Latinoamérica para 2030**, siendo reconocidos por nuestra innovación, cercanía con el cliente y capacidad de generar impacto sostenible.  
 
 ## 💎 Valores  
-- Innovación continua  
-- Cercanía con el cliente  
-- Transparencia  
-- Flexibilidad  
-- Excelencia  
+
+- 🚀 **Innovación continua**: evolucionamos constantemente para ofrecer soluciones modernas y efectivas.  
+- 🤝 **Cercanía con el cliente**: escuchamos, entendemos y construimos relaciones de confianza a largo plazo.  
+- ⚖️ **Transparencia**: actuamos con ética y claridad en cada proceso.  
+- 🔄 **Flexibilidad**: nos adaptamos a las necesidades y contextos de cada organización.  
+- 🏆 **Excelencia**: buscamos superar expectativas en cada entrega.  
 
 ---
 
