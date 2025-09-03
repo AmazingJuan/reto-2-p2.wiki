@@ -11,7 +11,16 @@ Accede al plan de negocios completo para ver objetivos, estrategias y lineamient
 
 ## 1. Resumen Ejecutivo
 - **Descripción del Negocio**: 
+
+Resuelve, actualiza y mejora la manera en la que se presentan los servicios que una empresa puede prestar. Para que estos estén transformados digitalmente. Estando así al alcance del público general y/o objetivo actual. 
+Hacemos un análisis de los métodos de creación, eliminación, actualización y visualización de los servicios que se prestan para luego proponer una idea de solución, si aceptado, posteriormente pasar a la parte de desarrollo para hacerlo posible, estableciendo reuniones periódicas para mantener la buena comunicación con el cliente y que no se desvié el objetivo, para entregar el mejor producto posible.
+
 - **Fundadores / Equipo de Gestión**: 
+
+- _Diego Andrés Gonzalez_ 
+- _María Acevedo Suárez_
+- _Juan Pablo Avendaño_
+
 - **Productos / Servicios**: 
 - **Mercado Objetivo**: 
 El segmento de clientes al que se dirige el negocio está compuesto por empresas de todos los tamaños—desde pequeñas hasta grandes organizaciones—que buscan transformar la manera en que presentan y ofrecen sus servicios. Este cambio puede implicar procesos de digitalización, modernización o expansión de sus canales de comunicación y atención, con el objetivo de aumentar su alcance y competitividad en el mercado actual. Este mercado es altamente relevante debido a que muchas empresas, especialmente las pequeñas y medianas, enfrentan dificultades para adaptarse a las nuevas formas de exposición digital y captación de clientes. La falta de presencia efectiva en entornos digitales limita su crecimiento y visibilidad. En este contexto, nuestro negocio tiene una oportunidad significativa de ofrecer soluciones que les permitan actualizar sus servicios, mejorar su posicionamiento y ampliar su base de clientes. El mercado tiene un tamaño considerable, especialmente por la gran cantidad de pequeñas y medianas empresas que buscan modernizar sus servicios. La empresa se conecta con estos clientes ofreciendo soluciones personalizadas, asesoría continua y herramientas tecnológicas que responden directamente a sus necesidades de transformación digital.
