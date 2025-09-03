@@ -1,4 +1,4 @@
-# 📈 Plan de Negocios – Transformación Digital del Portafolio de Servicios  
+# 📈 Plan de Negocios – 
 
 Este documento presenta la estrategia integral para el desarrollo, posicionamiento y crecimiento de una solución orientada a la **transformación digital de los servicios empresariales**, facilitando su acceso, visibilidad y modernización en el mercado actual.  
 
