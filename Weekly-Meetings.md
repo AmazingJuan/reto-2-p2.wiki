@@ -93,9 +93,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>María Acevedo Suárez</b></summary>
 
-- ✅ **Trabajo completado: **  
-- ⚠️ **Problemas o dificultades: ** 
-- 📌 **Planes para la semana siguiente: **  
+- ✅ **Trabajo completado:**  Se realizo un avance de la documentación requerida y se organizaron las ideas de flujo de la app
+- ⚠️ **Problemas o dificultades:** No hubo mayor problema realmente
+- 📌 **Planes para la semana siguiente:**  Comenzar con la vista de la cotización
 
 </details>
 
@@ -128,9 +128,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>María Acevedo Suárez</b></summary>
 
-- ✅ **Trabajo completado: **  
-- ⚠️ **Problemas o dificultades: ** 
-- 📌 **Planes para la semana siguiente: **  
+- ✅ **Trabajo completado:**  Se realizó la vista de las condiciones de cotización. 
+- ⚠️ **Problemas o dificultades:** No hubo mayor problema
+- 📌 **Planes para la semana siguiente:**  Terminar el desarrollo completo para el sprint 1
 
 </details>
 
