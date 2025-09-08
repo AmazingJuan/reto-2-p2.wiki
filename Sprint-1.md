@@ -82,13 +82,13 @@ Existen ciertos aspectos técnicos indispensables para garantizar la seguridad y
 
 
 
-
 ---
 
 ## 🧪 Pruebas
 Casos de prueba realizados, resultados obtenidos y observaciones relevantes para garantizar el correcto funcionamiento del sistema.  
 
 ---
+
 
 ## 🔎 [Calidad del Software](https://github.com/AmazingJuan/reto-2-p2/wiki/Calidad-del-software)
 Consulta los criterios de calidad, buenas prácticas aplicadas y métricas de cumplimiento en el desarrollo del software.
