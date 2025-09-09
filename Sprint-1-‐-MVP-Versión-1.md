@@ -312,139 +312,47 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 # DISEÑO DE CASOS DE PRUEBAS FUNCIONALES
 
-
-<table border="1" cellpadding="5" cellspacing="0">
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
-    <tr>
-      <th>ID de Caso</th>
-      <th>Escenario</th>
-      <th>Pasos de Prueba</th>
-      <th>Resultado Esperado</th>
-      <th>Resultado Obtenido ()</th>
-      <th>Estatus</th>
-      <th>Comentarios</th>
+    <tr style="background-color: #f2f2f2;">
+      <th style="width: 25%;">&nbsp;</th>
+      <th>Casos de pruebas (CP)</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td>HU-01-CP1</td>
-      <td>El cliente visualiza todos los servicios que ofrecen las líneas de negocio.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en la línea de negocio querida.<br>3. Visualizar servicios.</td>
-      <td>El sistema debe mostrar el portafolio de servicios que ofrece esa línea de negocio.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
+      <td><strong>Casos de pruebas</strong></td>
+      <td>
+        <ul>
+          <li>Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados en la herramienta de gestión de proyectos.</li>
+          <li>Los CP se insertan asociados a las historias de usuario y a sus criterios de aceptación.</li>
+          <li>Los criterios de aceptación se redactan de forma similar al siguiente ejemplo: <em>“Dada la situación xxxx, cuándo se produce el xxxx acontecimiento debe pasar xxxx”.</em></li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <td>HU-02-CP1</td>
-      <td>El cliente autorizado accede al sistema.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en ‘registrar’.<br>3. Llenar los datos pedidos.<br>4. Hacer clic en ‘registrar’.<br>5. Esperar autorización por parte del administrador.<br>6. Iniciar sesión.</td>
-      <td>El sistema permite el acceso al sistema.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
+      <td><strong>Ejecución de pruebas y errores</strong></td>
+      <td>
+        <ul>
+          <li>¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado?</li>
+          <li>¿Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada.</li>
+        </ul>
+      </td>
     </tr>
     <tr>
-      <td>HU-03-CP1</td>
-      <td>Cliente autorizado visualiza condiciones de cotización.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Visualizar condiciones.</td>
-      <td>El sistema muestra todas las condiciones propuestas de la línea de negocio seleccionada.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-04-CP1</td>
-      <td>Se visualizan los profesionales adecuados y disponibles.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>5. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Observar profesionales.</td>
-      <td>El sistema muestra el Abstract de cada profesional adecuado.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-05-CP1</td>
-      <td>El cliente filtra profesionales por distintos criterios.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>6. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Seleccionar filtro deseado.</td>
-      <td>El sistema muestra solo los profesionales que cumplen los criterios.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-06-CP1</td>
-      <td>El cliente selecciona un profesional específico.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>6. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Visualizar profesionales.<br>9. Darle clic en ‘Seleccionar’.</td>
-      <td>El sistema marca al profesional como seleccionado para cotización.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-07-CP1</td>
-      <td>Envío exitoso de solicitud de cotización.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>6. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Visualizar profesionales.<br>9. Darle clic en ‘Seleccionar’.<br>10. Darle clic en ‘Si, finalizar’.<br>11. Ver pantalla de confirmación de solicitud.</td>
-      <td>El sistema confirma el envío y guarda la solicitud.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-10-CP1</td>
-      <td>Registro de nuevo cliente.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Darle clic en ‘Registrarse’.<br>3. Llenar los datos pedidos.<br>4. Darle clic en ‘Registrar’.<br>5. Estar a la espera de autorización por parte del administrador.</td>
-      <td>El sistema crea una cuenta con estado "Pendiente de autorización".</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-12-CP1</td>
-      <td>El administrador autoriza a un nuevo cliente.</td>
-      <td>1. El administrador inicia sesión.<br>2. Visualiza la cuenta en estado pendiente.<br>3. Autoriza cuenta.</td>
-      <td>El cliente queda habilitado para iniciar sesión.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-12-CP2</td>
-      <td>El administrador deniega a un nuevo cliente.</td>
-      <td>1. El administrador inicia sesión.<br>2. Visualiza la cuenta en estado pendiente.<br>3. Deniega cuenta.</td>
-      <td>El cliente queda inhabilitado para iniciar sesión.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-13-CP1</td>
-      <td>El usuario edita su perfil.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Iniciar sesión.<br>3. Visualizar información de usuario arriba a la derecha.<br>4. Darle clic en su nombre.<br>5. Visualizar perfil.<br>6. Darle clic en ‘Editar perfil’.<br>7. Hacer cambios deseados.<br>8. Darle clic en ‘Guardar cambios’.</td>
-      <td>El sistema guarda y refleja los nuevos datos del perfil.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
-    </tr>
-    <tr>
-      <td>HU-14-CP1</td>
-      <td>Envío automático de notificación.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>6. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Visualizar profesionales.<br>9. Darle clic en ‘Seleccionar’.<br>10. Darle clic en ‘Si, finalizar’.<br>11. Ver pantalla de confirmación de solicitud.<br>12. Ingresar a correo ingresado a la hora de iniciar sesión.<br>13. Visualizar notificación de envío de solicitud.</td>
-      <td>El cliente recibe un correo notificando la acción.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la notificación</td>
-    </tr>
-    <tr>
-      <td>HU-15-CP1</td>
-      <td>Generación de cotización en PDF.</td>
-      <td>1. Ingresar a la aplicación.<br>2. Hacer clic en el botón debajo de ‘Cotiza aquí’.<br>3. Seleccionar la línea de negocio deseada.<br>4. Iniciar sesión si no se ha hecho.<br>5. Llenar condiciones según lo querido.<br>6. Darle clic en ‘Siguiente’.<br>7. Darle clic en ‘Finalizar’.<br>8. Visualizar profesionales.<br>9. Darle clic en ‘Seleccionar’.<br>10. Darle clic en ‘Si, finalizar’.<br>11. Ver pantalla de confirmación de solicitud.<br>12. Ingresar a correo ingresado a la hora de iniciar sesión.<br>13. Visualizar notificación de envío de solicitud.<br>14. Visualizar PDF de cotización generado y enviado.</td>
-      <td>El sistema envía archivo PDF con la cotización en el correo seleccionado.</td>
-      <td>…</td>
-      <td>…</td>
-      <td>Aún no se realiza la funcionalidad</td>
+      <td><strong>Conexión HU-CP-Errores</strong></td>
+      <td>
+        <ul>
+          <li>¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error?</li>
+        </ul>
+        <p style="font-size: 90%;"><em>*Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar.</em></p>
+      </td>
     </tr>
   </tbody>
 </table>
+
+
+
 ***
 
 # 🔎 Checklist Calidad del Software  
