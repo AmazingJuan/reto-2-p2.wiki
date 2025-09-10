@@ -1,7 +1,7 @@
 # 💻 Transformación digital del portafolio de servicios  
 
 Wiki oficial del proyecto **Transformación digital del portafolio de servicios**, para la empresa **Training Corporation**.  
-Aquí encontrará toda la información sobre los entregables, avances semanales y documentación clave del proyecto.  
+Aquí encontrará toda la información sobre los entregables, avances semanales, retrospectivas y documentación clave del proyecto.  
 
 ---
 
@@ -9,10 +9,13 @@ Aquí encontrará toda la información sobre los entregables, avances semanales 
 
 ### 📦 Entregables
 - [Sprint 0 – Transformación digital del portafolio de servicios](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-0-%E2%80%90-Transformaci%C3%B3n-digital-del-portafolio-de-servicios-%E2%80%90-Training-Corporation)
-- [Sprint 1 – MVP Versión 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-0-%E2%80%90-Transformaci%C3%B3n-digital-del-portafolio-de-servicios-%E2%80%90-Training-Corporation)
+- [Sprint 1 – MVP Versión 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-1-%E2%80%90-MVP-Versi%C3%B3n-1)
 
 ### 📊 Reuniones Semanales
 - [Progreso del Proyecto – Reportes Semanales](https://github.com/AmazingJuan/reto-2-p2/wiki/Weekly-Meetings)
+
+### 🔄 Retrospectives
+- [Sprint Retrospectives](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-Retrospectives)
 
 ---
 
@@ -21,6 +24,7 @@ Implementar soluciones de **transformación digital** para optimizar el portafol
 - Mejor accesibilidad y usabilidad de los servicios.  
 - Integración de nuevas tecnologías en los procesos internos.  
 - Documentación y seguimiento continuo a través de sprints.  
+- Retroalimentación constante mediante ceremonias de retrospectiva.  
 
 ---
 
@@ -28,5 +32,3 @@ Implementar soluciones de **transformación digital** para optimizar el portafol
 - **María Acevedo Suárez** – Desarrollo & Documentación  
 - **Juan Pablo Avendaño Bustamante** – Backend & Coordinación  
 - **Diego Andrés González Graciano** – Base de Datos & Requerimientos  
-
----
