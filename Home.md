@@ -18,7 +18,7 @@ Aquí encontrará toda la información sobre los entregables, avances semanales,
 - [Sprint Retrospectives](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-Retrospectives)
 
 ### 🤝 Interacción con el Cliente
-- [Evidencia de Interacción con el Cliente](https://github.com/AmazingJuan/reto-2-p2/wiki/Client-Interaction)
+- [Evidencia de Interacción con el Cliente](https://github.com/AmazingJuan/reto-2-p2/wiki/Interacci%C3%B3n-con-el-cliente)
 
 ---
 
