@@ -340,45 +340,174 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 # DISEÑO DE CASOS DE PRUEBAS FUNCIONALES
 
-<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+<table border="1" cellpadding="5" cellspacing="0" style="width:100%; border-collapse:collapse;">
   <thead>
-    <tr style="background-color: #f2f2f2;">
-      <th style="width: 25%;">&nbsp;</th>
-      <th>Casos de pruebas (CP)</th>
+    <tr>
+      <th>ID de Caso</th>
+      <th>Escenario</th>
+      <th>Pasos de Prueba</th>
+      <th>Resultado Esperado</th>
+      <th>Resultado Obtenido</th>
+      <th>Estatus</th>
+      <th>Comentarios</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong>Casos de pruebas</strong></td>
-      <td>
-        <ul>
-          <li>Las historias de usuario (HU) del Sprint 1 tienen criterios de aceptación y CP funcional asociados en la herramienta de gestión de proyectos.</li>
-          <li>Los CP se insertan asociados a las historias de usuario y a sus criterios de aceptación.</li>
-          <li>Los criterios de aceptación se redactan de forma similar al siguiente ejemplo: <em>“Dada la situación xxxx, cuándo se produce el xxxx acontecimiento debe pasar xxxx”.</em></li>
-        </ul>
-      </td>
+      <td>HU-01-CP1</td>
+      <td>El cliente visualiza todos los servicios que ofrecen las líneas de negocio.</td>
+      <td>Ingresar a la aplicación<br>Hacer clic sobre la barra de navegación en “portafolio de servicios”<br>Hacer clic en la línea de negocio “Auditoría”</td>
+      <td>Se presenta “Lista de Servicios - Auditoría” con tarjetas de servicio (título y descripción).</td>
+      <td>Se presenta “Lista de Servicios - Auditoría” con tarjetas de servicio (título y descripción).</td>
+      <td>Aprobado</td>
+      <td>Render de listado correcto.</td>
     </tr>
     <tr>
-      <td><strong>Ejecución de pruebas y errores</strong></td>
-      <td>
-        <ul>
-          <li>¿Hay alguna evidencia de que los casos de prueba diseñados se hayan ejecutado?</li>
-          <li>¿Hay reporte de errores? Los errores deben verse reflejados como bugs en la herramienta de gestión de proyectos en caso de encontrar alguno al ejecutar los casos de prueba, cuya ejecución debe estar igualmente documentada.</li>
-        </ul>
-      </td>
+      <td>HU-01-CP2</td>
+      <td>El cliente visualiza todos los servicios que ofrecen las líneas de negocio.</td>
+      <td>Ingresar a la aplicación<br>Hacer clic sobre la barra de navegación en “portafolio de servicios”<br>Hacer clic en la línea de negocio “Consultoría”</td>
+      <td>Se presenta “Lista de Servicios - Consultoría” con tarjetas de servicio (título y descripción).</td>
+      <td>Se presenta “Lista de Servicios - Consultoría” con tarjetas de servicio (título y descripción).</td>
+      <td>Aprobado</td>
+      <td>Render de listado correcto.</td>
     </tr>
     <tr>
-      <td><strong>Conexión HU-CP-Errores</strong></td>
-      <td>
-        <ul>
-          <li>¿Se evidencia conexión lógica entre historia de usuario, caso de prueba y reporte de error?</li>
-        </ul>
-        <p style="font-size: 90%;"><em>*Los casos de prueba deben de estar asociados a los requisitos, y no probar cualquier cosa solo por probar.</em></p>
-      </td>
+      <td>HU-01-CP3</td>
+      <td>El cliente visualiza todos los servicios que ofrecen las líneas de negocio.</td>
+      <td>Ingresar a la aplicación<br>Hacer clic sobre la barra de navegación en “portafolio de servicios”<br>Hacer clic en la línea de negocio “Formación”</td>
+      <td>Se presenta “Lista de Servicios - Formación” con tarjetas de servicio (título y descripción).</td>
+      <td>Se presenta “Lista de Servicios - Formación” con tarjetas de servicio (título y descripción).</td>
+      <td>Aprobado</td>
+      <td>Render de listado correcto.</td>
+    </tr>
+    <tr>
+      <td>HU-02-CP1</td>
+      <td>Buscar servicios con coincidencia</td>
+      <td>Ir a alguna “Lista de Servicios”.<br>En el buscador, escribir el título o una parte del título de un servicio existente.<br>Presionar Enter</td>
+      <td>Se filtran y muestran solo servicios que contienen la palabra en el título.</td>
+      <td>Se filtran y muestran solo servicios que contienen la palabra en el título.</td>
+      <td>Aprobado</td>
+      <td>El buscador filtra por título correctamente</td>
+    </tr>
+    <tr>
+      <td>HU-02-CP2</td>
+      <td>Buscar servicios con coincidencia</td>
+      <td>Ir a alguna “Lista de Servicios”.<br>En el buscador, escribir una palabra existente en alguna descripción de un servicio.<br>Presionar Enter</td>
+      <td>Se filtran y muestran solo servicios que contienen la palabra en su descripción</td>
+      <td>Se muestra un mensaje indicando “No se han encontrado servicios. Intenta con otra búsqueda.”</td>
+      <td>Fallido</td>
+      <td>Bug: no filtra por descripción</td>
+    </tr>
+    <tr>
+      <td>HU-02-CP3</td>
+      <td>Buscar sin coincidencias</td>
+      <td>Ir a alguna “Lista de Servicios”.<br>En el buscador, escribir una palabra inexistente en ningún título ni alguna descripción de un servicio.<br>Presionar Enter</td>
+      <td>Se muestra un mensaje amigable indicando que no se han encontrado servicios</td>
+      <td>Se muestra un mensaje amigable indicando que no se han encontrado servicios</td>
+      <td>Aprobado</td>
+      <td>Mensaje de “Sin resultados” claro y amigable; comportamiento esperado.</td>
+    </tr>
+    <tr>
+      <td>HU-03-CP1</td>
+      <td>Ver detalles y condiciones del servicio</td>
+      <td>En la lista, seleccionar un servicio.<br>Abrir la vista de detalles/condiciones.</td>
+      <td>Se muestran: nombre del servicio, descripción, condiciones y acción para “Agregar a la lista”.</td>
+      <td>Se muestran: nombre del servicio, descripción y línea de gestión</td>
+      <td>Fallido</td>
+      <td>Faltan campos en detalles</td>
+    </tr>
+    <tr>
+      <td>HU-03-CP2</td>
+      <td>Navegar entre servicios sin perder el flujo</td>
+      <td>En la lista, seguir bajando, viendo más servicios</td>
+      <td>La navegación es fluida: no se pierden los detalles del servicio seleccionado y se puede seguir explorando.</td>
+      <td>La navegación es fluida: no se pierden los detalles del servicio seleccionado y se puede seguir explorando.</td>
+      <td>Aprobado</td>
+      <td>Navegación fluida entre lista y detalles</td>
+    </tr>
+    <tr>
+      <td>HU-04-CP1</td>
+      <td>Añadir un servicio a la lista de cotización</td>
+      <td>Ingresar a la aplicación<br>Dar clic en el botón comenzar cotización<br>Elegir línea de gestión a cotizar<br>Seleccionar condiciones para la cotización<br>Dar clic en añadir a mi lista de cotización</td>
+      <td>El servicio se registra en la lista y se muestra un mensaje de confirmación</td>
+      <td>El servicio se registra en la lista y se muestra un mensaje de confirmación</td>
+      <td>Aprobado</td>
+      <td>Lista confirmada</td>
+    </tr>
+    <tr>
+      <td>HU-04-CP2</td>
+      <td>Añadir servicios a la lista de cotización duplicados</td>
+      <td>Ingresar a la aplicación<br>Dar clic en el botón comenzar cotización<br>Elegir línea de gestión a cotizar<br>Seleccionar las mismas condiciones del Caso de Prueba 1<br>Dar clic en añadir a mi lista de cotización</td>
+      <td>No se duplica el servicio, se muestra un mensaje de que ya se ha agregado ese servicio con esas condiciones a la lista</td>
+      <td>El servicio se duplica y se agrega nuevamente a la lista de cotización</td>
+      <td>Fallido</td>
+      <td>Bug: Duplicados permitidos</td>
+    </tr>
+    <tr>
+      <td>HU-04-CP3</td>
+      <td>Bloquear añadir servicios a la lista de cotización sin autenticarse</td>
+      <td>Ingresar a la aplicación sin iniciar sesión<br>Dar clic en el botón comenzar cotización</td>
+      <td>El sistema solicita iniciar sesión y autenticarse antes de permitir añadir servicios</td>
+      <td>El sistema permite continuar el flujo de añadir servicios normalmente</td>
+      <td>Fallido</td>
+      <td>Control de acceso ausente</td>
+    </tr>
+    <tr>
+      <td>HU-04-CP4</td>
+      <td>Añadir múltiples servicios a la lista de cotización</td>
+      <td>Luego de añadir un servicio a la lista de cotizar volver y añadir otro</td>
+      <td>El sistema permite agregar varios servicios a la lista de cotización</td>
+      <td>El sistema permite agregar varios servicios a la lista de cotización</td>
+      <td>Aprobado</td>
+      <td>Se permiten múltiples servicios distintos; lista se actualiza correctamente</td>
+    </tr>
+    <tr>
+      <td>HU-05-CP1</td>
+      <td>Ver lista con servicios</td>
+      <td>Añadir servicios a la lista de cotización<br>Abrir la lista de cotización</td>
+      <td>Se muestran los servicios agregados con sus condiciones</td>
+      <td>Se muestran los servicios agregados con sus condiciones</td>
+      <td>Aprobado</td>
+      <td>La lista muestra servicios y condiciones correctamente; sin inconsistencias.</td>
+    </tr>
+    <tr>
+      <td>HU-05-CP2</td>
+      <td>Ver lista vacía</td>
+      <td>Abrir la lista de cotización sin haber agregado servicios a esta</td>
+      <td>Se muestra un mensaje amigable que dice que la lista está vacía</td>
+      <td>Se muestra un mensaje amigable que dice que la lista está vacía</td>
+      <td>Aprobado</td>
+      <td>Estado vacío correcto: mensaje visible y botón de envío deshabilitado</td>
+    </tr>
+    <tr>
+      <td>HU-05-CP3</td>
+      <td>Botón enviar solicitud de cotización deshabilitado</td>
+      <td>Dar clic en “Cotizar ahora” con la lista de cotización vacía</td>
+      <td>El botón debería estar deshabilitado y no se debería ver si la lista está vacía</td>
+      <td>El botón es visible en todo momento y al darle clic se muestra un mensaje que dice “¡Solicitud de cotización enviada!”</td>
+      <td>Fallido</td>
+      <td>Bug: botón “Cotizar ahora” habilitado con lista vacía</td>
+    </tr>
+    <tr>
+      <td>HU-06-CP1</td>
+      <td>Eliminar un servicio de la lista</td>
+      <td>Añadir servicios a la lista de cotización<br>Dar clic en la “X” de color rojo para eliminar el servicio de la lista</td>
+      <td>El servicio desaparece de la lista y se refleja el cambio.</td>
+      <td>El servicio desaparece de la lista y se refleja el cambio.</td>
+      <td>Aprobado</td>
+      <td>Eliminación con “x” funciona</td>
+    </tr>
+    <tr>
+      <td>HU-07</td>
+      <td>PENDIENTE POR PROBAR</td>
+      <td></td>
+      <td>PENDIENTE POR IMPLEMENTAR</td>
+      <td></td>
+      <td>Pendiente</td>
+      <td>Pendiente por implementar/probar: definir endpoint a API externa, manejo de éxito/error/timeout y registro de estado “pendiente”.</td>
     </tr>
   </tbody>
 </table>
-
 
 
 ***
