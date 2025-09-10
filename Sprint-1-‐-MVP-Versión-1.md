@@ -1,12 +1,30 @@
-# 📈 Primera versión del Plan de Negocios – Transformación Digital de Portafolios de Servicios  
+# 🚀 Sprint 1  
+
+## 🏗️ Actualización de la Arquitectura  
+
+Durante este Sprint se modificó ligeramente la arquitectura y el modelado del dominio, observe los diagramas que muestran tal cambio.
+
+## 📚 Diagrama de Clases  
+
+![Diagrama de Clases](https://github.com/user-attachments/assets/355f52ce-960b-420f-b105-1fe697bb47a1)  
+
+---
+
+## 🧩 Diagrama de Componentes  
+
+![Component Diagram](https://github.com/user-attachments/assets/e6673586-bd34-4457-b397-449ecf22bd62)  
+
+---
+
+## 📈 Primera versión del Plan de Negocios – Transformación Digital de Portafolios de Servicios  
 
 Este documento presenta la estrategia integral para el desarrollo, posicionamiento y crecimiento de una solución orientada a la **transformación digital de los servicios empresariales**, con el objetivo de modernizar la manera en que las empresas muestran, gestionan y ofrecen sus servicios, creando experiencias más atractivas, eficientes y conectadas para sus clientes.  
 
 ---
 
-# 1️⃣ Resumen Ejecutivo  
+### 1️⃣ Resumen Ejecutivo  
 
-## 📝 Descripción del Negocio  
+#### 📝 Descripción del Negocio  
 
 Nuestro proyecto nace para dar respuesta a una necesidad cada vez más evidente en el entorno empresarial: muchas compañías, sin importar su tamaño, carecen de herramientas y estrategias adecuadas para presentar sus servicios de manera profesional y moderna en el entorno digital.  
 
@@ -14,7 +32,7 @@ A través de un **proceso estructurado y ágil**, ayudamos a las empresas a anal
 
 Nuestra solución no se limita a crear una página web; buscamos ofrecer un **ecosistema digital integral**, con funcionalidades de interacción, automatización y asesoría, para que las empresas tengan no solo una presencia en línea, sino una **herramienta estratégica de crecimiento y modernización**. 
 
-### 📌 Actividades Principales  
+##### 📌 Actividades Principales  
 
 | **Actividad**                               | **Descripción**                                                              | **Producto/Servicio Relacionado**                  |
 |---------------------------------------------|------------------------------------------------------------------------------|---------------------------------------------------|
@@ -26,7 +44,7 @@ Nuestra solución no se limita a crear una página web; buscamos ofrecer un **ec
 | 📚 Capacitación y transferencia de conocimiento | Entrenamiento del personal y manuales de uso.                               | Formación personalizada                           |
 | 📊 Medición y optimización de resultados     | Definición de KPIs, análisis y mejora constante.                             | Consultoría estratégica                           |
 
-## 👥 Equipo Fundador  
+#### 👥 Equipo Fundador  
 El proyecto está liderado por un equipo de estudiantes de **Ingeniería de Sistemas** con experiencia en desarrollo web y transformación digital:   
 
 - **María Acevedo** – Experta en frontend y diseño de interfaces.  
@@ -35,7 +53,7 @@ El proyecto está liderado por un equipo de estudiantes de **Ingeniería de Sist
 
 Con trayectoria en proyectos para empresas como **Training Corporation**, el equipo combina capacidades técnicas con una visión estratégica enfocada en la innovación y la experiencia del usuario.  
 
-## 🛠️ Productos y Servicios  
+#### 🛠️ Productos y Servicios  
 
 Aquí se describen los **productos y servicios** que ofrecemos, destacando:  
 - Características principales  
@@ -43,65 +61,65 @@ Aquí se describen los **productos y servicios** que ofrecemos, destacando:
 - Beneficios para el mercado  
 - Valor agregado  
 
-### 1. Consultoría en Transformación Digital  
+##### 1. Consultoría en Transformación Digital  
 - **En qué consiste:** Análisis estratégico y plan de modernización digital.  
 - **Resuelve:** Dificultad para iniciar procesos de digitalización.  
 - **Valor:** Orientación clara y reducción de riesgos.  
 - **Innovación:** Metodología ágil de diagnóstico.  
 
-### 2. Diseño de Plataformas Digitales  
+##### 2. Diseño de Plataformas Digitales  
 - **En qué consiste:** Creación de UX/UI y arquitectura digital.  
 - **Resuelve:** Falta de portafolios digitales atractivos.  
 - **Valor:** Mayor visibilidad y profesionalismo.  
 - **Innovación:** Diseño responsive y estándares modernos.  
 
-### 3. Desarrollo Web y Digitalización de Servicios  
+##### 3. Desarrollo Web y Digitalización de Servicios  
 - **En qué consiste:** Implementación de sitios web y sistemas de gestión.  
 - **Resuelve:** Procesos manuales y poca presencia digital.  
 - **Valor:** Automatización y disponibilidad 24/7.  
 - **Innovación:** Tecnologías modernas (React, PHP).  
 
-### 4. Integración de Soluciones Tecnológicas  
+##### 4. Integración de Soluciones Tecnológicas  
 - **En qué consiste:** Conexión con sistemas externos (cotizaciones, correo, mensajería).  
 - **Resuelve:** Fragmentación tecnológica.  
 - **Valor:** Procesos más rápidos y conectados.  
 - **Innovación:** Integraciones personalizadas vía APIs.  
 
-### 5. Soporte Técnico y Acompañamiento Continuo  
+##### 5. Soporte Técnico y Acompañamiento Continuo  
 - **En qué consiste:** Mantenimiento, actualizaciones y seguimiento.  
 - **Resuelve:** Falta de continuidad tras la implementación.  
 - **Valor:** Confianza y soporte a largo plazo.  
 - **Innovación:** Modelo de acompañamiento continuo.  
 
-### 6. Capacitación y Formación Empresarial  
+##### 6. Capacitación y Formación Empresarial  
 - **En qué consiste:** Entrenamiento práctico y asesoría.  
 - **Resuelve:** Resistencia al cambio y falta de conocimientos.  
 - **Valor:** Mayor adopción tecnológica.  
 - **Innovación:** Capacitación adaptada al cliente.  
 
-### 7. Optimización y Consultoría Estratégica  
+##### 7. Optimización y Consultoría Estratégica  
 - **En qué consiste:** Medición y optimización mediante KPIs.  
 - **Resuelve:** Falta de métricas claras.  
 - **Valor:** Decisiones basadas en datos.  
 - **Innovación:** KPIs personalizados a cada empresa.  
 
-## 🛒 Mercado Objetivo 
+#### 🛒 Mercado Objetivo 
 
-### 🎯 Definición  
+##### 🎯 Definición  
 Nuestra solución está dirigida a empresas que buscan transformar la manera en la que presentan y gestionan sus servicios, con un énfasis especial en **pymes**.  
 
-### 👥 Perfil de los Clientes  
+##### 👥 Perfil de los Clientes  
 
 - **Demográfico:** Empresas de 5 a 500 empleados, sectores de servicios profesionales, consultoría, retail.  
 - **Geográfico:** Foco inicial en Colombia y LATAM, escalabilidad regional.  
 - **Psicográfico:** Empresas con visión de crecimiento y apertura a la innovación.  
 
-### 📌 Relevancia del Mercado  
+##### 📌 Relevancia del Mercado  
 - Más del **60% de las pymes en LATAM** no tienen presencia digital.  
 - Estas empresas pierden competitividad frente a grandes corporaciones.  
 - La digitalización es tendencia clave post-pandemia.  
 
-### 📊 Tamaño y Tendencias  
+##### 📊 Tamaño y Tendencias  
 
 - **Colombia:**  
   - 91,8% de las empresas son Pymes. Generan el 80% del empleo formal.  
@@ -115,13 +133,13 @@ Nuestra solución está dirigida a empresas que buscan transformar la manera en 
   - 99,5% de las empresas y 60% del empleo productivo formal.  
     [Fuente: OCDE–CAF](https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/07/sme-policy-index-latin-america-and-the-caribbean-2024_d0ab1c40/807e9eaf-es.pdf)  
 
-#### Tendencias Clave  
+###### Tendencias Clave  
 - PyMEs con baja productividad por falta de digitalización.  
   [Fuente: El País Colombia](https://elpais.com/america-colombia/2024-12-09/las-dificultades-del-enanismo-empresarial-colombiano.html)  
 - Digitalización como prioridad en la región.  
   [Fuente: OCDE–CAF](https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/07/sme-policy-index-latin-america-and-the-caribbean-2024_d0ab1c40/807e9eaf-es.pdf)  
 
-### 👩‍💼 Buyer Persona
+##### 👩‍💼 Buyer Persona
 
 Para comprender mejor a nuestro público objetivo y orientar el diseño de la solución, creamos una buyer persona que representa al tipo de cliente al que queremos llegar. Este perfil nos permite identificar necesidades, motivaciones y barreras reales, facilitando el desarrollo de funcionalidades y estrategias alineadas con sus expectativas.
 
@@ -135,12 +153,12 @@ A continuación, presentamos el perfil de Laura Ramírez, Gerente General de una
 
 Laura representa a gerentes de pymes que buscan digitalizar sus servicios, ahorrar tiempo y mejorar su imagen profesional. Sus principales limitaciones son el presupuesto y la falta de conocimiento técnico, lo que confirma que nuestra solución debe ser accesible, fácil de usar y enfocada en la automatización para generar un impacto rápido y real en su negocio.
 
-## 🏆 Competencia
+#### 🏆 Competencia
 
-### 🏆 Panorama Competitivo  
+##### 🏆 Panorama Competitivo  
 El mercado combina grandes firmas internacionales y proveedores locales.  
 
-#### 🔹 Competidores Directos  
+###### 🔹 Competidores Directos  
 - **Accenture** – Estrategia, tecnología, operaciones.  
   - Fortaleza: experiencia global.  
   - Debilidad: poca flexibilidad para pymes.  
@@ -151,27 +169,27 @@ El mercado combina grandes firmas internacionales y proveedores locales.
   - Fortaleza: reputación internacional.  
   - Debilidad: procesos poco flexibles.  
 
-#### 🔹 Competidores Indirectos  
+###### 🔹 Competidores Indirectos  
 - Agencias de marketing digital locales.  
 - Freelancers tecnológicos.  
 
-#### ⭐ Ventajas Competitivas  
+###### ⭐ Ventajas Competitivas  
 1. Enfoque en pymes y medianas.  
 2. Soluciones personalizadas.  
 3. Acompañamiento cercano.  
 4. Agilidad e innovación.  
 5. Enfoque integral y accesible.  
 
-## 🎯 Objetivos
+#### 🎯 Objetivos
 
-### 📌 Objetivos a Corto Plazo
+##### 📌 Objetivos a Corto Plazo
 
 - **MVP funcional** con gestión de portafolio, cotizaciones y correos.  
 - **5 clientes locales** en el primer año.  
 - **Validar modelo** en pymes de distintos sectores.  
 - **Presencia digital** con web corporativa y contenidos en redes.  
 
-## 📌 Objetivos a Largo Plazo (3-5 años)  
+#### 📌 Objetivos a Largo Plazo (3-5 años)  
 - **Escalar a nivel nacional e internacional**.  
 - **Integrar IA y automatización**.  
 - **Convertirse en referente regional** en digitalización de servicios.  
@@ -179,23 +197,23 @@ El mercado combina grandes firmas internacionales y proveedores locales.
 
 ---
 
-# 2️⃣ Descripción del Negocio
+### 2️⃣ Descripción del Negocio
 
-## 📜 Historia y Antecedentes  
+#### 📜 Historia y Antecedentes  
 El origen de la empresa se remonta a los años 2012 y 2013, cuando los fundadores identificaron una creciente necesidad tecnológica en el mercado empresarial. Desde entonces, comprendieron que la verdadera oportunidad no solo estaba en ofrecer herramientas digitales, sino en conectar con los clientes y demostrarles cómo la transformación digital era clave para expandirse y mantenerse competitivos.
 
 Entre 2015 y 2016, esta visión se consolidó: muchas empresas empezaban a comprender que aquellas que no se adaptaran al cambio digital global estarían condenadas al estancamiento. Este hito marcó un punto de inflexión en la trayectoria de la compañía, impulsando su evolución en menos de dos años hacia un modelo sólido de consultoría y soluciones digitales, que hoy constituye la base de nuestra propuesta de valor.
 
-## 👀 Misión y visión 
+#### 👀 Misión y visión 
 
-### 💡 Misión
+##### 💡 Misión
 
 Impulsar a las empresas hacia la **transformación digital**, ofreciendo soluciones **accesibles, personalizadas y escalables** que generen valor real y fortalezcan su competitividad en el mercado.  
 
-### 🌍 Visión  
+##### 🌍 Visión  
 Convertirnos en **líderes en transformación digital de servicios empresariales en Latinoamérica para 2030**, siendo reconocidos por nuestra innovación, cercanía con el cliente y capacidad de generar impacto sostenible.  
 
-## 💎 Valores  
+#### 💎 Valores  
 
 - 🚀 **Innovación continua**: evolucionamos constantemente para ofrecer soluciones modernas y efectivas.  
 - 🤝 **Cercanía con el cliente**: escuchamos, entendemos y construimos relaciones de confianza a largo plazo.  
@@ -205,42 +223,42 @@ Convertirnos en **líderes en transformación digital de servicios empresariales
 
 ---
 
-# 3️⃣ Análisis de Mercado
+### 3️⃣ Análisis de Mercado
 
-## 📊 Investigación de Mercado
+#### 📊 Investigación de Mercado
 
 El estudio realizado reveló:  
 
-### 🔹 Tendencias Digitales  
+##### 🔹 Tendencias Digitales  
 - Consumidores cada vez más **omnicanales**: redes sociales, e-commerce, mensajería instantánea.  
 - **Personalización y ética digital**: mayor demanda por experiencias transparentes y sostenibles.  
 - Crecimiento del **contenido generado por usuarios** (TikTok, YouTube) como motor de confianza.  
 
-### 🔹 Demanda por Transformación Digital  
+##### 🔹 Demanda por Transformación Digital  
 - 76 % de las empresas colombianas ya iniciaron su transformación digital, pero solo 7 % la tienen completamente implementada → gran oportunidad de mercado.  
 - 55 % se encuentran en fase de **planificación estratégica**, abiertas a soluciones externas.  
 
-### 🔹 Factores Económicos  
+##### 🔹 Factores Económicos  
 - Crecimiento económico moderado (2,6 % en 2025) con políticas que incentivan la digitalización y la IA.  
 - Aumento de inversión pública y privada en tecnologías emergentes y conectividad empresarial.  
 
-### 🔹 Comportamiento del Consumidor  
+##### 🔹 Comportamiento del Consumidor  
 - Preferencia por soluciones **sostenibles**, accesibles y con enfoque social.  
 - Mayor exigencia en **transparencia y ética** en la gestión de datos y la publicidad digital.  
 
 **Conclusión**  
 Las empresas necesitan herramientas que combinen **presencia digital profesional, automatización de procesos y experiencias personalizadas** para competir en este nuevo entorno.
 
-## 🔎 Segmentación del Mercado
+#### 🔎 Segmentación del Mercado
 
 - **Microempresas:** soluciones simples.  
 - **Pymes:** visibilidad digital y automatización básica.  
 - **Grandes empresas:** integración avanzada.  
 
-## 👥 Clientes Objetivo  
+#### 👥 Clientes Objetivo  
 Empresas de consultoría, auditoría, formación, retail. 
 
-## 📌 Análisis de Competencia 
+#### 📌 Análisis de Competencia 
 
 | Competidor         | Fortalezas                             | Debilidades                                  |
 |--------------------|----------------------------------------|---------------------------------------------|
@@ -254,9 +272,9 @@ Nuestro enfoque en **pymes**, la **personalización**, el **acompañamiento cons
 
 ---
 
-# 4️⃣ Producto o servicio
+### 4️⃣ Producto o servicio
 
-## 📌 Descripción del Producto
+#### 📌 Descripción del Producto
  
 Plataforma integral que permite:  
 - Presentar servicios online  
@@ -264,10 +282,10 @@ Plataforma integral que permite:
 - Integrar herramientas externas  
 - Acceder a soporte y asesoría
 
-## 💡 Propuesta de Valor  
+#### 💡 Propuesta de Valor  
 Transformamos cómo las empresas muestran sus servicios con soluciones **rápidas, escalables y centradas en el cliente**. 
 
-## 📈 Ciclo de Vida del producto
+#### 📈 Ciclo de Vida del producto
 
 1. **Definición de Objetivos** – Taller inicial con el cliente, recolección de necesidades y documentación.  
 2. **Análisis de Requisitos** – Evaluación técnica, económica y de viabilidad para cada funcionalidad.  
@@ -280,9 +298,9 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 ---
 
-# 5️⃣ Implementación
+### 5️⃣ Implementación
 
-## 📅 Cronograma 
+#### 📅 Cronograma 
 
 - **Semana 5:** Configuración inicial y visualización de servicios.  
 - **Semana 6:** Funcionalidades de búsqueda y detalles de servicios.  
@@ -290,7 +308,7 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 - **Semana 8:** Integración de envío de cotización y validaciones finales.  
 - **Semana 9:** Pruebas finales, demo con cliente y retrospectiva.  
 
-## 🏆 Hitos Clave
+#### 🏆 Hitos Clave
 
 | Hito                    | Resultado Observable                                         | Criterio de Aceptación                                        | Fecha Objetivo    |
 |------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|------------------|
@@ -302,7 +320,7 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 | **Administrar mi lista**                  | Opción para eliminar o modificar elementos de la lista         | Cambios reflejados en tiempo real sin recargar la página        | 3 de septiembre   |
 | **Enviar solicitud de cotización**        | Formulario conectado al sistema externo                       | Prueba exitosa de envío y recepción del mensaje                 | 10 de septiembre  |
 
-## 📌 Recursos Necesarios
+#### 📌 Recursos Necesarios
 
 - **Equipo humano:** desarrolladores, consultores, soporte  
 - **Tecnología:** servidores cloud, herramientas dev, servicios de correo  
@@ -310,7 +328,7 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 ***
 
-# DESARROLLO DE CÓDIGO
+### DESARROLLO DE CÓDIGO
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
@@ -345,7 +363,7 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 ***
 
-# DISEÑO DE CASOS DE PRUEBAS FUNCIONALES
+### DISEÑO DE CASOS DE PRUEBAS FUNCIONALES
 
 <table border="1" cellpadding="5" cellspacing="0" style="width:100%; border-collapse:collapse;">
   <thead>
@@ -519,13 +537,13 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
 
 ***
 
-# 🔎 Checklist Calidad del Software  
+### 🔎 Checklist Calidad del Software  
 
 En esta página se documentan todos los aspectos relacionados con la **calidad del software** del proyecto, incluyendo estándares de nombramiento, análisis estático, estrategias de Git, pipelines de CI y seguridad.  
 
 ---
 
-## ✨ Estándares de Nombramiento  
+#### ✨ Estándares de Nombramiento  
 
 **🎯 Objetivo:** Mantener consistencia y claridad en nombres de variables, funciones, clases y archivos.  
 
@@ -539,7 +557,7 @@ En esta página se documentan todos los aspectos relacionados con la **calidad d
 
 ---
 
-## 🔍 Análisis Estático de Código  
+#### 🔍 Análisis Estático de Código  
 
 **🎯 Objetivo:** Detectar errores, inconsistencias y problemas de estilo antes de ejecutar el código.  
 
@@ -554,3 +572,26 @@ En esta página se documentan todos los aspectos relacionados con la **calidad d
 - **Justificación:**  
   - **ESLint:** Estándar de facto en JavaScript. Detecta errores de sintaxis y malas prácticas; con Prettier asegura un formato uniforme.  
   - **Intelephense:** Ligero, rápido y con soporte nativo para Laravel. Ayuda a prevenir errores comunes (tipos, clases inexistentes) de forma inmediata.  
+
+---
+
+#### 🌱 Estrategia de Git y Flujo de Trabajo  
+
+**🎯 Objetivo:** Mantener un control claro del ciclo de vida del software y asegurar integraciones estables.  
+
+- **Modelo seguido:** **Git Flow simplificado (solo dos ramas)**  
+- **Ramas principales:**  
+  - `main`: Contiene el código en producción (siempre estable).  
+  - `development`: Rama base donde se integran cambios y nuevas funcionalidades.  
+
+- **Flujo de trabajo:**  
+  1. Todo desarrollo se realiza en `development`.  
+  2. Una vez validado (QA, pruebas, revisión), se hace **merge a `main`**.  
+  3. `main` representa siempre la versión lista para despliegue.  
+
+- **Justificación:**  
+  - Al no usar ramas de soporte (`feature/*`, `release/*`, `hotfix/*`), se reduce la complejidad.  
+  - Este modelo es suficiente para proyectos pequeños o medianos donde el equipo es reducido.  
+  - La simplicidad acelera la integración y reduce riesgos de ramas divergentes sin perder control entre **código en desarrollo** y **código estable**.  
+
+---
