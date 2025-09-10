@@ -57,9 +57,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>María Acevedo Suárez</b></summary>
 
-- ✅ **Trabajo completado: ** Ayudé a desarrollar el frontend que permitía listar los servicios.  
-- ⚠️ **Problemas o dificultades: ** No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos. Solo se desarrolló la vista.
-- 📌 **Planes para la semana siguiente: ** Reunirse con el cliente, avanzar la documentación del Sprint 1 y con lo que nos diga el cliente desarrollar el flujo de acceso al portafolio de servicios con la información propuesta.  
+- ✅ **Trabajo completado:** Ayudé a desarrollar el frontend que permitía listar los servicios.  
+- ⚠️ **Problemas o dificultades:** No se tuvo información de las condiciones que exige cada servicio, por lo que los detalles de cada servicio quedan incompletos. Solo se desarrolló la vista.
+- 📌 **Planes para la semana siguiente:** Reunirse con el cliente, avanzar la documentación del Sprint 1 y con lo que nos diga el cliente desarrollar el flujo de acceso al portafolio de servicios con la información propuesta.  
 
 </details>
 
@@ -71,9 +71,6 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - 📌 **Planes para la semana siguiente: **  
 
 </details>
----
-
-*(Repetir el mismo formato para cada semana y sprint)*  
 
 ---
 
@@ -84,9 +81,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>Juan Pablo Avendaño</b></summary>
 
-- ✅ **Trabajo completado:**  
-- ⚠️ **Problemas o dificultades:** 
-- 📌 **Planes para la semana siguiente:** 
+- ✅ **Trabajo completado:** Esta semana se enfocó mucho más en la documentación que en la implementación se avanzó en el plan de negocios y la calidad del software
+- ⚠️ **Problemas o dificultades:** Ninguna dificultad hasta el momento 
+- 📌 **Planes para la semana siguiente:** Acabar mi parte de la documentación y empezar el desarrollo
 
 </details>
 
@@ -107,9 +104,6 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - 📌 **Planes para la semana siguiente: **  
 
 </details>
----
-
-*(Repetir el mismo formato para cada semana y sprint)*  
 
 ---
 ### Semana 3
@@ -119,9 +113,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>Juan Pablo Avendaño</b></summary>
 
-- ✅ **Trabajo completado:**  
-- ⚠️ **Problemas o dificultades:** 
-- 📌 **Planes para la semana siguiente:** 
+- ✅ **Trabajo completado:** Se terminó la parte asignada de la documentación
+- ⚠️ **Problemas o dificultades:** Confusión por los requerimentos de cliente 
+- 📌 **Planes para la semana siguiente:** Llevar a cabo el desarrollo de las historias de usuario de las cuales soy responsable 
 
 </details>
 
@@ -142,11 +136,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - 📌 **Planes para la semana siguiente: **  
 
 </details>
----
-
-*(Repetir el mismo formato para cada semana y sprint)*  
 
 ---
+
 # ✅ Nota Final
 Al concluir el proyecto, cada miembro del equipo deberá registrar:  
 
