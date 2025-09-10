@@ -127,7 +127,11 @@ Para comprender mejor a nuestro público objetivo y orientar el diseño de la so
 
 A continuación, presentamos el perfil de Laura Ramírez, Gerente General de una empresa que busca modernizar su portafolio de servicios y mejorar su presencia digital:
 
-<img width="1024" height="768" alt="Laura Ramirez" src="https://github.com/user-attachments/assets/7f363c3a-1d57-4384-9302-fc74bc43ad1c" />
+<div style="text-align: center;">
+  <img src="https://github.com/user-attachments/assets/7f363c3a-1d57-4384-9302-fc74bc43ad1c" 
+       alt="Laura Ramirez" 
+       style="max-width: 60%; height: auto;" />
+</div>
 
 Laura representa a gerentes de pymes que buscan digitalizar sus servicios, ahorrar tiempo y mejorar su imagen profesional. Sus principales limitaciones son el presupuesto y la falta de conocimiento técnico, lo que confirma que nuestra solución debe ser accesible, fácil de usar y enfocada en la automatización para generar un impacto rápido y real en su negocio.
 
@@ -320,6 +324,7 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
       <td>
         <ul>
           <li>¿Las historias de usuario planeadas para el Sprint 1 fueron implementadas correctamente en el MVP1?</li>
+          <p><strong>Respuesta:</strong> Parcialmente. La mayoría de las funcionalidades fueron implementadas y aprobadas, pero existen casos fallidos (búsqueda por descripción, detalles de servicio incompletos, duplicados en lista, control de acceso y botón de cotización con lista vacía).</p>
         </ul>
       </td>
     </tr>
@@ -328,7 +333,9 @@ Transformamos cómo las empresas muestran sus servicios con soluciones **rápida
       <td>
         <ul>
           <li>¿Se usaron adecuadamente las herramientas de desarrollo como git?</li>
+          <p><strong>Respuesta:</strong> Sí. Se evidenció un uso correcto de Git para control de versiones, manejo de ramas, commits y desarrollo.</p>
           <li>¿El repositorio contiene todo el código correspondiente al MVP 1?</li>
+          <p><strong>Respuesta:</strong> Sí. El repositorio contiene el código completo del MVP1, aunque aún se requieren correcciones de bugs.</p>
         </ul>
       </td>
     </tr>
