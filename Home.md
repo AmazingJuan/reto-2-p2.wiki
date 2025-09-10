@@ -9,7 +9,7 @@ Aquí encontrará toda la información sobre los entregables, avances semanales 
 
 ### 📦 Entregables
 - [Sprint 0 – Transformación digital del portafolio de servicios](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-0-%E2%80%90-Transformaci%C3%B3n-digital-del-portafolio-de-servicios-%E2%80%90-Training-Corporation)
-- [Sprint 1 – MVP Version 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-0-%E2%80%90-Transformaci%C3%B3n-digital-del-portafolio-de-servicios-%E2%80%90-Training-Corporation)
+- [Sprint 1 – MVP Versión 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-0-%E2%80%90-Transformaci%C3%B3n-digital-del-portafolio-de-servicios-%E2%80%90-Training-Corporation)
 
 ### 📊 Reuniones Semanales
 - [Progreso del Proyecto – Reportes Semanales](https://github.com/AmazingJuan/reto-2-p2/wiki/Weekly-Meetings)
