@@ -66,9 +66,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>Diego Andrés Gonzalez</b></summary>
 
-- ✅ **Trabajo completado: **  
-- ⚠️ **Problemas o dificultades: ** 
-- 📌 **Planes para la semana siguiente: **  
+- ✅ **Trabajo completado: Planeación del Sprint y reunion con cliente para definir alcances del proyecto**  
+- ⚠️ **Problemas o dificultades: Sin dificultades por el momento** 
+- 📌 **Planes para la semana siguiente: Avanzar con el desarrollo funcional de la aplicación**  
 
 </details>
 
@@ -99,9 +99,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>Diego Andrés Gonzalez</b></summary>
 
-- ✅ **Trabajo completado: **  
-- ⚠️ **Problemas o dificultades: ** 
-- 📌 **Planes para la semana siguiente: **  
+- ✅ **Trabajo completado: Desarrollo de Header y Footer de la aplicación y avances en el front**  
+- ⚠️ **Problemas o dificultades: Esta semana tampoco hubieron problemas** 
+- 📌 **Planes para la semana siguiente: Continuar con la documentación del entregable y la arquitectura**  
 
 </details>
 
@@ -131,9 +131,9 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 <details>
 <summary><b>Diego Andrés Gonzalez</b></summary>
 
-- ✅ **Trabajo completado: **  
-- ⚠️ **Problemas o dificultades: ** 
-- 📌 **Planes para la semana siguiente: **  
+- ✅ **Trabajo completado: Se incluyeron las condiciones asociadas a cada linea de gestion para personalizar los tipos de servicios y la cotización**  
+- ⚠️ **Problemas o dificultades: Tuvimos que esperar que el cliente nos brindara docuemntación para establecer estas condiciones** 
+- 📌 **Planes para la semana siguiente: Terminar el desarrollo de las funcionalidades establecidas, realizar los casos de pruebas para las HU y comenzar la planeación del sprint 2**  
 
 </details>
 
