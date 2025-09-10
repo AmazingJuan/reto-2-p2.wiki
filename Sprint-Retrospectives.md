@@ -14,21 +14,22 @@ Por cada Sprint se documentará lo siguiente:
 ---
 
 ## 📑 Tabla de Contenidos  
-### 🟢 Sprint 1  
-- [Retrospective Sprint 1](#retrospectiva-sprint-1)  
 
+### 🟢 Sprint 1  
+- [Retrospective Sprint 1](#sprint1)  
 
 ### 🟡 Sprint 2  
-- [Retrospective Sprint 2](#retrospectiva-sprint-2)  
+- [Retrospective Sprint 2](#sprint2)  
 
 ### 🔵 Sprint 3  
-- [Retrospective Sprint 3](#retrospectiva-sprint-3)  
+- [Retrospective Sprint 3](#sprint3)  
 
 ### 🔴 Sprint 4  
-- [Retrospective Sprint 4](#retrospectiva-sprint-4)  
+- [Retrospective Sprint 4](#sprint4)  
 
 ---
 
+<a name="sprint1"></a>
 ## 🟢 Retrospectiva Sprint 1  
 📅 **Fecha:** 10 de septiembre de 2025  
 🤝 **Participantes:** Juan Pablo Avendaño, María Acevedo Suárez, Diego Andrés González  
@@ -39,6 +40,7 @@ Por cada Sprint se documentará lo siguiente:
 
 ---
 
+<a name="sprint2"></a>
 ## 🟡 Retrospectiva Sprint 2  
 📅 **Fecha:** 21 de septiembre de 2025  
 🤝 **Participantes:** ...  
@@ -47,6 +49,7 @@ Por cada Sprint se documentará lo siguiente:
 
 ---
 
+<a name="sprint3"></a>
 ## 🔵 Retrospectiva Sprint 3  
 📅 **Fecha:** ...  
 🤝 **Participantes:** ...  
@@ -55,17 +58,9 @@ Por cada Sprint se documentará lo siguiente:
 
 ---
 
+<a name="sprint4"></a>
 ## 🔴 Retrospectiva Sprint 4  
 📅 **Fecha:** ...  
 🤝 **Participantes:** ...  
 
 (espacio para registrar)  
-
----
-
-# ✅ Nota Final  
-Al concluir todas las retrospectivas del proyecto, cada miembro del equipo deberá registrar:  
-
-- 🎯 **Principales logros como equipo**  
-- ⚠️ **Principales problemas recurrentes**  
-- 💡 **Prácticas nuevas que se adoptaron y se mantendrán**  
