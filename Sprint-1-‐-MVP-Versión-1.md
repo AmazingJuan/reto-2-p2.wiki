@@ -121,6 +121,16 @@ Nuestra solución está dirigida a empresas que buscan transformar la manera en 
 - Digitalización como prioridad en la región.  
   [Fuente: OCDE–CAF](https://www.oecd.org/content/dam/oecd/es/publications/reports/2024/07/sme-policy-index-latin-america-and-the-caribbean-2024_d0ab1c40/807e9eaf-es.pdf)  
 
+### 👩‍💼 Buyer Persona
+
+Para comprender mejor a nuestro público objetivo y orientar el diseño de la solución, creamos una buyer persona que representa al tipo de cliente al que queremos llegar. Este perfil nos permite identificar necesidades, motivaciones y barreras reales, facilitando el desarrollo de funcionalidades y estrategias alineadas con sus expectativas.
+
+A continuación, presentamos el perfil de Laura Ramírez, Gerente General de una empresa que busca modernizar su portafolio de servicios y mejorar su presencia digital:
+
+<img width="1024" height="768" alt="Laura Ramirez" src="https://github.com/user-attachments/assets/7f363c3a-1d57-4384-9302-fc74bc43ad1c" />
+
+Laura representa a gerentes de pymes que buscan digitalizar sus servicios, ahorrar tiempo y mejorar su imagen profesional. Sus principales limitaciones son el presupuesto y la falta de conocimiento técnico, lo que confirma que nuestra solución debe ser accesible, fácil de usar y enfocada en la automatización para generar un impacto rápido y real en su negocio.
+
 ## 🏆 Competencia
 
 ### 🏆 Panorama Competitivo  
@@ -237,16 +247,6 @@ Empresas de consultoría, auditoría, formación, retail.
 
 **Ventaja Competitiva**  
 Nuestro enfoque en **pymes**, la **personalización**, el **acompañamiento constante** y un **costo más accesible** nos diferencia tanto de las grandes firmas como de los proveedores locales sin experiencia tecnológica avanzada.  
-
-## 👩‍💼 Buyer Persona
-
-Para comprender mejor a nuestro público objetivo y orientar el diseño de la solución, creamos una buyer persona que representa al tipo de cliente al que queremos llegar. Este perfil nos permite identificar necesidades, motivaciones y barreras reales, facilitando el desarrollo de funcionalidades y estrategias alineadas con sus expectativas.
-
-A continuación, presentamos el perfil de Laura Ramírez, Gerente General de una empresa que busca modernizar su portafolio de servicios y mejorar su presencia digital:
-
-<img width="1024" height="768" alt="Laura Ramirez" src="https://github.com/user-attachments/assets/7f363c3a-1d57-4384-9302-fc74bc43ad1c" />
-
-Laura representa a gerentes de pymes que buscan digitalizar sus servicios, ahorrar tiempo y mejorar su imagen profesional. Sus principales limitaciones son el presupuesto y la falta de conocimiento técnico, lo que confirma que nuestra solución debe ser accesible, fácil de usar y enfocada en la automatización para generar un impacto rápido y real en su negocio.
 
 ---
 
