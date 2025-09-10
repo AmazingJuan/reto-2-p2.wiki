@@ -4,7 +4,7 @@ Este documento recopila los aprendizajes, mejoras y acuerdos alcanzados al cierr
 
 ---
 
-## 📑 Preguntas a responder en cada retrospectiva
+## 📑 Preguntas a responder en cada retrospective
 Por cada Sprint se documentará lo siguiente:  
 
 1. 👍 **¿Qué funcionó bien durante este sprint?**  
@@ -15,17 +15,17 @@ Por cada Sprint se documentará lo siguiente:
 
 ## 📑 Tabla de Contenidos  
 ### 🟢 Sprint 1  
-- [Retrospectiva Sprint 1](#retrospectiva-sprint-1)  
+- [Retrospective Sprint 1](#retrospectiva-sprint-1)  
 
 
 ### 🟡 Sprint 2  
-- [Retrospectiva Sprint 2](#retrospectiva-sprint-2)  
+- [Retrospective Sprint 2](#retrospectiva-sprint-2)  
 
 ### 🔵 Sprint 3  
-- [Retrospectiva Sprint 3](#retrospectiva-sprint-3)  
+- [Retrospective Sprint 3](#retrospectiva-sprint-3)  
 
 ### 🔴 Sprint 4  
-- [Retrospectiva Sprint 4](#retrospectiva-sprint-4)  
+- [Retrospective Sprint 4](#retrospectiva-sprint-4)  
 
 ---
 
