@@ -101,7 +101,7 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 
 - ✅ **Trabajo completado: Desarrollo de Header y Footer de la aplicación y avances en el front**  
 - ⚠️ **Problemas o dificultades: Esta semana tampoco hubieron problemas** 
-- 📌 **Planes para la semana siguiente: Continuar con la documentación del entregable y la arquitectura**  
+- 📌 **Planes para la semana siguiente: Continuar con la documentación del entregable y la arquitectura de la aplicación**  
 
 </details>
 
