@@ -138,10 +138,3 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 </details>
 
 ---
-
-# ✅ Nota Final
-Al concluir el proyecto, cada miembro del equipo deberá registrar:  
-
-- 🎯 **Resultados finales**  
-- ⚠️ **Problemas no resueltos (si los hubiera) **  
-- 📌 **Conclusiones y aprendizajes principales **  
