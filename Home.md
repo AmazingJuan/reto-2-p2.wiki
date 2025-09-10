@@ -1,7 +1,7 @@
 # 💻 Transformación digital del portafolio de servicios  
 
 Wiki oficial del proyecto **Transformación digital del portafolio de servicios**, para la empresa **Training Corporation**.  
-Aquí encontrará toda la información sobre los entregables, avances semanales, retrospectivas y documentación clave del proyecto.  
+Aquí encontrará toda la información sobre los entregables, avances semanales, retrospectivas, interacción con el cliente y documentación clave del proyecto.  
 
 ---
 
@@ -17,6 +17,9 @@ Aquí encontrará toda la información sobre los entregables, avances semanales,
 ### 🔄 Retrospectives
 - [Sprint Retrospectives](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-Retrospectives)
 
+### 🤝 Interacción con el Cliente
+- [Evidencia de Interacción con el Cliente](https://github.com/AmazingJuan/reto-2-p2/wiki/Client-Interaction)
+
 ---
 
 ## 🎯 Objetivo del Proyecto
@@ -25,6 +28,7 @@ Implementar soluciones de **transformación digital** para optimizar el portafol
 - Integración de nuevas tecnologías en los procesos internos.  
 - Documentación y seguimiento continuo a través de sprints.  
 - Retroalimentación constante mediante ceremonias de retrospectiva.  
+- Validación y ajustes continuos con el cliente mediante reuniones periódicas.  
 
 ---
 
