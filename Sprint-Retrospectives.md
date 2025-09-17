@@ -35,7 +35,7 @@ Por cada Sprint se documentará lo siguiente:
 🤝 **Participantes:** Juan Pablo Avendaño, María Acevedo Suárez, Diego Andrés González  
 
 - 👍 **Lo que funcionó bien:** El corto tiempo de desarrollo el equipo mostró sinergia y compromiso para desarrollar las HU.   
-- ⚠️ **Lo que no funcionó:** Se procrastinó y esto causo realizar las HU de manera apurada, además de eso los responsables de las HU no cumplían con su desarrollo (unos hacían más y otros hacían menos).
+- ⚠️ **Lo que no funcionó:** Se procrastinó y esto causo realizar las HU de manera apurada, además de eso los responsables de las HU no cumplían con su desarrollo (unos hacían más HU de las que deberían y otros hacían menos).
 - 💡 **Acciones para el próximo sprint:** Realizar las HU cumplidamente y respetar la división de responsabilidades estipuladas para cada HU.
 
 ---
