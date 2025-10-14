@@ -31,7 +31,6 @@ Este documento presenta nuestra segunda versión del Plan de negocios orientado 
 
 ---
 
-
 ## 6️⃣ Estrategia de Marketing y Ventas
 
 Esta sección describe las estrategias que permitirán **posicionar y comercializar la solución de transformación digital de portafolios de servicios**, orientada a pymes que buscan modernizar su presencia y gestión empresarial. El enfoque de marketing será **B2B (Business to Business)**, reforzado con tácticas digitales para generar visibilidad, credibilidad y oportunidades de negocio sostenibles.
@@ -117,14 +116,103 @@ El objetivo es ofrecer soluciones **personalizadas pero accesibles**, fortalecie
 
 ---
 
-### 7️⃣ Finanzas
+## 7️⃣ Finanzas
 
-#### 🧾 Presupuesto pre-operación
-#### 🧮 Presupuesto de la operación
-#### 📅 Primer año de operación
-##### 📦 Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente:
-##### 📈 Proyección en el primer año de operación:
-#### ⚖️ Balance y punto de equilibrio
+Esta sección presenta el análisis financiero del proyecto, abarcando los presupuestos pre-operativos y operativos, la proyección de ingresos del primer año y el balance general.  
+Las cifras están expresadas en **pesos colombianos (COP)** y reflejan un escenario en desarrollo, basado en un modelo de **venta por proyecto**.
+
+### 🧾 Presupuesto pre-operación
+
+El equipo fundador utiliza sus propios equipos y licencias principales; sin embargo, se destinan recursos menores para herramientas complementarias y servicios digitales de apoyo (por ejemplo, hosting o diseño).
+
+| **RUBROS**              | **Propio (equipo emprendedor)** | **TOTAL (COP)** |
+|--------------------------|---------------------------------|------------------|
+| **PERSONAL**             | Trabajo inicial de planeación, reuniones y estructuración del prototipo. | 500.000 |
+| **EQUIPOS**              | Equipos propios utilizados para desarrollo y pruebas (sin compra adicional). | 0 |
+| **SOFTWARE**             | Licencias y herramientas de productividad (uso parcial de suscripciones). | 300.000 |
+| **MATERIALES**           | Creación de materiales gráficos, brochure y recursos de presentación. | 400.000 |
+| **SALIDAS DE CAMPO**     | Reuniones, transporte y networking con potenciales clientes o aliados. | 500.000 |
+| **MATERIAL BIBLIOGRÁFICO** | Referencias, documentación técnica y material de consulta. | 300.000 |
+| **TOTAL PRESUPUESTO PRE-OPERACIÓN** |  | **2.000.000 COP** |
+
+
+### 🧮 Presupuesto de la operación
+
+Los costos operativos se dividen en **costos fijos** (que no dependen del número de proyectos) y **costos variables** (que aumentan según la cantidad de implementaciones y clientes atendidos).
+
+#### **Costos Fijos**
+
+| **Rubro** | **Valor mensual (COP)** |
+|------------|--------------------------|
+| Hosting y servicios en la nube | 100.000 |
+| Licencias y herramientas de software | 120.000 |
+| Costos administrativos menores | 50.000 |
+| Comunicaciones y gestión digital | 80.000 |
+| **TOTAL COSTOS FIJOS MENSUALES** | **350.000 COP** |
+
+**Total anual costos fijos:** 350.000 × 12 = **4.200.000 COP**
+
+#### **Costos Variables**
+
+| **Rubro** | **Valor por unidad o cliente (COP)** |
+|------------|--------------------------------------|
+| Publicidad y marketing continuo | 250.000 |
+| Reuniones, transporte y atención a clientes | 150.000 |
+| Materiales promocionales y eventos | 200.000 |
+| **TOTAL COSTOS VARIABLES ESTIMADOS** | **600.000 COP por proyecto** |
+
+**Estimando 5 proyectos por año:**  
+600.000 × 5 = **3.000.000 COP**
+
+##### **TOTAL PRESUPUESTO DE OPERACIÓN ANUAL: 7.500.000 COP**
+
+
+### 📅 Primer año de operación
+
+#### 📦 Tipo de producto o servicio a ofrecer y valor de venta por unidad o cliente:
+
+| **Producto o Servicio** | **Valor por Unidad o Cliente (COP)** |
+|--------------------------|--------------------------------------|
+| Portafolio digital para microempresa | 3.000.000 |
+| Plataforma digital para Pyme | 6.000.000 |
+| Solución personalizada para empresa mediana | 10.000.000 |
+
+#### 📈 Proyección en el primer año de operación:
+
+Se proyecta la ejecución de **5 proyectos** durante el primer año, conforme al modelo B2B (Business to Business) establecido en la estrategia de marketing.
+
+| **Mes** | **1** | **2** | **3** | **4** | **5** | **6** | **7** | **8** | **9** | **10** | **11** | **12** |
+|----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|
+| **Clientes o ventas estimados** | 0 | 0 | 1 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 0 |
+| **Ingresos (COP)** | 0 | 0 | 3.000.000 | 6.000.000 | 0 | 6.000.000 | 0 | 10.000.000 | 0 | 0 | 3.000.000 | 0 |
+| **Egresos (COP)** | 500.000 | 500.000 | 1.000.000 | 1.000.000 | 500.000 | 1.000.000 | 500.000 | 1.000.000 | 500.000 | 500.000 | 1.000.000 | 500.000 |
+| **Total mensual (COP)** | -500.000 | -500.000 | +2.000.000 | +5.000.000 | -500.000 | +5.000.000 | -500.000 | +9.000.000 | -500.000 | -500.000 | +2.000.000 | -500.000 |
+
+**Total ingresos anuales:** 28.000.000 COP  
+**Total egresos anuales:** 7.500.000 COP  
+**Utilidad estimada:** **≈ 5.000.000 COP (después de pagos y reinversión)**
+
+#### 💼 Distribución de ingresos por tipo de cliente
+
+| **Tipo de cliente** | **Valor total (COP)** | **Pago a integrantes (COP)** | **Reinversión / gastos operativos (COP)** |
+|----------------------|-----------------------|-------------------------------|--------------------------------------------|
+| Microempresa | 3.000.000 | 3.000.000 | 0 |
+| Pyme | 6.000.000 | 3.000.000 | 3.000.000 |
+| Empresa mediana | 10.000.000 | 3.000.000 | 7.000.000 |
+| **Totales Anuales (estimados)** | 28.000.000 | 15.000.000 | **10.000.000 – 13.000.000** |
+
+### ⚖️ Balance y punto de equilibrio
+
+| **Concepto** | **Valor (COP)** |
+|---------------|----------------|
+| Ingresos totales estimados | 28.000.000 |
+| Egresos (pagos al equipo y gastos operativos) | 22.800.000 |
+| **Utilidad neta aproximada** | **5.200.000 COP** |
+
+El proyecto logra un resultado financiero positivo en su primer año, con una utilidad neta aproximada de **5,2 millones COP**, la cual se destina principalmente a fortalecer la operación, marketing y sostenibilidad del producto.  
+
+El **punto de equilibrio** se alcanza al ejecutar **3 proyectos al año**, cubriendo los costos fijos y variables básicos.  
+A partir del **cuarto proyecto**, el equipo comienza a generar rentabilidad sostenible.
 
 ---
 
