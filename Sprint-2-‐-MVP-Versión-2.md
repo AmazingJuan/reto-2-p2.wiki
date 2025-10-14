@@ -71,13 +71,13 @@ El marketing se enfocará en tres ejes fundamentales:
 
 | Mes | Actividad | Objetivo | Canal | Inversión estimada (COP) |
 |------|------------|-----------|--------|---------------------------|
-| 1–2 | Creación de materiales de presentación (brochure, demo, dossier) | Disponer de recursos comerciales para visitas y presentaciones | Presencial / Digital | 800.000 |
-| 2–3 | Campaña de contactos en LinkedIn y correo profesional | Alcanzar primeros leads empresariales | LinkedIn / Email | 600.000 |
-| 4–6 | Participación en eventos empresariales y ferias de tecnología | Promover la solución y generar visibilidad | Presencial | 1.500.000 |
-| 6–9 | Establecimiento de alianzas con empresas aliadas | Incrementar canales de recomendación y referidos | Networking / Cámaras | 800.000 |
-| 9–12 | Programa de referidos empresariales | Captar nuevos clientes mediante alianzas | Aliados / CRM | 600.000 |
+| 1–2 | Creación de materiales de presentación | Disponer de recursos comerciales para visitas y presentaciones | Presencial / Virtual | 400.000 |
+| 2–3 | Campaña de contactos en LinkedIn y correo profesional | Alcanzar primeros leads empresariales | LinkedIn / Correo Electrónico | 400.000 |
+| 4–6 | Participación en eventos empresariales y ferias de tecnología | Promover la solución y generar visibilidad | Presencial | 1.000.000 |
+| 6–9 | Establecimiento de alianzas con empresas aliadas | Incrementar canales de recomendación y referidos | Networking | 700.000 |
+| 9–12 | Programa de referidos empresariales | Captar nuevos clientes mediante alianzas | Aliados | 500.000 |
 
-💰 **Total inversión estimada en marketing (primer año): 4.300.000 COP**
+💰 **Total inversión estimada en marketing (primer año): 3.000.000 COP**
 
 
 ### 🛒 Ventas y Distribución  
