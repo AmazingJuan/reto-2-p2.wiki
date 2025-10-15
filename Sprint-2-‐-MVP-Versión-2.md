@@ -91,7 +91,7 @@ La comercialización se basará en un modelo **directo B2B**, donde el equipo of
 
 **Canales de distribución:**  
 - Entrega directa del producto al cliente mediante infraestructura tecnológica local o en la nube.  
-- Reuniones presenciales o virtuales según la necesidad del cliente. 
+- Reuniones presenciales o virtuales según la necesidad del cliente.
 
 ### 💵 Estrategia de Precios  
 
