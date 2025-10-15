@@ -216,15 +216,111 @@ A partir del **cuarto proyecto**, el equipo comienza a generar rentabilidad sost
 
 ---
 
-### 🧪 Protocolo Pruebas de Usabilidad
+## 🧪 Protocolo Pruebas de Usabilidad
+
+### Transformación digital del portafolio de servicios
+
+### 🎯 Objetivo Principal
+
+Evaluar la **usabilidad del portafolio de servicios de la empresa Training Corporation** a través de pruebas con usuarios reales (clientes potenciales y administradores), con el fin de garantizar una experiencia eficaz, eficiente y satisfactoria durante los principales flujos del sistema.
+
+Estas pruebas se **planifican durante el Sprint 2** y se **ejecutarán en el Sprint 3**, entre las semanas **15 y 16 (27 de octubre – 9 de noviembre de 2025)**.
+
+### ⚙️ Logística de la prueba
+
+**🧾 Descripción general:**  
+Las pruebas se realizarán con dos perfiles de usuario: **clientes potenciales** (usuarios externos) y **administradores de Training Corporation**.  
+Cada sesión busca observar la interacción del participante con una funcionalidad específica del sistema, midiendo eficacia, eficiencia y satisfacción.
+
+**📍 Lugar:**  
+Remoto, mediante llamada por Microsoft Teams.  
+El participante compartirá su pantalla mientras interactúa con la aplicación.
+
+**📅 Fecha estimada:**  
+Entre el **27 de octubre y el 9 de noviembre de 2025** (Final del Sprint 3).
+
+**⏱️ Duración:**  
+Cada sesión durará entre **25 y 30 minutos**, divididos en:  
+- 🕐 5 min: introducción y explicación.  
+- 🧭 15–20 min: ejecución de tareas.  
+- 💬 5 min: encuesta post-prueba y retroalimentación.
+
+**Personas y roles:**  
+| Rol | Nombre / Perfil | Descripción |
+|------|------------------|--------------|
+| **Moderador** | Diego Andrés González | Presenta el propósito, guía al participante y controla tiempos. |
+| **Observador** | María Acevedo Suárez / Juan Pablo Avendaño Bustamante | Registra tiempos, errores y observaciones. |
+| **Participante** | Usuario externo (cliente potencial) o Administrador de Training Corporation | Realiza las tareas de prueba según su perfil. |
+
+**Equipos:**  
+- Computador portátil o de escritorio con navegador web.  
+- Conexión a Internet.  
+- Cronómetro y plantilla de observaciones.  
+- Encuesta post-prueba (escala de satisfacción 1–5).
 
 ---
 
-### 🧩 Pruebas Automáticas de Software
+### 🧑‍💼 Pruebas de usabilidad — Cliente potencial
+
+### **Prueba 1 - Visualizar servicios**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Imagina que acabas de conocer a Training Corporation y deseas saber qué servicios ofrece la empresa. Encuentra dónde se muestran esos servicios y explora la información disponible sobre ellos. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si los servicios están claramente separados por categoría y visibles desde el menú principal, los usuarios podrán encontrarlos y explorarlos sin dificultad.<br><br>**Preguntas:**<br>– ¿Fue fácil encontrar la sección donde están almacenados los servicios?<br>– ¿La organización por categorías te resultó clara?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 90 %.<br>• Tiempo medio < 25 s.<br>• Satisfacción ≥ 4/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** María Acevedo Suárez<br>**Participante:** 1 usuario externo (cliente potencial). |
+
+### **Prueba 2 - Añadir servicios a la lista de cotización**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Supón que encontraste un servicio que te interesa y quieres solicitar una cotización. Realiza el proceso necesario para agregar ese servicio a tu lista de cotizaciones y asegúrate de que quede registrado correctamente. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si el botón “Agregar a la lista de cotización” es visible y la retroalimentación visual es clara, los usuarios comprenderán que su selección fue registrada correctamente.<br><br>**Preguntas:**<br>– ¿Entendiste qué hacía el botón “Agregar a la lista de cotización”?<br>– ¿Percibiste que el servicio se agregó correctamente?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 85 %.<br>• Tiempo medio < 40 s.<br>• ≤ 1 error por sesión.<br>• Satisfacción ≥ 4/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** Juan Pablo Avendaño Bustamante<br>**Participante:** 1 usuario externo (cliente potencial). |
+
+### **Prueba 3 - Ver perfil personal**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Imagina que ya tienes una cuenta como cliente y deseas revisar tu información personal dentro de la plataforma. Accede al lugar donde esperas encontrar tus datos y comprueba qué información está disponible sobre ti. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si la opción “Perfil” está ubicada en una zona visible de la navbar, los usuarios podrán acceder fácilmente y entender la información que se muestra.<br><br>**Preguntas:**<br>– ¿Dónde esperabas encontrar tu perfil?<br>– ¿La información te resultó clara y suficiente?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 90 %.<br>• Tiempo medio < 30 s.<br>• Cero errores de navegación.<br>• Satisfacción ≥ 4/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** María Acevedo Suárez<br>**Participante:** 1 usuario externo (cliente potencial). |
 
 ---
 
-### 🤖 DESARROLLO DE CÓDIGO
+### 🧑‍💻 Pruebas de usabilidad — Administrador
+
+### **Prueba 4 - Visualizar cotizaciones**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Ponte en el rol de administrador y revisa las cotizaciones que los clientes han solicitado recientemente. Localiza la información más importante y analiza su estado actual. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si el listado de cotizaciones muestra la información organizada y etiquetada por estado, los administradores podrán localizar y entender las solicitudes sin confusión.<br><br>**Preguntas:**<br>– ¿Te pareció fácil encontrar la cotización más reciente?<br>– ¿La tabla te permitió distinguir fácilmente los estados?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 90 %.<br>• Tiempo medio < 45 s.<br>• Cero errores de identificación de estado.<br>• Satisfacción ≥ 4/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** Juan Pablo Avendaño Bustamante<br>**Participante:** 1 administrador de Training Corporation. |
+
+### **Prueba 5 - Autorización de nuevos usuarios**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Imagina que eres el administrador encargado de aprobar los registros de nuevos clientes. Accede al área correspondiente y toma la decisión de autorizar o rechazar un usuario que acaba de solicitar acceso al sistema. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si la interfaz de autorizaciones presenta botones claros de “Aceptar” y “Rechazar” junto con la información del usuario, el administrador podrá tomar decisiones sin errores.<br><br>**Preguntas:**<br>– ¿La información te resultó suficiente para decidir?<br>– ¿Fue claro qué ocurría al autorizar o rechazar?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 95 %.<br>• Tiempo medio < 30 s por autorización.<br>• Cero errores de acción.<br>• Satisfacción ≥ 4.5/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** María Acevedo Suárez<br>**Participante:** 1 administrador de Training Corporation. |
+
+### **Prueba 6 - Gestión de líneas de gestión y servicios**
+
+| **Protocolo** | **Contenido** |
+|----------------|----------------|
+| **Tareas** | Asume el rol de administrador y crea una nueva línea de negocio o servicio para incluirla en el portafolio de la empresa. Completa el proceso como lo harías en una situación real y verifica que el nuevo servicio quede registrado. |
+| **Hipótesis y preguntas** | **Hipótesis:** Si el formulario de creación de servicios es intuitivo y tiene validaciones visibles, los administradores podrán completarlo sin errores ni dudas.<br><br>**Preguntas:**<br>– ¿Fue claro qué campos eran obligatorios?<br>– ¿El sistema te confirmó correctamente el registro del nuevo servicio?<br><br>**Criterios de evaluación:**<br>• Tasa de éxito ≥ 90 %.<br>• Tiempo medio < 2 min.<br>• ≤ 1 error de validación.<br>• Satisfacción ≥ 4/5. |
+| **Roles** | **Moderador:** Diego Andrés González<br>**Observador:** Juan Pablo Avendaño Bustamante<br>**Participante:** 1 administrador de Training Corporation. |
+
+---
+
+## 🧩 Pruebas Automáticas de Software
+
+---
+
+## 🤖 DESARROLLO DE CÓDIGO
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
