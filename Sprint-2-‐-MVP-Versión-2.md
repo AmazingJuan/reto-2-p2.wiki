@@ -318,6 +318,49 @@ Cada sesión durará entre **25 y 30 minutos**, divididos en:
 
 ## 🧩 Pruebas Automáticas de Software
 
+### 🎯 Objetivo
+Asegurar la **calidad y estabilidad** de las funcionalidades entregadas durante el **Sprint 2**, mediante la planificación e implementación de **pruebas automáticas con PHPUnit** en Laravel.  
+Estas pruebas buscan verificar la correcta ejecución de los procesos críticos del sistema, reducir errores y garantizar el cumplimiento de los requisitos definidos.
+
+### ⚙️ Estrategia general de pruebas
+Para la realización de estas pruebas se establecen tres niveles complementarios:
+
+- **Pruebas Unitarias:** Evalúan métodos o funciones individuales, asegurando que la lógica interna funcione de manera correcta y consistente.  
+- **Pruebas de integración:** Comprueban la interacción entre distintos componentes del sistema (controladores, modelos, servicios, bases de datos o APIs externas).  
+- **Pruebas End-to-End (E2E):** Validan el comportamiento global del sistema a través de flujos completos que simulan la experiencia de usuario.
+
+> 🧩 En Laravel, las **pruebas de integración** se implementan mediante las llamadas *Feature Tests*.  
+> Estas permiten verificar una funcionalidad completa (peticiones HTTP, validaciones, controladores y base de datos), sin necesidad de un navegador real.  
+> En este informe se consideran **equivalentes a las pruebas de integración**.
+
+
+### 🧩 Plan de pruebas automáticas
+
+| Funcionalidad (HU) / Módulo | Tipo de Prueba | Justificación |
+|------------------------------|----------------|----------------|
+| **HU-07 – Enviar solicitud de cotización (API externa)** | **Integración (con HTTP fake)** | Verifica la comunicación saliente hacia la API externa, validando el formato del *payload*, manejo de errores y actualización del estado de la cotización. Se usa `Http::assertSent()` para asegurar el envío correcto. |
+| **HU-08 – Recibir cotizaciones generadas (endpoint API)** | **Integración (con HTTP fake)** | Valida el flujo de recepción de información desde una API externa. Comprueba la validación del *payload*, almacenamiento y respuesta HTTP correcta usando `Http::fake()`. |
+| **HU-09 – Notificar cotización generada (correo)** | **Integración + Unitaria** | La parte de integración valida que, tras generar una cotización, se dispare correctamente el evento de correo. La parte unitaria comprueba la estructura y contenido del `Mailable` para garantizar mensajes consistentes. |
+| **HU-12 – Visualizar cotizaciones (cliente)** | **Integración (Feature Test en Laravel)** | Garantiza que el cliente solo vea sus propias cotizaciones y que el sistema filtre correctamente por usuario autenticado. Incluye validación de autenticación, paginación y seguridad de acceso. |
+| **HU-13 – Descargar cotización (PDF/Excel)** | **Integración (Feature Test en Laravel)** | Verifica el endpoint de descarga, incluyendo la generación del archivo y su acceso restringido. Se valida el encabezado HTTP, nombre de archivo y existencia del documento. |
+| **HU-14 – Visualizar cotizaciones (administrador)** | **Integración (Feature Test en Laravel)** | Comprueba que el administrador autenticado pueda acceder al listado de cotizaciones, verificando que las rutas protegidas, middleware y consultas se comporten correctamente. |
+| **HU-20 – Gestión de líneas de gestión y servicios (crear)** | **Integración (Feature Test en Laravel)** | Evalúa el flujo completo de creación de servicios: formulario → validación → persistencia → confirmación. Permite comprobar políticas de acceso y reglas de validación. |
+| **Validación de modelos y relaciones (entidad Quotation)** | **Unitaria** | Evalúa la integridad del modelo `Quotation`, asegurando que las relaciones (`belongsTo`, `hasMany`) y los *casts* de atributos funcionen correctamente sin depender de controladores. |
+| **Autenticación de usuarios y roles (admin/cliente)** | **Unitaria + Integración** | A nivel unitaro valida las funciones de autenticación. A nivel de integración, verifica que las políticas y *middleware* restrinjan correctamente las rutas según el rol. |
+| **Flujo completo: cliente solicita → admin aprueba → cliente descarga** | **End-to-End (E2E)** | Simula el ciclo completo entre ambos roles, asegurando que la información fluya correctamente de un módulo a otro. Valida la integración general del sistema de cotizaciones en condiciones reales. |
+
+### 🧠 Herramientas y librerías utilizadas
+- **PHPUnit:** Framework base de pruebas unitarias e integradas en Laravel.  
+- **Laravel Testing Utilities:** proporciona métodos como `actingAs()`, `assertDatabaseHas()`, `assertRedirect()` y `assertSee()`.  
+- **Faker:** generación automática de datos de prueba.  
+- **Mail::fake() / Http::fake():** simulan correos y peticiones externas sin ejecutar procesos reales.
+
+### 🧩 Conclusión
+El plan de **pruebas automáticas** propuesto permite validar de forma continua el funcionamiento del sistema sin depender únicamente de las pruebas manuales.  
+Gracias a la integración nativa de **PHPUnit + Laravel**, se asegura la detección temprana de errores, la confiabilidad del código y la estabilidad de los procesos implementados en el Sprint 2.  
+
+Estas pruebas, junto con las pruebas de usabilidad, garantizan que el producto final de *la Transformación digital del portafolio de servicios* para *Training Corporation* sea sólido, escalable y fácil de mantener en futuras iteraciones.
+
 ---
 
 ## 🤖 DESARROLLO DE CÓDIGO
