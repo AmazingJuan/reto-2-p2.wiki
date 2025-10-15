@@ -334,6 +334,7 @@ Cada sesión durará entre **25 y 30 minutos**, divididos en:
       <td>
         <ul>
           <li>¿Las historias de usuario planeadas para el Sprint 2 fueron implementadas correctamente en el MVP2?</li>
+<p><strong>Respuesta:</strong> Sí, en su mayoría las funcionalidades fueron implementadas y aprobadas, hubo problemas en cuánto a la comunicación con el envío de datos hacia el reto 3, pero la api para enviar los datos de las cotizaciones, por parte nuestra fue desarrollada e implementada.</p>
         </ul>
       </td>
     </tr>
@@ -343,7 +344,8 @@ Cada sesión durará entre **25 y 30 minutos**, divididos en:
         <ul>
           <li>¿Se usaron adecuadamente las herramientas de desarrollo como git?</li>
           <p><strong>Respuesta:</strong> Sí. Se evidenció un uso correcto de Git para control de versiones, manejo de ramas, commits y desarrollo.</p>
-          <li>¿El repositorio contiene todo el código correspondiente al MVP 1?</li>
+          <li>¿El repositorio contiene todo el código correspondiente al MVP 2?</li>
+<p><strong>Respuesta:</strong> Sí. El repositorio contiene el código completo del MVP 2, aunque nos faltó corregir el flujo de condiciones a la hora de realizar una cotización.</p>
         </ul>
       </td>
     </tr>
