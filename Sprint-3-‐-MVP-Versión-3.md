@@ -1,92 +1,138 @@
+# Sprint 3 - Checklist de Entrega Final
 
-# WIKI PROYECTO INTEGRADOR 2 - SPRINT 3
+---
 
-NOTA: Todos los puntos deben documentarse dentro de la Wiki.
-No se entrega documento aparte. Todo se revisa en la herramienta
-de gestión del proyecto.
+## 📋 Plan de Negocios (Peso: 10%)
 
-------------------------------------------------------------
-## 1. PRODUCTO FINAL
-------------------------------------------------------------
-Descripción del estado actual del software.
-- Funcionalidades implementadas durante el Sprint 3.
-- Elementos comprometidos y cumplidos.
-- Capturas o enlaces demostrativos (si aplica).
+### Riesgos y Contingencias
+- [ ] **¿Se identificaron de forma clara los principales riesgos que podrían afectar la implementación o el éxito del proyecto?**
+  - 
 
-------------------------------------------------------------
-## 2. PLAN DE NEGOCIOS (Versión Final)
-------------------------------------------------------------
-8. RIESGOS Y CONTINGENCIAS
-- Principales riesgos que podrían afectar la implementación.
-- Medidas preventivas y planes de contingencia.
+---
 
-9. CONCLUSIÓN Y VIABILIDAD
-- Evaluación de la viabilidad técnica, económica y operativa.
-- Conclusiones generales sobre la sostenibilidad del proyecto.
+### Conclusión y Viabilidad
+- [ ] **¿El análisis demuestra que el proyecto es viable técnica, económica y operativamente según la información presentada?**
+  - 
 
-------------------------------------------------------------
-## 3. RESULTADOS DE PRUEBAS DE USABILIDAD
-------------------------------------------------------------
-PROTOCOLO
-- Tareas aplicadas según el protocolo del Sprint 2.
-- Perfil de los usuarios participantes.
-- Preguntas de seguimiento o entrevista posterior.
+---
 
-RESULTADOS
-- Datos recolectados (tiempos, errores, satisfacción, observaciones).
-- Análisis de los resultados y conclusiones.
-- Ajustes aplicados o planificados (si aplica).
+## 🧪 Resultados Pruebas de Usabilidad
 
-------------------------------------------------------------
-## 4. MANUAL DE USUARIO
-------------------------------------------------------------
-- Guía paso a paso del uso de la aplicación.
-- Lenguaje claro y adaptado al público objetivo.
-- Incluir capturas, ejemplos o diagramas.
-- Enlace o descripción del formato del manual (documento, video o integrado en la app).
+### Ejecución de Pruebas - Protocolo
+- [ ] **¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?**
+  - 
 
-------------------------------------------------------------
-## 5. DESPLIEGUE DE LA APLICACIÓN
-------------------------------------------------------------
-- Enlace al despliegue público en la nube.
-- Descripción del proceso (manual o automático).
-- Validación de accesibilidad desde Internet.
-- Seguridad y resiliencia del proceso.
-- Escalabilidad (si aplica).
-- Documentación clara del proceso de despliegue.
+- [ ] **¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?**
+  - 
 
-------------------------------------------------------------
-## 6. DESARROLLO DEL CÓDIGO
-------------------------------------------------------------
-- Confirmación de las historias de usuario implementadas.
-- Enlace al repositorio con el MVP final.
-- Evidencias de uso correcto de Git y gestión técnica.
-- Comentarios sobre herramientas utilizadas.
+- [ ] **¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?**
+  - 
 
-------------------------------------------------------------
-## 7. EVIDENCIAS DE CEREMONIAS
-------------------------------------------------------------
-- Actas o registros de:
-  * Sprint Planning
-  * Daily Meetings
-  * Sprint Review
-  * Sprint Retrospective
-- Enlaces o nombres de archivos/fotos/videos (si aplica).
+### Resultados de Pruebas - Análisis
+- [ ] **¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?**
+  - 
 
-------------------------------------------------------------
-## 8. SUSTENTACIÓN
-------------------------------------------------------------
-PRESENTACIÓN PARA EL CLIENTE:
-- Review del sprint: objetivos cumplidos, avances y pendientes.
-- Pitch o demostración breve del producto final.
+- [ ] **¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?**
+  - 
 
-PRESENTACIÓN PARA LOS PROFESORES:
-- Demo de las funcionalidades desarrolladas (MVP).
-- Acceso a la aplicación desplegada.
-- Resumen del plan de negocios actualizado.
-- Resultados de pruebas de usabilidad.
-- Presentación del manual de usuario.
+- [ ] **Ajustes realizados a la interfaz gráfica:**
+  - 
 
-------------------------------------------------------------
-FIN DEL DOCUMENTO - WIKI SPRINT 3
-============================================================
+---
+
+## 📖 Manual de Usuario (Peso: 20%)
+
+### Guía de Uso
+- [ ] **¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo?**
+  - 
+
+- [ ] **¿Incluye capturas de pantalla, ejemplos visuales o diagramas que facilitan la comprensión del uso de la app?**
+  - 
+
+- [ ] **Formato del manual (seleccionar):**
+  - [ ] Documento escrito
+  - [ ] Video tutoriales
+  - [ ] Incorporado en la interfaz gráfica
+  - [ ] Otro: _______________
+
+---
+
+## ☁️ Despliegue de la Aplicación 
+
+### Despliegue
+- [ ] **¿La aplicación está desplegada correctamente en una nube pública?**
+  - 
+  - **Plataforma utilizada:** _______________
+  - **Link de acceso:** _______________
+
+- [ ] **¿Es el proceso mantenible y escalable?** (En caso de despliegue automático)
+  - 
+
+- [ ] **¿Es el proceso seguro y resiliente a errores?** (En caso de despliegue manual)
+  - 
+
+### Accesibilidad
+- [ ] **¿La aplicación es accesible desde internet?**
+  - 
+
+### Documentación
+- [ ] **¿La documentación del proceso de despliegue es completa y clara?**
+  - 
+
+---
+
+## 💻 Desarrollo Producto Final 
+
+### Cumplimiento Funcional
+- [ ] **¿Las historias de usuario planeadas para el Sprint 3 fueron implementadas correctamente en el MVP?**
+  - 
+  - **Historias completadas:** _______________
+
+### Gestión Técnica del Desarrollo
+- [ ] **¿Se usaron adecuadamente las herramientas de desarrollo como Git?**
+  - 
+  - **Repositorio:** _______________
+
+- [ ] **¿El repositorio contiene todo el código correspondiente al MVP?**
+  - 
+
+---
+
+## 🎤 Presentación
+
+### Para el Cliente
+- [ ] **Sprint goal logrado:**
+  - 
+
+- [ ] **Avances principales demostrados:**
+  - 
+
+- [ ] **Elementos prometidos pendientes (Deuda):**
+  - 
+
+### Para el Profesor
+
+#### Desarrollo de Código
+- [ ] **Demo de las funcionalidades del MVP desarrolladas en el Sprint 3:**
+  - 
+
+#### Despliegue
+- [ ] **Acceso a la aplicación desplegada:**
+  - *Link:* _______________
+
+#### Plan de Negocios
+- [ ] **Resumen de la actualización del plan de negocios:**
+  - 
+
+#### Pruebas de Usabilidad
+- [ ] **Resumen de los resultados de las pruebas de usabilidad:**
+  - 
+
+#### Manual de Usuario
+- [ ] **Demostración interactiva del manual de usuario:**
+  - 
+
+---
+
+
+---
