@@ -1,6 +1,5 @@
-============================================================
-          # WIKI PROYECTO INTEGRADOR 2 - SPRINT 3
-============================================================
+
+# WIKI PROYECTO INTEGRADOR 2 - SPRINT 3
 
 NOTA: Todos los puntos deben documentarse dentro de la Wiki.
 No se entrega documento aparte. Todo se revisa en la herramienta
