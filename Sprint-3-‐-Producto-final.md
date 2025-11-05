@@ -1,16 +1,24 @@
-# Sprint 3
+# 🏆 Sprint 3
 
-## Tercera versión del Plan de negocios (Versión final)
+---
 
-## Resultados Pruebas de Usabilidad
+## 📋 Tercera versión del Plan de negocios (Versión final)
 
-## Manual de Usuario
+---
 
-## Despliegue de la Aplicación
+## 🧪 Resultados Pruebas de Usabilidad
 
-## Desarrollo de código
+---
 
-## 🤖 DESARROLLO DE CÓDIGO
+## 📖 Manual de Usuario
+
+---
+
+## ☁️ Despliegue de la Aplicación
+
+---
+
+## ⚙️ DESARROLLO DE CÓDIGO
 
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
