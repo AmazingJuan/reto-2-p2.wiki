@@ -31,7 +31,7 @@
       <td style="width: 25%;"><strong>Cumplimiento funcional</strong></td>
       <td>
         <ul>
-          <li>¿Las historias de usuario planeadas para el **Sprint 3** fueron implementadas correctamente en el MVP?</li>
+          <li>¿Las historias de usuario planeadas para el Sprint 3 fueron implementadas correctamente en el MVP?</li>
 <p><strong>Respuesta:</strong> Sí, en su mayoría todas las historias de usuario fueron implementadas, excepto las descartadas por Training Corporation en reuniones durante el sprint 3</p>
         </ul>
       </td>
