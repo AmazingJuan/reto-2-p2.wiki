@@ -31,12 +31,6 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 - [Semana 10](#semana-10)
 - [Semana 11](#semana-11)
 
-### 🔴 Sprint 4
-- [Semana 12](#semana-12)
-- [Semana 13](#semana-13)
-- [Semana 14](#semana-14)
-- [Semana 15](#semana-15)
-
 ---
 
 ## 🟢 Sprint 1
