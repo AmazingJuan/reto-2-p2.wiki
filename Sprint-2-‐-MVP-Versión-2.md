@@ -477,7 +477,7 @@ C:\Users\lesdi\OneDrive\Escritorio\reto-2-p2>php artisan test --env=testing
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
     <tr style="background-color: #f2f2f2; text-align: center;">
-      <th colspan="2"><strong>Desarrollo Sprint1</strong></th>
+      <th colspan="2"><strong>Desarrollo Sprint2</strong></th>
     </tr>
   </thead>
   <tbody>
