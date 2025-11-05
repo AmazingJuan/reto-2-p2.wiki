@@ -709,6 +709,33 @@ De esta manera, se confirma que el **MVP cumple los criterios de usabilidad defi
 
 ## 📖 Manual de Usuario
 
+Con el fin de garantizar una comprensión clara del funcionamiento del sistema, se desarrollaron **dos manuales de usuario en formato de vídeo**, orientados a los perfiles principales de la plataforma: **Cliente** y **Administrador**.
+
+Cada manual presenta los pasos y funcionalidades esenciales que permiten al usuario desenvolverse dentro del sistema de forma autónoma, eficiente y segura.
+
+### 👤 Manual de Usuario — Cliente
+
+El siguiente video explica el uso de la plataforma desde la perspectiva del **cliente potencial**, incluyendo las principales acciones disponibles dentro del sistema:
+
+- Exploración del portafolio de servicios.  
+- Agregar servicios a la lista de cotización.  
+- Envío de solicitudes. 
+
+🎬 **Video tutorial:**  
+[👉 Ver Manual del Cliente](https://youtu.be/z23Tp5nY214)
+
+
+### 🧑‍💼 Manual de Usuario — Administrador
+
+Este manual presenta el flujo de uso del sistema desde el rol de **administrador**, explicando las funcionalidades de gestión interna y supervisión de procesos:
+
+- Acceso al panel administrativo.  
+- Gestión de servicios y líneas de negocio.  
+- Visualización y seguimiento de cotizaciones.    
+
+🎬 **Video tutorial:**  
+[👉 Ver Manual del Administrador](https://youtu.be/m4HXG7v3TMI)
+
 ---
 
 ## ☁️ Despliegue de la Aplicación
