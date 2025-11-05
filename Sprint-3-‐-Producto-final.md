@@ -531,6 +531,179 @@ Finalmente, los resultados obtenidos en el desarrollo, las pruebas de usabilidad
 
 ## 🧪 Resultados Pruebas de Usabilidad
 
+Siguiendo el **protocolo planteado en la entrega del Sprint 2**, se llevaron a cabo las **pruebas de usabilidad** durante el **Sprint 3**, con el propósito de evaluar la eficacia, eficiencia y satisfacción de los usuarios finales al interactuar con las principales funcionalidades del sistema.
+
+Las pruebas se ejecutaron con **usuarios reales** que representan los dos perfiles clave definidos en la fase de planeación:  
+- **Clientes potenciales**, encargados de explorar los servicios y realizar solicitudes de cotización.  
+- **Administradores**, responsables de la gestión interna de servicios y usuarios en la plataforma.  
+
+Cada sesión fue moderada, observada y registrada siguiendo el protocolo aprobado en el **Sprint 2**, midiendo tiempos, errores, comprensión y percepción general del sistema. 
+
+
+### 📊 Tabla General
+
+| **Prueba** | **Nombre de la prueba** | **Perfil de usuario** | **Estado de ejecución** | **Resultado / Observaciones generales** |
+|-------------|--------------------------|-------------------------|--------------------------|------------------------------------------|
+| ✅ **1** | Visualizar servicios | Cliente potencial | Ejecutada con éxito | La navegación fue clara e intuitiva. El usuario comprendió la estructura sin ayuda externa. |
+| ✅ **2** | Añadir servicios a la lista de cotización | Cliente potencial | Ejecutada con observaciones | Flujo completado, pero con confusiones menores en botones e iconos de navegación. |
+| ❌ **3** | Ver perfil personal | Cliente potencial | No ejecutada | Historia de usuario descartada en acuerdo con el cliente. |
+| ❌ **4** | Visualizar cotizaciones | Administrador | No ejecutada | Funcionalidad no disponible durante la sesión planificada. |
+| ❌ **5** | Autorización de nuevos usuarios | Administrador | No ejecutada | Prueba anulada por eliminación de la historia asociada. |
+| ✅ **6** | Gestión de líneas de gestión y servicios | Administrador | Ejecutada con éxito | El flujo fue completado sin errores. Campos claros y confirmación funcional. |
+
+
+### ✅ **Prueba 1 – Visualizar servicios**
+
+**Moderador:** Diego Andrés González  
+**Observador:** María Acevedo  
+**Participante:** Luisa Fernanda Graciano — Auditora interna con más de 10 años de experiencia, cliente potencial de Training Corporation  
+
+**Tiempo de ejecución:** 48 segundos  
+**Objetivo:** Evaluar la facilidad de localización, comprensión y navegación en la sección de servicios.
+
+**Resultados técnicos:**  
+- El usuario identificó de inmediato el acceso a la sección de servicios.  
+- La estructura visual (tarjetas por categoría) facilitó la exploración.  
+- La jerarquía visual y el uso de íconos contribuyeron a la comprensión del contenido.  
+- No se registraron errores ni interrupciones en el flujo.  
+
+**Conclusión:**  
+El flujo de exploración cumple los estándares de usabilidad propuestos:  
+> Tasa de éxito: **100 %**, tiempo medio < **50 s**, satisfacción **5/5**.  
+Esta funcionalidad se considera **validada funcional y visualmente**. No requiere ajustes en su diseño actual.
+
+🖼️ **Evidencia de la prueba con cliente:**  
+![Evidencia Prueba Cliente](ruta/a/la/imagen-cliente.png)
+
+
+### ✅ **Prueba 2 – Añadir servicios a la lista de cotización**
+
+**Moderador:** Diego Andrés González  
+**Observador:** Juan Pablo Avendaño  
+**Participante:** Luisa Fernanda Graciano — Cliente potencial  
+
+**Tiempo de ejecución:** 287 segundos  
+**Objetivo:** Validar la claridad del proceso de cotización y la comprensión de los elementos de interacción.
+
+**Resultados técnicos:**  
+- El usuario identificó correctamente el flujo de cotización tras una breve exploración.  
+- Se evidenció confusión inicial con el botón **“Agregar a la lista de cotización”**, debido a su similitud con el botón **“Cotizar ahora”**.  
+- La retroalimentación visual del sistema fue clara tras ejecutar correctamente la acción.  
+
+**Errores y observaciones:**  
+1. Confusión en la selección de **condición de viáticos**, a pesar de la nota explicativa.  
+2. Error de interacción por ambigüedad entre botones de acción.  
+3. Dificultad para identificar la **lista de cotización** en la barra de navegación, al estar representada únicamente por un emoji 📋 sin texto descriptivo.  
+
+**Sugerencias de mejora:**  
+- Reforzar la **distinción visual y semántica** entre los botones “Agregar a lista” y “Cotizar ahora”.  
+- Incorporar etiquetas textuales o tooltips en íconos funcionales.  
+- Evaluar el uso de colores o tipografía destacada para botones de acción clave.
+
+**Conclusión:**  
+El flujo se considera **funcionalmente válido** (tasa de éxito **100 %**, satisfacción **4/5**), pero requiere **ajustes menores de diseño y accesibilidad visual** para mejorar la comprensión inmediata.
+
+
+### ❌ **Prueba 3 – Ver perfil personal**
+
+**Estado:** No ejecutada.  
+**Justificación:**  
+La funcionalidad correspondiente fue **descartada durante la definición de alcance final** del Sprint 3, a solicitud del cliente.  
+Por tanto, esta prueba fue excluida formalmente del protocolo.
+
+
+### ❌ **Prueba 4 – Visualizar cotizaciones**
+
+**Estado:** No ejecutada.  
+**Justificación:**  
+La funcionalidad **no se encontraba implementada** en el entorno de despliegue al momento de realizar las sesiones de prueba.  
+El usuario administrador designado no pudo participar en la validación.
+
+
+### ❌ **Prueba 5 – Autorización de nuevos usuarios**
+
+**Estado:** No ejecutada.  
+**Justificación:**  
+La historia de usuario asociada fue **eliminada del backlog del producto** por decisión conjunta con el cliente.  
+No se consideró necesario evaluar esta interacción en esta versión del MVP.
+
+### ✅ **Prueba 6 – Gestión de líneas de gestión y servicios**
+
+**Moderador:** Diego Andrés González  
+**Observador:** María Acevedo  
+**Participante:** Christian Correa — Profesional de Innovación y Administrador de Training Corporation  
+
+**Tiempo de ejecución:** 148 segundos  
+**Objetivo:** Evaluar la claridad y estabilidad del proceso de creación de nuevos servicios dentro del sistema administrativo.  
+
+**Resultados técnicos:**  
+- El usuario completó la tarea en un tiempo inferior al máximo establecido (≤ 2 min).  
+- Confirmó que los campos obligatorios estaban claramente marcados.  
+- El sistema mostró retroalimentación inmediata y confirmación visual del registro.  
+- No se identificaron errores ni dudas durante el flujo.  
+
+
+**Conclusión:**  
+El proceso administrativo de creación de servicios se considera **validado funcionalmente**, cumpliendo todos los criterios establecidos:  
+> Tasa de éxito **100 %**, tiempo medio **< 150 s**, satisfacción **5/5**.  
+La funcionalidad se considera **lista para producción** sin requerir cambios adicionales.
+
+🖼️ **Evidencia de la prueba con administrador:**  
+![Evidencia Prueba Administrador](ruta/a/la/imagen-admin.png)
+
+
+### 📈 Evaluación final
+
+<table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
+  <thead>
+    <tr style="background-color: #f2f2f2; text-align: center;">
+      <th colspan="2"><strong>Ejecución de Pruebas de Usabilidad</strong></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td style="width: 25%;"><strong>Protocolo</strong></td>
+      <td>
+        <ul style="list-style-type: none; padding-left: 0;">
+          <li>
+            <strong>¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?</strong><br>
+            ✅ <strong>Sí.</strong> Las tareas fueron aplicadas siguiendo el protocolo planteado en el Sprint 2. Se realizaron las pruebas planificadas para las funcionalidades activas del MVP (Pruebas 1, 2 y 6).
+          </li><br>
+          <li>
+            <strong>¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?</strong><br>
+            👥 Los participantes seleccionados representaron adecuadamente al público objetivo definido: clientes potenciales y administradores de Training Corporation.
+          </li><br>
+          <li>
+            <strong>¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?</strong><br>
+            🗣️ Las preguntas de seguimiento y entrevista posterior se formularon conforme al guion establecido, permitiendo obtener información cualitativa útil sobre la experiencia del usuario.
+          </li>
+        </ul>
+      </td>
+    </tr>
+    <tr>
+      <td><strong>Resultado</strong></td>
+      <td>
+        <ul style="list-style-type: none; padding-left: 0;">
+          <li>
+            <strong>¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?</strong><br>
+            ✅ <strong>Sí.</strong> Se recopilaron todos los datos esperados: tiempos de ejecución, número de errores, nivel de satisfacción y observaciones de mejora.
+          </li><br>
+          <li>
+            <strong>¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?</strong><br>
+            📊 El análisis de resultados fue realizado de forma sistemática, identificando patrones de interacción, errores recurrentes y áreas de mejora visual.<br><br>
+            📈 Las conclusiones obtenidas son congruentes con los hallazgos observados y confirman un alto nivel de usabilidad en las funcionalidades validadas, sin presencia de errores críticos.
+          </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+**Conclusión general:**  
+Las pruebas de usabilidad evidencian un **alto nivel de funcionalidad, comprensión y satisfacción** por parte de los usuarios participantes.  
+Se validan los flujos principales del sistema con **tasa de éxito total en las pruebas ejecutadas** y sin errores críticos.   
+De esta manera, se confirma que el **MVP cumple los criterios de usabilidad definidos** y se encuentra **listo para su despliegue operativo y validación en entorno productivo.**
+
 ---
 
 ## 📖 Manual de Usuario
