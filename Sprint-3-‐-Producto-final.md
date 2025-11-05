@@ -551,6 +551,23 @@ El entorno fue configurado con las dependencias necesarias, variables de entorno
 La aplicación es **accesible públicamente** a través de la dirección IP:  
 👉 [http://34.174.163.193](http://34.174.163.193) 
 
+### 🧱 Infraestructura de Despliegue  
+
+El despliegue en Google Cloud se estructuró en tres niveles principales:  
+
+1. **Backend (Laravel):**  
+   - Implementado sobre un servidor con PHP  
+   - Configuración de `.env` con credenciales seguras y conexión remota a la base de datos.  
+   - Ejecución del servidor mediante `php artisan serve` en instancia persistente.  
+
+2. **Frontend (React):**  
+   - Compilado con `npm run dev` y servido mediante **Nginx**.  
+   - Configurado para comunicarse con las rutas del backend a través de variables de entorno.  
+
+3. **Base de Datos (MySQL):**  
+   - Instancia creada y gestionada en **Cloud SQL**.  
+   - Conexión segura con usuario dedicado y cifrado en tránsito.  
+
 ### 📸 Evidencias del Proceso de Despliegue  
 
 _A continuación se muestran algunas capturas que evidencian el proceso de configuración y despliegue en Google Cloud:_  
@@ -568,6 +585,13 @@ Los usuarios pueden ingresar al sistema, navegar entre las secciones y utilizar 
 
 Además, el diseño responsive del frontend garantiza una experiencia adecuada desde **computadores, tablets y dispositivos móviles**. 
 
+### 🧮 Evaluación
+
+| **Despliegue de la Aplicación** |  |
+|----------------------------------|--|
+| **Despliegue** | ✅ La aplicación está desplegada correctamente en **Google Cloud Platform**, con todos sus componentes (frontend, backend y base de datos) funcionando de forma estable.<br><br>🔄 Actualmente el despliegue es **manual**, pero se ha planificado la implementación futura de un **pipeline automatizado (CI/CD)** para mejorar la mantenibilidad y escalabilidad.<br><br>🔒 El proceso es **seguro y resiliente a errores**, gracias al control de accesos por SSH, respaldos de base de datos y documentación del procedimiento. |
+| **Accesibilidad** | 🌐 Sí. La aplicación es accesible desde internet a través de la dirección IP pública: [http://34.174.163.193](http://34.174.163.193). Los usuarios pueden navegar e interactuar con las funcionalidades del sistema de manera fluida. |
+| **Documentación** | 🧾 Sí. El proceso de despliegue está documentado paso a paso en el repositorio, incluyendo configuración del entorno, comandos utilizados, variables requeridas y guía de recuperación ante fallos. Esto garantiza la **reproducibilidad y mantenimiento** del despliegue. |
 
 ---
 
