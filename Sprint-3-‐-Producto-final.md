@@ -539,6 +539,36 @@ Finalmente, los resultados obtenidos en el desarrollo, las pruebas de usabilidad
 
 ## ☁️ Despliegue de la Aplicación
 
+En esta sección se describe el proceso de despliegue de la aplicación, su accesibilidad en la nube y la documentación asociada.
+
+### ⚙️ Descripción General  
+
+La aplicación fue **desplegada exitosamente en la nube de Google Cloud Platform (GCP)**, utilizando un entorno configurado con **Laravel (backend)**, **React (frontend)** y **MySQL (base de datos)**.  
+
+El despliegue se realizó mediante un proceso **manual controlado**, asegurando que cada componente se ejecutara de forma estable y escalable.  
+El entorno fue configurado con las dependencias necesarias, variables de entorno seguras y conexión estable a la base de datos en la nube.  
+
+La aplicación es **accesible públicamente** a través de la dirección IP:  
+👉 [http://34.174.163.193](http://34.174.163.193) 
+
+### 📸 Evidencias del Proceso de Despliegue  
+
+_A continuación se muestran algunas capturas que evidencian el proceso de configuración y despliegue en Google Cloud:_  
+
+![Imagen de WhatsApp 2025-11-04 a las 22 00 57_a772bdb7](https://github.com/user-attachments/assets/1619e2a1-aa19-4acd-a2d8-09c97f121dc2)
+
+![Imagen de WhatsApp 2025-11-04 a las 22 01 40_c9a9de67](https://github.com/user-attachments/assets/b727273e-efd7-4b47-ad5d-df98ae811777)
+
+![Imagen de WhatsApp 2025-11-04 a las 22 54 16_1143d1ad](https://github.com/user-attachments/assets/35c40c49-4800-4119-b1c8-387bd0001f5a)
+
+### 🌐 Accesibilidad  
+
+La aplicación está **plenamente accesible desde internet** a través de su dirección IP pública.  
+Los usuarios pueden ingresar al sistema, navegar entre las secciones y utilizar las funcionalidades disponibles de forma fluida y estable.  
+
+Además, el diseño responsive del frontend garantiza una experiencia adecuada desde **computadores, tablets y dispositivos móviles**. 
+
+
 ---
 
 ## ⚙️ DESARROLLO DE CÓDIGO
