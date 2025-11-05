@@ -774,7 +774,7 @@ Además, el diseño responsive del frontend garantiza una experiencia adecuada d
 <table border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; width: 100%;">
   <thead>
     <tr style="background-color: #f2f2f2; text-align: center;">
-      <th colspan="2"><strong>Desarrollo Sprint1</strong></th>
+      <th colspan="2"><strong>Desarrollo Sprint3</strong></th>
     </tr>
   </thead>
   <tbody>
