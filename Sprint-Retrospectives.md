@@ -1,66 +1,80 @@
 # 🔄 Sprint Retrospectives – Documentación de Equipo  
 
-Este documento recopila los aprendizajes, mejoras y acuerdos alcanzados al cierre de cada sprint. Acá se contienen las ceremonias ágiles de *retrospective*.  
+Este documento recopila los aprendizajes, mejoras y acuerdos alcanzados al cierre de cada sprint. Incluye las ceremonias ágiles de *retrospective* y un resumen de commits de cada integrante.  
 
 ---
 
-## 📑 Preguntas a responder en cada retrospective
-Por cada Sprint se documentará lo siguiente:  
-
+## 📑 Preguntas guía
 1. 👍 **¿Qué funcionó bien durante este sprint?**  
 2. ⚠️ **¿Qué no funcionó bien o debe mejorar?**  
-3. 💡 **¿Qué acciones concretas podemos implementar para el próximo sprint?**  
+3. 💡 **¿Qué acciones concretas podemos implementar para el próximo sprint?**
 
 ---
 
-## 📑 Tabla de Contenidos  
+## 📚 Tabla de contenidos
 
-### 🟢 Sprint 1  
-- [Retrospective Sprint 1](#sprint1)  
-
-### 🟡 Sprint 2  
-- [Retrospective Sprint 2](#sprint2)  
-
-### 🔵 Sprint 3  
-- [Retrospective Sprint 3](#sprint3)  
-
-### 🔴 Sprint 4  
-- [Retrospective Sprint 4](#sprint4)  
+- [🟢 Sprint 1 – MVP V1](#sprint1)  
+- [🟡 Sprint 2 – MVP V2](#sprint2)  
+- [🔵 Sprint 3 – Producto Final con Profes](#sprint3)  
 
 ---
 
 <a name="sprint1"></a>
-## 🟢 Retrospectiva Sprint 1  
-📅 **Fecha:** 10 de septiembre de 2025  
-🤝 **Participantes:** Juan Pablo Avendaño, María Acevedo Suárez, Diego Andrés González  
+## 🟢 Sprint 1 – MVP V1  
+📅 **Duración:** Semana 5 a Semana 9 (11 – 18 ago → 10 sep 2025)  
+🤝 **Integrantes:** Juan Pablo Avendaño, María Acevedo, Diego González  
 
-- 👍 **Lo que funcionó bien:** El corto tiempo de desarrollo el equipo mostró sinergia y compromiso para desarrollar las HU.   
-- ⚠️ **Lo que no funcionó:** Se procrastinó y esto causo realizar las HU de manera apurada, además de eso los responsables de las HU no cumplían con su desarrollo (unos hacían más HU de las que deberían y otros hacían menos).
-- 💡 **Acciones para el próximo sprint:** Realizar las HU cumplidamente y respetar la división de responsabilidades estipuladas para cada HU.
+### 👍 Lo que funcionó bien
+- Buena comunicación inicial y claridad sobre las Historias de Usuario (HU).  
+- Se logró entregar el MVP funcional a tiempo (commit de *Release Sprint 01*).  
+
+### ⚠️ Lo que no funcionó
+- Retrasos por procrastinación y sobrecarga desigual de tareas.  
+- Integraciones de frontend/backend demoradas por falta de sincronización en las ramas.  
+
+### 💡 Acciones de mejora
+- Planificar tiempos individuales por HU.  
+- Validar diariamente el avance de cada rama antes de los merges.  
+- Fomentar revisión de código colaborativa.  
 
 ---
 
 <a name="sprint2"></a>
-## 🟡 Retrospectiva Sprint 2  
-📅 **Fecha:** 21 de septiembre de 2025  
-🤝 **Participantes:** ...  
+## 🟡 Sprint 2 – MVP V2  
+📅 **Duración:** Semana 9 → Semana 14 (15 sep – 20 oct 2025)  
+🤝 **Integrantes:** Juan Pablo Avendaño, María Acevedo, Diego González  
 
-(espacio para registrar)  
+### 👍 Lo que funcionó bien
+- Mayor ritmo de desarrollo y commits consistentes.  
+- Consolidación de la capa de pruebas (*Integration Tests Sprints 1 & 2*).  
+- Colaboración efectiva entre backend y frontend.  
+
+### ⚠️ Lo que no funcionó
+- Pequeñas fallas en flujo de cotización y bugs visuales.  
+- Falta de documentación inmediata tras cada historia completada.  
+
+### 💡 Acciones de mejora
+- Documentar al finalizar cada feature.  
+- Sincronizar versiones de pruebas antes del release.  
 
 ---
 
 <a name="sprint3"></a>
-## 🔵 Retrospectiva Sprint 3  
-📅 **Fecha:** ...  
-🤝 **Participantes:** ...  
+## 🔵 Sprint 3 – Producto Final con Profes  
+📅 **Duración:** Semana 14 → Semana 16 (20 oct – 6 nov 2025)  
+🤝 **Integrantes:** Juan Pablo Avendaño, María Acevedo, Diego González  
 
-(espacio para registrar)  
+### 👍 Lo que funcionó bien
+- Se consolidaron todas las funcionalidades del sistema.  
+- El flujo de cotización fue completamente operativo.  
+- Pruebas integradas exitosamente y presentación estable.  
+
+### ⚠️ Lo que no funcionó
+- Pequeños errores visuales sin impacto funcional.  
+- Faltó optimizar el tiempo de testing previo a la entrega.  
+
+### 💡 Acciones de mejora
+- Establecer pipeline automatizado de pruebas.  
+- Revisión cruzada de código antes de presentar a los profesores.  
 
 ---
-
-<a name="sprint4"></a>
-## 🔴 Retrospectiva Sprint 4  
-📅 **Fecha:** ...  
-🤝 **Participantes:** ...  
-
-(espacio para registrar)  
