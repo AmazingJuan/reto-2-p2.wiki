@@ -4,6 +4,9 @@
 
 ## 📋 Tercera versión del Plan de negocios (Versión final)
 
+Este documento presenta la versión final del Plan de Negocios, resultado del proceso de desarrollo realizado durante el Sprint 3.
+Integra los aspectos estratégicos, técnicos y financieros que consolidan la propuesta de transformación digital de servicios empresariales, reflejando el alcance real y la madurez del proyecto.
+
 ### 1️⃣ Resumen Ejecutivo  
 
 #### 📝 Descripción del Negocio  
@@ -475,57 +478,42 @@ A partir del **cuarto proyecto**, el equipo comienza a generar rentabilidad sost
 
 #### ⚠️ Ánalisis y riesgos
 
-- Identificación exhaustiva de posibles riesgos.
+##### Identificación exhaustiva de posibles riesgos.
 
 Durante el desarrollo del proyecto se identificaron riesgos tanto técnicos como organizacionales que podrían afectar su éxito o continuidad. Estos riesgos los analizamos considerando su probabilidad de ocurrencia y su impacto sobre la aplicación, la calidad del producto y la satisfacción de los clientes.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-🧩 Tipo de Riesgo | ⚙️ Descripción | 📈 Probabilidad | 💥 Impacto | 🧠 Evaluación general
--- | -- | -- | -- | --
-Técnico | Fallos en el servidor o en la nube durante el despliegue. | Media | Alta | Riesgo alto. Puede afectar la disponibilidad del sistema en producción.
-De integración | Errores en la comunicación con servicios externos (APIs, correo, etc.). | Media | Media | Riesgo moderado. Puede limitar algunas funcionalidades.
-De seguridad | Acceso no autorizado o pérdida de datos. | Baja | Alta | Riesgo medio-alto. Se deben aplicar políticas de seguridad y respaldos.
-De gestión del tiempo | Retrasos en entregas por tareas acumuladas o priorización errónea. | Alta | Media | Riesgo alto. Requiere planificación semanal estricta.
-De comunicación | Falta de sincronía entre miembros del equipo o con el cliente. | Media | Media | Riesgo medio. Se mitiga con reuniones periódicas y actas.
-De usabilidad | Interfaz poco intuitiva que afecte la experiencia del usuario. | Media | Alta | Riesgo alto. Se controla mediante pruebas de usabilidad.
-Económico | Incremento en costos por herramientas o servicios externos. | Baja | Media | Riesgo bajo-medio. Control mediante seguimiento financiero.
+| 🧩 **Tipo de Riesgo**     | ⚙️ **Descripción**                                                      | 📈 **Probabilidad** | 💥 **Impacto** | 🧠 **Evaluación general**                                               |
+| ------------------------- | ----------------------------------------------------------------------- | ------------------- | -------------- | ----------------------------------------------------------------------- |
+| **Técnico**               | Fallos en el servidor o en la nube durante el despliegue.               | Media               | Alta           | Riesgo alto. Puede afectar la disponibilidad del sistema en producción. |
+| **De integración**        | Errores en la comunicación con servicios externos (APIs, correo, etc.). | Media               | Media          | Riesgo moderado. Puede limitar algunas funcionalidades.                 |
+| **De seguridad**          | Acceso no autorizado o pérdida de datos.                                | Baja                | Alta           | Riesgo medio-alto. Se deben aplicar políticas de seguridad y respaldos. |
+| **De gestión del tiempo** | Retrasos en entregas por tareas acumuladas o priorización errónea.      | Alta                | Media          | Riesgo alto. Requiere planificación semanal estricta.                   |
+| **De comunicación**       | Falta de sincronía entre miembros del equipo o con el cliente.          | Media               | Media          | Riesgo medio. Se mitiga con reuniones periódicas y actas.               |
+| **De usabilidad**         | Interfaz poco intuitiva que afecte la experiencia del usuario.          | Media               | Alta           | Riesgo alto. Se controla mediante pruebas de usabilidad.                |
+| **Económico**             | Incremento en costos por herramientas o servicios externos.             | Baja                | Media          | Riesgo bajo-medio. Control mediante seguimiento financiero.             |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-- ¿Se evalúa la probabilidad e impacto de cada riesgo?
+##### ¿Se evalúa la probabilidad e impacto de cada riesgo?
 
 Sí. Cada riesgo fue evaluado según su probabilidad de ocurrencia (baja, media o alta) y su impacto sobre los objetivos del proyecto (bajo, medio o alto).
 Esto nos ayudó como equipo a priorizar acciones de prevención sobre los riesgos más críticos, especialmente los de infraestructura técnica, gestión del tiempo y la usabilidad de la aplicación.
 
 #### 🧯 Estrategias de Contigencia
 
-- Pertinencia y efectividad de las estrategias propuestas.
+##### Pertinencia y efectividad de las estrategias propuestas.
 
 Las estrategias de contingencia fueron diseñadas para prevenir, y responder eficazmente ante los riesgos identificados en la matriz anterior. Estas estrategias se integraron dentro del flujo de trabajo.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-⚙️ Riesgo | 🛠️ Estrategia de Contingencia | 📋 Plan de acción
--- | -- | --
-Fallo técnico en la nube o servidor | Uso de servicios cloud confiables (Render / Vercel / AWS). Monitoreo constante del despliegue. | Mantener respaldos automáticos y manuales antes de cada despliegue. Documentar procedimientos de recuperación.
-Errores en integración con APIs externas | Validar endpoints y formatos de respuesta en ambiente de pruebas. | Implementar control de errores con try/catch y mensajes de fallback en el sistema.
-Riesgos de seguridad y datos | Uso de autenticación segura (Laravel Fortify) y políticas de contraseñas fuertes. | Aplicar roles y permisos definidos; revisar logs de acceso y auditoría mensual.
-Retrasos en cronograma | Seguimiento diario de tareas y control en GitHub Projects. | Aplicar reuniones cortas (dailys) y redistribución de carga entre integrantes.
-Fallas de comunicación interna | Uso de canales oficiales (Teams, WhatsApp, actas en Notion). | Reuniones semanales obligatorias y documentación de acuerdos.
-Problemas de usabilidad | Ejecución de pruebas con usuarios reales. | Ajustar la interfaz según los resultados de las pruebas antes del despliegue final.
-Sobrecostos o gastos no previstos | Revisión mensual del presupuesto y gastos reales. | Ajustar inversiones en marketing o licencias según flujo de caja.
+| ⚙️ **Riesgo**                                | 🛠️ **Estrategia de Contingencia**                                                             | 📋 **Plan de acción**                                                                                          |
+| -------------------------------------------- | ---------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| **Fallo técnico en la nube o servidor**      | Uso de servicios cloud confiables (Render / Vercel / AWS). Monitoreo constante del despliegue. | Mantener respaldos automáticos y manuales antes de cada despliegue. Documentar procedimientos de recuperación. |
+| **Errores en integración con APIs externas** | Validar endpoints y formatos de respuesta en ambiente de pruebas.                              | Implementar control de errores con `try/catch` y mensajes de fallback en el sistema.                           |
+| **Riesgos de seguridad y datos**             | Uso de autenticación segura (Laravel Fortify) y políticas de contraseñas fuertes.              | Aplicar roles y permisos definidos; revisar logs de acceso y auditoría mensual.                                |
+| **Retrasos en cronograma**                   | Seguimiento diario de tareas y control en GitHub Projects.                                     | Aplicar reuniones cortas (dailys) y redistribución de carga entre integrantes.                                 |
+| **Fallas de comunicación interna**           | Uso de canales oficiales (Teams, WhatsApp, actas en Notion).                                   | Reuniones semanales obligatorias y documentación de acuerdos.                                                  |
+| **Problemas de usabilidad**                  | Ejecución de pruebas con usuarios reales.                                                      | Ajustar la interfaz según los resultados de las pruebas antes del despliegue final.                            |
+| **Sobrecostos o gastos no previstos**        | Revisión mensual del presupuesto y gastos reales.                                              | Ajustar inversiones en marketing o licencias según flujo de caja.                                              |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-- ¿Se muestran planes de acción concretos para mitigar los riesgos
-identificados?
+##### ¿Se muestran planes de acción concretos para mitigar los riesgos identificados?
 
 Sí. Cada riesgo cuenta con un plan de acción específico, con medidas preventivas, procedimientos de control y algunos protocolos definidos. Todo con el fin de mitigar los posibles riesgos y asegurar la calidad del proyecto.
 
