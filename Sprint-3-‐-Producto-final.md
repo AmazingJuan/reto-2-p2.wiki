@@ -519,6 +519,14 @@ Sí. Cada riesgo cuenta con un plan de acción específico, con medidas preventi
 
 ### 9️⃣ Conclusión - Viabilidad del Proyecto
 
+El proyecto demuestra una viabilidad técnica, económica y estratégica sólida, sustentada en el cumplimiento de los objetivos definidos y en la implementación exitosa del MVP durante el Sprint 3.
+
+La combinación de un modelo de negocio B2B accesible, una arquitectura tecnológica escalable y una propuesta de valor, confirma que la solución tiene potencial real de crecimiento en el mercado.
+
+Desde el punto de vista financiero, el proyecto alcanza el punto de equilibrio con tres implementaciones anuales, generando utilidad a partir del cuarto contrato, lo cual garantiza su sostenibilidad operativa.
+
+Finalmente, los resultados obtenidos en el desarrollo, las pruebas de usabilidad y el despliegue del producto validan que la solución cumple con los criterios de funcionalidad, usabilidad y fiabilidad esperados, consolidándose como una herramienta viable para impulsar la transformación digital empresarial.
+
 ---
 
 ## 🧪 Resultados Pruebas de Usabilidad
