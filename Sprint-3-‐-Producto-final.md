@@ -572,8 +572,9 @@ El flujo de exploración cumple los estándares de usabilidad propuestos:
 > Tasa de éxito: **100 %**, tiempo medio < **50 s**, satisfacción **5/5**.  
 Esta funcionalidad se considera **validada funcional y visualmente**. No requiere ajustes en su diseño actual.
 
-🖼️ **Evidencia de la prueba con cliente:**  
-![Evidencia Prueba Cliente](ruta/a/la/imagen-cliente.png)
+🖼️ **Evidencia de la prueba con cliente:**
+
+![Imagen de WhatsApp 2025-11-05 a las 01 42 35_9b9accf4](https://github.com/user-attachments/assets/55c9fb3f-761e-4cee-89c1-7f1717308d83)
 
 
 ### ✅ **Prueba 2 – Añadir servicios a la lista de cotización**
@@ -648,9 +649,9 @@ El proceso administrativo de creación de servicios se considera **validado func
 > Tasa de éxito **100 %**, tiempo medio **< 150 s**, satisfacción **5/5**.  
 La funcionalidad se considera **lista para producción** sin requerir cambios adicionales.
 
-🖼️ **Evidencia de la prueba con administrador:**  
-![Evidencia Prueba Administrador](ruta/a/la/imagen-admin.png)
+🖼️ **Evidencia de la prueba con administrador:** 
 
+<img width="1920" height="1019" alt="image" src="https://github.com/user-attachments/assets/1f5ee148-b1e1-4a4b-a647-80a22543aaed" />
 
 ### 📈 Evaluación final
 
