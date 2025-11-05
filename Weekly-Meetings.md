@@ -15,19 +15,20 @@ Cada contribuidor deberá contestar estas tres preguntas en su respectivo report
 
 ## 📑 Tabla de Contenidos
 ### 🟢 Sprint 1
+- [Semana 5](#semana-5)
 - [Semana 6](#semana-6)
 - [Semana 7](#semana-7)
 - [Semana 8](#semana-8)
-- [Semana 9](#semana-9)
 
 ### 🟡 Sprint 2
+- [Semana 9](#semana-9)
 - [Semana 10](#semana-10)
 - [Semana 11](#semana-11)
 - [Semana 12](#semana-12)
 - [Semana 13](#semana-13)
-- [Semana 14](#semana-14)
 
 ### 🔵 Sprint 3
+- [Semana 14](#semana-14)
 - [Semana 15](#semana-15)
 - [Semana 16](#semana-16)
 
