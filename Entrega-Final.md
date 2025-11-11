@@ -105,7 +105,7 @@ Estas pruebas se resumen en la siguiente tabla:
     </tr>
     <tr>
       <td>HU-19-CP1</td>
-      <td>Envío masivo de invitaciones (autorizados)</td>
+      <td>Envío masivo de invitaciones</td>
       <td>El administrador accede a la sección de Autorizaciones, agrega los correos necesarios y envía las invitaciones.</td>
       <td>Cada invitado recibe un correo con un enlace al nuevo portafolio de servicios.</td>
       <td>Los correos se entregan correctamente.</td>
