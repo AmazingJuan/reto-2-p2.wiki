@@ -1,7 +1,5 @@
 # 🏁 Entrega Final
 
----
-
 ## 🧱 Pruebas Funcionales Manuales
 
 Actualmente, se habían ejecutado pruebas manuales para las funcionalidades hechas durante **el sprint 1,** las cuales se pueden encontrar en el siguiente enlace del repositorio: [Diseño de casos de Prueba Funcionales - Sprint 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-1-%E2%80%90-MVP-Versi%C3%B3n-1#dise%C3%B1o-de-casos-de-pruebas-funcionales)
@@ -142,6 +140,14 @@ Durante esta fase, las pruebas permitieron verificar la estabilidad del flujo co
 **Fue una experiencia muy positiva,** ya que nos permitió como equipo comprender de manera práctica cómo cada componente del sistema interactúa con los demás y cómo las pruebas funcionales contribuyen directamente a la mejora del producto.
 Además, estas pruebas no ayudaron a consolidar la comunicación entre los roles técnicos y de pruebas, facilitando la identificación y resolución temprana de errores. En conjunto, este proceso fortaleció la confianza del equipo en la versión final del software y garantizó una entrega más estable y alineada con los requerimientos del cliente.
 
+---
+
 ## 🤖 Pruebas Automáticas de Software
+
+---
+
 ## 🧠 Pruebas de Usabilidad
+
+---
+
 ## 💻 Producto Software
