@@ -12,6 +12,7 @@ Aquí encontrará toda la información sobre los entregables, avances semanales,
 - [Sprint 1 – MVP Versión 1](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-1-%E2%80%90-MVP-Versi%C3%B3n-1)
 - [Sprint 2 – MVP Versión 2](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-2-%E2%80%90-MVP-Versi%C3%B3n-2)
 - [Sprint 3 – Producto final](https://github.com/AmazingJuan/reto-2-p2/wiki/Sprint-3-%E2%80%90-Producto-final)
+- [Entrega Final](https://github.com/AmazingJuan/reto-2-p2/wiki/Entrega-Final)
 
 ### 📊 Reuniones Semanales
 - [Progreso del Proyecto – Reportes Semanales](https://github.com/AmazingJuan/reto-2-p2/wiki/Weekly-Meetings)
